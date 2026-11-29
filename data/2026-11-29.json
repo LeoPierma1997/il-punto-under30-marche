@@ -1,0 +1,353 @@
+{
+  "date": "2026-11-29",
+  "label": "Domenica 29 novembre 2026",
+  "intro": "Oggi si vota in Spagna, mentre nel Golfo prosegue il braccio di ferro sul blocco di Hormuz e in Israele si apre uno spiraglio per un governo di unità; in Italia la manovra entra nella fase decisiva tra ricorsi regionali e sciopero generale, e nelle Marche l'inchiesta Ricostruzione continua a pesare sul dibattito in Consiglio regionale.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Hormuz, gli Usa colpiscono la Pacific Archer che forzava il blocco ai porti iraniani",
+          "summary": "Il Comando Centrale Usa dice di aver messo fuori uso la propulsione della nave, uscita da Bandar Abbas e intercettata nel Golfo dell'Oman, senza vittime tra l'equipaggio civile. Il blocco americano è in vigore da metà luglio e Teheran mantiene il proprio sullo Stretto; i negoziati restano fermi.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/11/28/stretto-di-hormuz-esercito-usa-colpisce-la-nave-pacific-archer-che-aveva-violato-il-blocco",
+          "published": "2026-11-28",
+          "tags": [
+            "Medio Oriente",
+            "Energia"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Una crisi che dura da febbraio pesa su energia e commercio europei. Domanda per un contenuto: quale ruolo può avere l'Europa per riaprire lo Stretto, oltre a seguire le mosse di Washington?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Spagna al voto: Sánchez e Feijóo si giocano il futuro personale",
+          "summary": "Il ritratto dei due candidati alla vigilia delle urne: Sánchez punta a un quarto mandato, mentre Feijóo, che parla di \"ultima occasione\", ha già annunciato che lascerà in caso di sconfitta. Il voto spagnolo avrà effetti anche sugli equilibri europei.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/spagna-il-premier-resiliente-e-il-conservatore-navigato-alla-resa-dei-conti_a7d10bc3-7616-4128-bc9e-0b6ab55bdc5d.html",
+          "published": "2026-11-28",
+          "tags": [
+            "Spagna",
+            "Elezioni"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Il voto spagnolo mostra quanto la polarizzazione condizioni le scelte europee. Domanda per un contenuto: esiste uno spazio per un'offerta riformista e europeista fuori dai due blocchi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Israele, Netanyahu apre a un governo di unità con Eisenkot premier per primo",
+          "summary": "Il premier uscente dice di essere pronto ad accettare Gadi Eisenkot come primo ministro a rotazione, restando premier alternato. Eisenkot risponde invitando il Likud a negoziati immediati a Herzliya, sulla base di una proposta già inviata la settimana scorsa.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_222aa7d3-7ad2-40e4-acbb-21b5555dd807.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/eisenkot-se-likud-e-pronto-allunita-invito-netanyahu-a-negoziati-stasera-stessa_8beda724-2660-430a-b2ba-c3800255df67.html"
+            },
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/11/28/israele-netanyahu-propone-governo-di-unita-con-premier-a-rotazione-lasciando-inziare-a-eis"
+            }
+          ],
+          "published": "2026-11-28",
+          "tags": [
+            "Israele",
+            "Governo"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Un'apertura che nasce dalla pressione delle sfide di sicurezza. Domanda per un contenuto: quanto contano stabilità istituzionale e responsabilità nazionale quando le coalizioni sono fragili?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ucraina rivendica un raid sull'unità russa Rubicon a Berdyansk",
+          "summary": "Il Gruppo di Forze Sud ucraino sostiene di aver colpito una struttura dell'unità d'élite russa per droni Rubicon nella città occupata, con oltre 30 morti e 70 feriti secondo stime preliminari. Si tratta di un dato dichiarato da Kiev, non verificato in modo indipendente.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/kiev-colpita-unita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_fd3e5659-c176-4a75-9070-591d11d2e29d.html",
+          "published": "2026-11-28",
+          "tags": [
+            "Ucraina",
+            "Guerra"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Mentre la guerra continua, il sostegno europeo a Kiev resta decisivo. Domanda per un contenuto: quali strumenti servono all'Europa per una difesa comune credibile?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Mosca arresta il vicecomandante delle Forze aerospaziali Grekhov per una maxi tangente",
+          "summary": "Il generale Grekhov, 64 anni, che seguiva gli acquisti di aerei, missili e difesa aerea, è accusato di corruzione e rischia fino a 15 anni. È tra gli ufficiali di grado più alto finiti sotto inchiesta in servizio; da quando Belousov guida la Difesa sono stati arrestati o indagati almeno una dozzina di alti dirigenti e generali.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/11/27/mosca-arresta-il-vicecomandante-delle-forze-aerospaziali-grekhov-per-maxi-tangente-purga-t",
+          "published": "2026-11-27",
+          "tags": [
+            "Russia",
+            "Corruzione"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "La corruzione nell'apparato militare russo racconta i costi interni della guerra. Domanda per un contenuto: che cosa insegna sul legame tra assenza di controlli democratici e malaffare?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, voto in commissione dal 3 dicembre: il calendario fino al 31",
+          "summary": "Dal 3 dicembre iniziano le votazioni in commissione Bilancio alla Camera, con pausa per il ponte dell'Immacolata e ripresa il 9; gli emendamenti di relatori e governo sono attesi entro il 10. L'approdo in aula è previsto il 18 dicembre, con approvazione definitiva alla Camera entro il 25 e al Senato entro il 31, per evitare l'esercizio provvisorio.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/manovra-al-voto-dal-3-dicembre-i-prossimi-appuntamenti_b666279c-ec11-4b67-a690-245ca6891401.html",
+          "published": "2026-11-28",
+          "tags": [
+            "Manovra",
+            "Parlamento"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Tempi stretti e testo blindato lasciano poco spazio al confronto. Domanda per un contenuto: come dare ai giovani una voce nel bilancio quando il Parlamento vota di corsa?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità, De Pascale annuncia il ricorso alla Consulta contro la manovra",
+          "summary": "Il presidente dell'Emilia-Romagna denuncia il definanziamento della sanità pubblica: le Regioni stimano un fabbisogno di 5,5 miliardi, la manovra ne stanzia 2,4 e i 500 milioni aggiuntivi servono ad aumenti per il personale. Sulle pensioni la Cisl parla di \"fronte più critico e ingiusto\"; la maggioranza prepara modifiche limitate.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
+          "published": "2026-11-28",
+          "tags": [
+            "Sanità",
+            "Pensioni"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Il divario tra fabbisogno e risorse pesa su liste d'attesa e servizi territoriali. Domanda per un contenuto: come finanziare la sanità senza scaricare il conto sulle generazioni future?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sindacati di base proclamano lo sciopero generale del 4 dicembre",
+          "summary": "La Cub e le sigle di base annunciano sciopero e cortei in diverse città, chiedendo aumenti salariali di almeno il 20% e non sotto i 300 euro netti al mese, salario minimo di 12 euro lordi l'ora, difesa di sanità e scuola e l'assunzione di 100.000 precari.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_50c79259-b7c8-4e3f-a828-e138f8c72af4.html",
+          "published": "2026-11-28",
+          "tags": [
+            "Lavoro",
+            "Sindacati"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Salari e potere d'acquisto sono il nodo per molti giovani. Domanda per un contenuto: quali misure strutturali, oltre allo sciopero, possono far crescere stipendi e produttività?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Nordio apre ai magistrati sugli arretrati: \"Rateizziamoli\"",
+          "summary": "Al congresso dell'Anm a Napoli il ministro della Giustizia dice che le sentenze definitive vanno attuate, ma auspica una soluzione condivisa sulle modalità, visto il momento di sacrificio generale. Meloni aveva annunciato per lettera che non firmerà il Dpcm per gli arretrati degli stipendi; per qualche ora la distanza ha rischiato di creare un'impasse.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/tajani-contro-il-sovraffollamento-delle-carceri-aumentare-gli-sconti-di-pena_ae66894a-3542-482e-b586-6cdb00b4e6cc.html"
+            }
+          ],
+          "published": "2026-11-28",
+          "tags": [
+            "Giustizia",
+            "Magistrati"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Il caso mette in tensione rispetto delle sentenze ed equilibrio dei conti. Domanda per un contenuto: come si tutela lo stato di diritto quando l'esecuzione di una sentenza costa?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cori contro la ministra Roccella al corteo: Meloni e La Russa esprimono solidarietà",
+          "summary": "Meloni ha definito \"indegno\" il coro rivolto a Eugenia Roccella e alla sua famiglia dopo la recente morte del marito, parlando di un limite alla decenza che non va superato; solidarietà anche dal presidente del Senato La Russa. Il caso alimenta lo scontro politico del giorno.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/meloni-si-vergogni-chi-ha-superato-limite-decenza-vicina-a-roccella_3b7827ae-7f2f-4448-8fd3-c178bcc32412.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-russa-sincera-e-affettuosa-vicinanza-al-ministro-roccella_4a6ace8b-462f-4ad0-8d1f-947a5123d29d.html"
+            }
+          ],
+          "published": "2026-11-28",
+          "tags": [
+            "Politica",
+            "Clima"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il livello dello scontro politico si abbassa e il dibattito sui temi ne soffre. Domanda per un contenuto: come difendere un confronto duro ma civile, senza insulti né strumentalizzazioni?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta Ricostruzione, la minoranza chiede ad Acquaroli di chiarire il ruolo di Cacchiarelli",
+          "summary": "I gruppi di minoranza in Consiglio regionale hanno presentato un'interrogazione sui rapporti tra Sandro Cacchiarelli, responsabile della lista \"I Marchigiani per Acquaroli\", e la struttura commissariale. Dalle carte della Dda emergerebbe un suo ruolo di raccordo tra imprenditori su richiesta dell'ex capo di gabinetto Pistarelli; Cacchiarelli non è indagato e le accuse restano da accertare.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/11/28/inchiesta-dda-la-minoranza-ad-acquaroli-chiarisca-sul-ruolo-di-cacchiarelli/2131377/",
+          "also": [
+            {
+              "source": "Vivere Marche",
+              "url": "https://www.viveremarche.it/2026/11/28/la-minoranza-consulenze-nella-ricostruzione-la-giunta-chiarisca-su-cacchiarelli-responsabile-della-lista-i-marchigiani-per-acquaroli/219945"
+            }
+          ],
+          "published": "2026-11-28",
+          "tags": [
+            "Ricostruzione",
+            "Regione"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Responsabilità politica e penale sono piani distinti. Domanda per un contenuto: quali regole di trasparenza servono perché la ricostruzione non dipenda da relazioni personali?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Nuovi ospedali delle Marche: costi in aumento e tempi più lunghi",
+          "summary": "Il programma per sei nuovi ospedali è costato alla Regione 1,2 miliardi, con costi lievitati e cronoprogrammi aggiornati. Per Fermo si è passati da 70 a 167,9 milioni e l'apertura slitta probabilmente al 2027; per l'Inrca di Ancona Sud da 79,5 a 188,4 milioni, con prima pietra nel 2014. I dati vengono da un'analisi su atti della Corte dei conti.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_sanita_inrca_salesi_fermo_impennata_costi_allungano_tempi-9919304.html",
+          "published": "2026-11-29",
+          "tags": [
+            "Sanità",
+            "Opere"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Le opere sanitarie in ritardo pesano sui servizi ai cittadini. Domanda per un contenuto: chi risponde dei ritardi e come si garantisce un controllo indipendente su tempi e costi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fondazione Marche Cultura, l'Anac torna sulla nomina di Agostini",
+          "summary": "Secondo Corriere Adriatico, l'Anac ha rilevato criticità sul doppio incarico di presidente e direttore generale di Andrea Agostini tra settembre 2025 e luglio 2026, sanato con le dimissioni da dg, e sulle dichiarazioni di incompatibilità. Sarebbe stato congelato il 30% degli emolumenti; la questione riguarda la regolarità degli atti, non accertamenti di responsabilità.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/fondazione_marche_cultura_anac_agostini_doppio_ruolo_parte_emolumenti_congelati-9919302.html",
+          "published": "2026-11-29",
+          "tags": [
+            "Trasparenza",
+            "Cultura"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Gli incarichi pubblici richiedono regole chiare e verifiche rigorose. Domanda per un contenuto: come si evitano cumuli di ruoli e conflitti di interesse negli enti partecipati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Corridonia ancora senza acqua potabile: PFAS sopra soglia, filtri sostituiti entro mercoledì",
+          "summary": "La sindaca Giampaoli riferisce che le analisi indicano la presenza di 4 PFAS e impediscono di revocare l'ordinanza; la sostituzione totale dei filtri a carboni sarà completata solo mercoledì. A Filottrano è stata disposta la non potabilità per bromato oltre il doppio del limite, con autobotti distribuite in paese.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/macerata/attualita-corridonia-continua-emergenza-idrica-sindaca-acqua/",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/11/28/eccesso-di-bromato-nellacqua-a-filottrano-disagi-e-file-alle-autobotti_03f33e03-d666-4bc1-ae51-2b0ce24601b7.html"
+            }
+          ],
+          "published": "2026-11-28",
+          "tags": [
+            "Acqua",
+            "Territorio"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Due emergenze idriche ravvicinate pongono il tema di controlli e infrastrutture. Domanda per un contenuto: quali investimenti e quale governance servono per un'acqua sicura nei piccoli comuni?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Perugia-Ancona, dal 3 dicembre tutta a quattro corsie",
+          "summary": "Apre il tratto umbro Valfabbrica-Casacastalda della SS318: tre chilometri, di cui 2,4 in galleria, per 135 milioni di euro, con lavori avviati a novembre 2020. Completa il raddoppio dell'asse verso l'Adriatico, considerato strategico per mobilità e sviluppo.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/perugia-ancona-fine-lavori.html",
+          "published": "2026-11-28",
+          "tags": [
+            "Infrastrutture",
+            "Mobilità"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Un'opera attesa da decenni arriva a compimento. Domanda per un contenuto: quali altre connessioni con l'entroterra marchigiano restano da completare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Commercio, nelle Marche 520 imprese in meno in un anno",
+          "summary": "Secondo i dati della Camera di Commercio, tra ottobre 2025 e ottobre 2026 le imprese commerciali attive sono scese da 25.823 a 25.303 (-2,01%). Calo in tutte le province: Ancona -138, Pesaro e Urbino -136, Macerata -121, Ascoli -70, Fermo -55; a Civitanova -30 (-2,6%).",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/11/28/commercio-calo-in-provincia-in-un-anno-121-attivita-in-meno/2131392/",
+          "published": "2026-11-28",
+          "tags": [
+            "Commercio",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "La desertificazione commerciale incide su centri storici e lavoro giovanile. Domanda per un contenuto: quali strumenti fiscali e di sostegno possono aiutare le piccole attività senza assistenzialismo?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ricostruzione, 966mila euro per le progettazioni a Castelraimondo e Mogliano",
+          "summary": "Il commissario Guido Castelli ha disposto il trasferimento all'ufficio speciale di anticipi del 20%: 626mila euro per Castelraimondo (primo stralcio di un intervento da 3,13 milioni) e 340mila per Mogliano. Servono a progettare opere di rigenerazione urbana, tra cui sottoservizi e il restauro della Fontana dei Leoni.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/macerata/attualita-ricostruzione-966mila-euro-progettazioni-castelraimondo-mogliano/",
+          "published": "2026-11-28",
+          "tags": [
+            "Ricostruzione",
+            "Comuni"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Si avviano progetti, ma resta la distanza tra stanziamenti e cantieri. Domanda per un contenuto: come misurare in modo trasparente l'avanzamento reale della ricostruzione?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Contributo affitto per genitori separati: 236 beneficiari nelle Marche",
+          "summary": "Nella regione sono ammessi 236 genitori separati o divorziati, per 557.352 euro, con i primi bonifici nei prossimi giorni. Il contributo copre il 50% dell'affitto fino a 500 euro al mese; per il 2027 il Fondo sale di 30 milioni, a 50 milioni. Il Mit ha trasmesso i decreti per 7.402 beneficiari in Italia.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/11/28/nelle-marche-236-genitori-separati-ottengono-il-contributo-affitto-557-35240-euro-in-arrivo/220064",
+          "also": [
+            {
+              "source": "Vivere Marche",
+              "url": "https://www.viveremarche.it/2026/11/28/latini-lega-genitori-separati-oltre-557-mila-euro-in-arrivo-nelle-marche/220062"
+            }
+          ],
+          "published": "2026-11-28",
+          "tags": [
+            "Welfare",
+            "Casa"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un aiuto mirato ma di dimensioni limitate rispetto al bisogno abitativo. Domanda per un contenuto: quale politica della casa può aiutare giovani e famiglie oltre ai singoli bonus?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
