@@ -1,0 +1,330 @@
+{
+  "date": "2026-11-30",
+  "label": "Lunedì 30 novembre 2026",
+  "intro": "La Spagna sceglie Feijóo e Vox e il centrodestra italiano applaude, mentre nel Golfo tengono banco Hormuz e gli attacchi Houthi; in Italia la manovra si gioca su Regioni e sanità, e nelle Marche la minoranza chiede una Commissione d'inchiesta sulla ricostruzione.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Spagna, vince il Partito popolare di Feijóo: Sánchez ammette la sconfitta",
+          "summary": "Il Pp è il primo partito e, con Vox, si avvia verso la maggioranza assoluta, con un'affluenza record intorno al 79%. Feijóo promette di governare \"per tutti gli spagnoli\"; Sánchez riconosce il risultato senza \"teorie della cospirazione\" e parla di una notte triste per il Paese.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/feijoo-governero-per-tutti-gli-spagnoli-per-chiunque-abbiano-votato_b67c5849-381d-4394-8a78-7220437fd07c.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html"
+            }
+          ],
+          "published": "2026-11-30",
+          "tags": [
+            "Spagna",
+            "Elezioni"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Il voto spagnolo ridisegna gli equilibri europei: cosa significa un governo popolari-Vox per l'Ue? Domanda per un contenuto: come si costruisce un'alternativa europeista che non sia né l'uno né l'altro blocco?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Hormuz, gli Usa dicono di aver distrutto un drone navale iraniano che doveva posare mine",
+          "summary": "Secondo il Comando Centrale Usa, i Pasdaran hanno lanciato un'imbarcazione senza equipaggio e un velivolo americano l'ha colpita con un ordigno di precisione prima che potesse posare mine. La notizia, diffusa da Centcom, non ha al momento conferme indipendenti.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/usa-distrutta-nave-iraniana-che-stava-posando-mine-nello-stretto_5b309c89-a87a-4228-83c9-1fb0d2bedf8b.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Medio Oriente",
+            "Energia"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Ogni incidente nello Stretto pesa su energia e commercio europei. Domanda per un contenuto: quale iniziativa diplomatica può prendere l'Europa invece di subire la crisi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Israele, il vertice Netanyahu-Eisenkot non produce accordi sul governo",
+          "summary": "Due ore di colloqui a Tel Aviv senza apparenti passi avanti: Netanyahu ha offerto i voti del Likud e un governo di unità con premiership a rotazione, ma Eisenkot, incaricato di trovare una maggioranza entro la prossima settimana, guida un'alleanza nata per chiudere l'era Netanyahu. I media israeliani parlano di trattative \"crollate\".",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/11/29/israele-vertice-netanyahu-eisenkot-fallisce-nessun-accordo-sul-nuovo-governo",
+          "published": "2026-11-29",
+          "tags": [
+            "Israele",
+            "Governo"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Un'instabilità politica in Israele allontana ogni sbocco negoziale nella regione. Domanda per un contenuto: l'Europa ha una voce autonoma su Medio Oriente o resta spettatrice?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Albania, secondo giorno di scontri: i manifestanti chiedono le dimissioni di Rama",
+          "summary": "Le proteste nascono a fine maggio contro un progetto di turismo di lusso da 1,6 miliardi di dollari sulla costa sud legato a una società fondata da Jared Kushner, poi si sono allargate a scuola e condizioni di vita fino a chiedere le dimissioni del premier. Sabato alcuni incappucciati hanno tentato di entrare con la forza nella banca centrale.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/video/2026/11/29/albania-secondo-giorno-di-scontri-i-manifestanti-chiedono-le-dimissioni-del-premier",
+          "published": "2026-11-29",
+          "tags": [
+            "Albania",
+            "Proteste"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "L'Albania è candidata all'adesione Ue e accordo migratorio con l'Italia incluso: la stabilità dei Balcani ci riguarda direttamente. Domanda per un contenuto: che segnale dà l'Europa a un Paese in piazza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Houthi contro l'Arabia Saudita, il Pakistan invia truppe a difesa del Regno",
+          "summary": "Gli Houthi dicono di aver colpito aeroporto di Riad, radar e impianti energetici sauditi, tra cui la raffineria Jazan e l'impianto di gas Hawiyah; la coalizione segnala missili intercettati e nessun civile ferito dai detriti. Islamabad annuncia lo schieramento di truppe per difendere sovranità e integrità territoriale saudita.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/11/29/non-si-fermano-gli-attacchi-houthi-il-pakistan-invia-truppe-per-difendere-larabia-saudita",
+          "published": "2026-11-29",
+          "tags": [
+            "Golfo",
+            "Sicurezza"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "L'allargarsi del conflitto nel Golfo mette a rischio forniture energetiche per l'Europa. Domanda per un contenuto: quanto pesa ancora la nostra dipendenza energetica dall'area?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, la maggioranza spinge incentivi per famiglie e anziani; le Regioni restano lontane",
+          "summary": "Tra i 172 emendamenti \"super segnalati\" della maggioranza ci sono crediti d'imposta del 50% e 75% per adattare le case agli ultraottantenni (FI), aiuti per maternità difficili (FdI), bonus per famiglie numerose (Noi moderati) e l'estensione del Fondo nuovi nati Inps ad adottati e affidati (Lega). Le misure sulla sanità restano lontane dalle richieste delle Regioni: dopo il ricorso alla Consulta annunciato da De Pascale, Giani e Proietti non lo escludono.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/manovra-maggioranza-spinge-nuovi-incentivi_d324ed45-1ca4-4dfb-aff6-99034cec8766.html",
+          "published": "2026-11-29",
+          "tags": [
+            "Manovra",
+            "Famiglia"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Molti interventi mirati, poca visione sulla spesa pubblica. Domanda per un contenuto: cosa chiede una manovra credibile per i giovani, oltre ai bonus?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Meloni agli \"amici\" Feijóo e Abascal: \"Pronti a lavorare insieme\"",
+          "summary": "Il centrodestra italiano festeggia il voto spagnolo: la premier parla di buon auspicio e di \"vitalità democratica\" per l'affluenza record e si dice pronta a collaborare con Pp e Vox. Salvini sottolinea la sconfitta di Sánchez e Trump definisce la sconfitta del premier una \"grande notizia\".",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Governo",
+            "Europa"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Meloni scommette su un asse con Vox e Pp. Domanda per un contenuto: che ruolo vuole avere l'Italia nell'Ue, tra Ppe e Conservatori?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità, l'Emilia-Romagna contro il governo: fondo 2027 a 146,3 miliardi, ma le Regioni ne chiedevano di più",
+          "summary": "Il Fondo sanitario 2027 è fissato a 146,3 miliardi; le Regioni avevano chiesto 6,8 miliardi in più rispetto al 2026 e la prima bozza ne stanziava la metà. Da fine ottobre devono garantire circa 800 prestazioni dei nuovi Lea senza risorse aggiuntive, e anche le Regioni di centrodestra sono in polemica con il governo.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/11/29/emilia-romagna-fondi-sanita-legge-di-bilancio-2027/",
+          "published": "2026-11-29",
+          "tags": [
+            "Sanità",
+            "Regioni"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Liste d'attesa e Lea senza fondi sono un tema che tocca i giovani. Domanda per un contenuto: dove trovare le risorse e come spenderle meglio?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Stipendi dei magistrati, il governo non può sottrarsi alla sentenza del Consiglio di Stato",
+          "summary": "Due sentenze del 2025 hanno stabilito che le retribuzioni dei magistrati erano state calcolate male; il Consiglio di Stato ha fissato al 31 gennaio il termine per il provvedimento. Nordio propone un pagamento rateizzato, mentre Tajani parla di sentenze da rispettare ma di una situazione economica non semplice.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/11/28/governo-aumento-stipendio-magistrati-meloni-non-firma-decreto-nordio-rate/",
+          "published": "2026-11-28",
+          "tags": [
+            "Giustizia",
+            "Governo"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Le sentenze vanno rispettate: è lo stato di diritto. Domanda per un contenuto: il governo può scegliere quali decisioni dei giudici applicare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Lupi agli alleati: \"Chiedere pari dignità non è elemosinare\"",
+          "summary": "All'assemblea nazionale di Noi moderati a Roma, Lupi rivendica \"pari dignità\" nel centrodestra, pur con il 2,4% alle ultime regionali. Sullo sfondo le ambizioni su Milano e Napoli per le comunali 2027.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/lupi-chiedere-pari-dignita-nel-centrodestra-non-e-fare-lelemosina_6a7d09d6-7893-4e57-98ce-2be4feda16e9.html",
+          "published": "2026-11-29",
+          "tags": [
+            "Centrodestra",
+            "Alleanze"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il centrodestra discute di spazi per i moderati. Calenda ha messo Meloni e Tajani davanti a una scelta tra Ucraina e Salvini: quale spazio resta davvero al centro liberale?",
+            "refs": [
+              {
+                "label": "Calenda su Meloni e Tajani dopo il congresso Lega – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta Ricostruzione, la minoranza deposita la richiesta di Commissione d'inchiesta regionale",
+          "summary": "Pd, M5s, Avs, Progetto Marche e Lista Ricci chiedono di far luce sui rapporti tra struttura commissariale, Regione e appalti, e sui rischi di infiltrazioni criminali nei cantieri, con conclusione al 30 aprile 2027. L'indagine della Procura di Ancona e della Guardia di finanza è in corso e le responsabilità penali non sono accertate.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/indagine_ricostruzione_marche_opposizioni_chiedono_commissione_inchiesta_regione-9920835.html",
+          "also": [
+            {
+              "source": "Vivere Marche",
+              "url": "https://www.viveremarche.it/2026/11/29/scandalo-ricostruzione-minoranza-ufficializza-la-richiesta-di-una-commissione-dinchiesta/220304"
+            }
+          ],
+          "published": "2026-11-29",
+          "tags": [
+            "Ricostruzione",
+            "Consiglio"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "La ricostruzione è la prova del governo regionale. Domanda per un contenuto: perché la trasparenza sugli appalti non può attendere i tempi della giustizia?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Civitanova, FdI sposta \"A testa alta\" a giovedì 3 dicembre per la contromanifestazione dei centri sociali",
+          "summary": "L'evento per i sei anni di governo regionale di FdI, previsto domenica, passa a giovedì 3 dicembre al Rossini per non creare disagi allo shopping natalizio. Centri sociali, Rifondazione e Avs confermano la contromanifestazione; il consigliere Borroni parla di propositi \"bellicosi\".",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/11/29/i-centri-sociali-non-ci-intimidiscono-ma-preoccupano-chi-lavora-legittime-preoccupazioni-dei-commercianti/2131676/",
+          "published": "2026-11-29",
+          "tags": [
+            "Regione",
+            "Opposizioni"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Piazza contro piazza non produce soluzioni per le Marche. Domanda per un contenuto: dopo sei anni di governo, quali risultati si possono davvero misurare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Provincia di Pesaro e Urbino, vota l'80,5% degli aventi diritto per il nuovo consiglio",
+          "summary": "Hanno votato 523 amministratori su 650 aventi diritto, di cui 47 sindaci, per eleggere 12 consiglieri; nel 2024 l'affluenza era stata dell'82,3%. La proclamazione degli eletti è prevista per il 30 novembre.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/11/29/rinnovo-consiglio-provinciale-di-pesaro-urbino-affluenza-finale-all805-per-cento/220473",
+          "published": "2026-11-29",
+          "tags": [
+            "Province",
+            "Elezioni"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Province elette solo dagli amministratori: i cittadini non votano. Domanda per un contenuto: che senso ha un ente a elezione indiretta e senza vera responsabilità politica?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Anci a Verona, i sindaci chiedono di non essere lasciati soli: le Marche regione partner",
+          "summary": "Alla 43ª assemblea nazionale Anci, aperta da Mattarella, le Marche sono una delle sei regioni partner con una folta delegazione. I sindaci rivendicano risorse e strumenti per casa, sicurezza, energia e assistenza, chiedendo di \"non lasciare soli i municipi\".",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_protagoniste_assemblea_anci_sindaci_sfide_comuni_casa_sicurezza-9921037.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Comuni",
+            "Anci"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "I Comuni gestiscono i problemi senza le leve per risolverli. Domanda per un contenuto: quali poteri e risorse servono davvero ai sindaci marchigiani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Giovagnoli (Unicam): \"Stipendi poco attrattivi, i Comuni sono svuotati\"",
+          "summary": "Il docente di Unicam indica nel blocco delle assunzioni e in retribuzioni poco attrattive la causa dell'indebolimento dei Comuni, soprattutto nelle aree interne dove sono sparite anche Province e Comunità montane. Meglio condividere servizi e funzioni che fondere i Comuni.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_amministratori_locali_professor_marco_giovagnoli_unicam_stipendi_poco_attrattivi_comuni_svuotati-9921036.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Comuni",
+            "Aree interne"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Senza competenze nei Comuni anche i fondi restano sulla carta. Domanda per un contenuto: come attrarre giovani preparati nella pubblica amministrazione locale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità privata accreditata, le associazioni dichiarano lo stato di agitazione: Confindustria Marche in campo",
+          "summary": "Oltre trenta associazioni chiedono un emendamento alla legge annuale sulla concorrenza per correggere le gare periodiche introdotte dalla legge 118/2022, che secondo loro favorirebbero grandi investitori a scapito di imprese italiane, Terzo settore e occupazione. Tra i sostenitori c'è Confindustria Marche.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/11/29/sanit-privata-accreditata-le-associazioni-chiedono-emendamento-correttivo-per-tutela-occupazione-e-continuit-delle-cure/220244",
+          "published": "2026-11-29",
+          "tags": [
+            "Sanità",
+            "Concorrenza"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Concorrenza e qualità dei servizi non sono in contrasto. Domanda per un contenuto: come tutelare i cittadini e il lavoro nella sanità accreditata?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Concessioni balneari, i Comuni devono preparare i bandi: il punto dei commercialisti a Civitanova",
+          "summary": "Il convegno dell'Ordine dei commercialisti di Macerata e Camerino ha fatto il punto su bando tipo e procedure di affidamento: un tema che interessa Civitanova, Porto Recanati e Potenza Picena, dove le concessioni vanno rinnovate con gare.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/11/29/concessioni-demaniali-marittime-incontro-dei-commercialisti-su-bandi-ed-evoluzione-normativa/2131623/",
+          "published": "2026-11-29",
+          "tags": [
+            "Balneari",
+            "Gare"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Le gare sulle concessioni sono un obbligo europeo da anni. Domanda per un contenuto: come proteggere le imprese balneari marchigiane senza violare la concorrenza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, le associazioni di categoria: \"Esclusi dalla programmazione degli eventi natalizi\"",
+          "summary": "Confcommercio, Confesercenti e Confartigianato lamentano un incontro convocato fuori tempo massimo, con inaugurazione fissata al 5 dicembre e un programma non concordato. Chiedono più concertazione tra Comune e operatori.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/confcommercio-cna-confartigianato-pesaro-il-comune-ci-ha-esclusi-dalla-programmazione-degli-eventi-natalizi/",
+          "published": "2026-11-29",
+          "tags": [
+            "Pesaro",
+            "Commercio"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il Natale è decisivo per il commercio locale. Domanda per un contenuto: come si coinvolgono davvero le imprese nelle scelte dei Comuni?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
