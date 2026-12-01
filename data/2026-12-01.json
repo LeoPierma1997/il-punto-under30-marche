@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-01",
+  "label": "Martedì 1 dicembre 2026",
+  "intro": "La manovra fa i conti con il parere critico della Bce sulle banche, mentre arriva l'ultima rata del Pnrr (28,4 miliardi) e il caro energia ferma la siderurgia; nelle Marche restano al centro l'inchiesta sulla ricostruzione e i tagli denunciati sulla sanità.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Nasce la banca internazionale per gli investimenti in difesa, guidata dal Canada",
+          "summary": "Canada, Ucraina, Turchia, Albania, Grecia, Lettonia, Lussemburgo, Romania e Belgio hanno formalizzato a Lussemburgo la Defence Security and Resilience Bank, pensata per prestiti a basso costo alle imprese della difesa. A regime il capitale dovrebbe arrivare a 100 miliardi (20 versati), ma Germania e Regno Unito non hanno aderito. Diventerà operativa dopo la ratifica di cinque Paesi, stimata in sei-nove mesi.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/11/30/il-canada-e-8-paesi-europei-lanciano-la-nuova-banca-internazionale-per-gli-investimenti-in-difesa/",
+          "published": "2026-11-30",
+          "tags": [
+            "Difesa",
+            "UE"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Mentre i grandi Paesi europei restano fuori, la difesa comune rischia di nascere a pezzi. Domanda per un contenuto: senza una politica di difesa europea, chi finanzia davvero la nostra sicurezza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Kim Jong-un in Cina in treno: prima visita di Stato di un leader nordcoreano dal 1982",
+          "summary": "Il leader nordcoreano è partito su invito di Xi Jinping, accompagnato dalla moglie e da alti funzionari del partito e del governo, tra cui la ministra degli Esteri Choe Son-hui. Secondo la stampa giapponese il convoglio ha attraversato il confine a Sinuiju-Dandong intorno alla mezzanotte. La visita è stata confermata dai media statali dei due Paesi.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/01/media-kim-in-treno-per-la-cina-prima-visita-di-stato-dal-1982_17748e02-0634-4c25-a1e0-3f239a70298c.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Asia",
+            "Cina"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "L'asse tra Pechino e Pyongyang si rafforza mentre l'Europa è ai margini. Domanda per un contenuto: che peso può avere l'UE nei grandi equilibri asiatici?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Onu, ancora stallo sulla successione a Guterres: gli Usa evocano una reggenza",
+          "summary": "Nel decimo voto informale al Consiglio di sicurezza l'ex vicepresidente costaricana Rebeca Grynspan è di nuovo la più votata, ma nessun candidato evita il veto di almeno un membro permanente. A un mese dalla fine del mandato di Guterres, l'ambasciatore Usa Mike Waltz ha parlato per la prima volta di una possibile soluzione ad interim dal 1° gennaio.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/01/onu-ancora-stallo-sulla-successione-a-guterres-waltz-evoca-linterim_d0e6d616-56dd-408d-93ba-923211611414.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Onu",
+            "Veto"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Il veto paralizza anche la scelta del vertice dell'Onu. Domanda per un contenuto: come si riforma un sistema multilaterale bloccato dal diritto di veto?",
+            "refs": []
+          }
+        },
+        {
+          "title": "La Russia proroga l'accordo sul gas con la Turchia mentre l'UE riduce le importazioni",
+          "summary": "Il vicepremier russo Novak ha detto a Istanbul che volumi e condizioni delle forniture restano invariati; i due accordi esistenti valgono circa 22 miliardi di metri cubi l'anno. Dal 1° gennaio 2027 la Turchia dovrebbe ricevere anche GNL dal produttore russo Novatek, per ora in quantità ridotte, con un aumento allo studio.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/11/30/russia-proroga-accordo-sul-gas-con-la-turchia-mentre-lue-riduce-le-importazioni",
+          "published": "2026-11-30",
+          "tags": [
+            "Energia",
+            "Russia"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Mosca cerca nuovi clienti mentre l'Europa diversifica. Domanda per un contenuto: l'Italia è davvero al riparo dalla dipendenza energetica?",
+            "refs": []
+          }
+        },
+        {
+          "title": "La Commissione UE punta al 15% della capacità di calcolo globale sull'IA entro il 2030",
+          "summary": "Von der Leyen ha presentato il rapporto dell'inviato speciale per l'IA industriale Jim Hagemann Snabe: sei settori prioritari (sanità, trasporti, agroalimentare, manifattura avanzata, robotica, difesa e spazio). La Commissione valuterà le raccomandazioni e farà il punto a marzo 2027.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/11/30/il-piano-della-commissione-ue-sullia-arrivare-al-15-per-cento-della-capacita-di-calcolo-globale-entro-il-2030/",
+          "published": "2026-11-30",
+          "tags": [
+            "IA",
+            "Competitività"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "L'Europa insegue su calcolo e IA. Domanda per un contenuto: cosa serve ai giovani europei per non restare spettatori di questa rivoluzione?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "La Bce critica la manovra: il prelievo sulle banche può irrigidire il credito",
+          "summary": "Nel parere sulla legge di bilancio la Bce avverte che il cumulo delle misure sulle banche potrebbe inasprire le condizioni di finanziamento per famiglie e imprese, anche trasferendo oneri fiscali ai mutuatari. Rilievi anche sullo spalma-crediti del Superbonus, con rischio di perdite nei bilanci delle banche e di ampio contenzioso.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Manovra",
+            "Banche"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il parere Bce mette in discussione scelte fiscali cambiate in corsa. Domanda per un contenuto: quanto costa all'economia l'incertezza delle regole?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pnrr, via libera Ue alla decima e ultima rata: 28,4 miliardi per l'Italia",
+          "summary": "Il vicepresidente della Commissione Raffaele Fitto ha annunciato la valutazione positiva dell'ultima richiesta di pagamento, pari a 28,4 miliardi: l'Italia riceverà il 100% delle risorse assegnate. Fitto sottolinea che ora la priorità è consolidare riforme e investimenti.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/30/fitto-via-libera-alla-valutazione-positiva-dellultima-rata-del-pnrr_25a93a0a-0d6e-425b-b8c7-8241c30dd04e.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Pnrr",
+            "UE"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Chiusa la stagione del Pnrr, resta da capire cosa lascia al Paese. Domanda per un contenuto: quali riforme resteranno e quali opere serviranno davvero ai giovani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Inflazione ferma al 5,5% a novembre, l'energia pesa su imprese e siderurgia",
+          "summary": "Secondo l'Istat i prezzi al consumo calano dello 0,3% sul mese ma l'inflazione resta al 5,5% annuo; i prezzi alla produzione industriale sono saliti del 16% a ottobre. Il presidente di Federacciai Gozzi annuncia lo stop della gran parte degli impianti da dicembre al 15 gennaio per i costi energetici.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/istat-a-novembre-sale-fiducia-consumatori-cala-per-imprese_019bda31-b785-4afc-8edf-d8ce0cf4a066.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Inflazione",
+            "Energia"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Il caro energia ferma le fabbriche. Domanda per un contenuto: quale politica energetica serve per tenere in Italia l'industria e i posti di lavoro?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Consiglio supremo di difesa: allarme per il Mediterraneo e per le minacce ibride",
+          "summary": "Al Quirinale, sotto la presidenza di Mattarella, il Consiglio ha indicato la necessità di evitare l'allargamento del conflitto tra Russia e Ucraina a Libia e Mediterraneo occidentale e di dotarsi di strumenti e risorse contro le offensive ibride. Il comunicato definisce «sempre più critica» la situazione a Gaza e auspica la fine della violenza dei coloni in Cisgiordania.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Difesa",
+            "Sicurezza"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Le minacce ibride richiedono competenze e risorse. Domanda per un contenuto: l'Italia investe abbastanza in sicurezza cibernetica e in formazione di nuove competenze?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Meloni riceve Merz: «Favorevoli a coinvolgere la Germania nel Gcap»",
+          "summary": "A Palazzo Chigi la premier ha dichiarato che l'Italia guarda con favore all'ingresso tedesco nel programma per il caccia di sesta generazione, da concordare con i partner fondatori Regno Unito e Giappone. Per Meloni un allargamento scritto bene può portare benefici a tutti.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-riceve-merz-favorevoli-a-coinvolgere-la-germania-nel-progetto-gcap_ae020a9f-1702-436a-9bcb-fa48f9ef8f47.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Difesa",
+            "Italia-Germania"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Un asse industriale con Berlino può rafforzare la difesa europea. Domanda per un contenuto: i progetti comuni sono la strada per una difesa europea più integrata?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta Ricostruzione, il sindaco di Tolentino chiede un tavolo al prefetto",
+          "summary": "Mauro Sclavi scriverà al prefetto per riunire sindacati, imprese, banche, Usr e il commissario Castelli sulle conseguenze dell'inchiesta della Dda di Ancona per cantieri, fornitori e cittadini. L'impresa coinvolta ha oltre 400 cantieri della ricostruzione, più di 90 a Tolentino. I sindacati degli edili chiedono la mappa dei cantieri e garanzie sugli stipendi. Le responsabilità penali non sono accertate.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/11/30/inchiesta-il-sindaco-scrive-al-prefetto-sulle-questioni-dei-pagamenti-e-le-conseguenze-per-cantieri-e-fornitori/2132210/",
+          "published": "2026-11-30",
+          "tags": [
+            "Ricostruzione",
+            "Tolentino"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Dietro l'inchiesta ci sono lavoratori, fornitori e famiglie in attesa. Domanda per un contenuto: come si tutelano cantieri e stipendi senza fermare la ricostruzione?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ricostruzione, M5S: «Inquietanti le nuove intercettazioni» e chiede che il governo riferisca",
+          "summary": "La capogruppo M5S Cataldi commenta le rivelazioni del quotidiano Domani su una conversazione intercettata tra il presidente Acquaroli e l'allora capo di gabinetto Pistarelli, poi arrestato, e chiede che il governo riferisca in Parlamento. Si tratta di giudizi politici dell'opposizione, mentre le responsabilità penali non sono accertate.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/11/30/inchiesta-ricostruzione-cataldi-m5s-inquietanti-le-nuove-intercettazioni-imbarazzante-il-silenzio-di-meloni/221394",
+          "published": "2026-11-30",
+          "tags": [
+            "Ricostruzione",
+            "Opposizione"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Il tema è la distanza tra responsabilità politica e penale. Domanda per un contenuto: quali garanzie di trasparenza servono sui fondi del sisma?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Assestamento di bilancio regionale da 544 milioni: il Pd denuncia tagli all'ospedale di Pesaro",
+          "summary": "Intervenendo in Aula come relatrice di minoranza, Micaela Vitri (Pd) sostiene che l'assestamento riduce di 51 milioni in tre anni i fondi per l'ospedale di Pesaro (da 60 milioni), taglia 129 mila euro sui nidi e riduce risorse al trasporto pubblico locale. Sono accuse dell'opposizione alla Giunta Acquaroli.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/assestamento-bilancio-vitri-pd-giunta-acquaroli-taglia-ospedale-pesaro/",
+          "published": "2026-11-30",
+          "tags": [
+            "Bilancio",
+            "Sanità"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il bilancio regionale mostra le priorità. Domanda per un contenuto: i fondi vanno ai servizi o a contributi a pioggia?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Il Bignamini resta a Falconara: garantiti ambulatorio, domiciliare e semidegenza",
+          "summary": "Dal confronto tra la sindaca Stefania Signorini e la responsabile del centro della Fondazione Don Gnocchi emerge che restano operativi i servizi di semidegenza extraospedaliera, le prestazioni ambulatoriali e l'assistenza domiciliare, anche con il nuovo centro riabilitativo di Jesi in costruzione.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/11/30/il-bignamini-resta-a-falconara-garantiti-ambulatorio-domiciliari-semi-degenza_004c9fa1-2cf6-44a4-82fb-a3b195a8918d.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Sanità",
+            "Falconara"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "I servizi di prossimità contano. Domanda per un contenuto: come si garantisce la sanità vicino ai cittadini senza sprechi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Dipendenze, 12,6 milioni in tre anni: approvato il Piano regionale",
+          "summary": "La Regione ha approvato il Piano integrato dipendenze: 7,5 milioni per sostanze e dipendenze comportamentali e 5 milioni per il contrasto al gioco d'azzardo, con attenzione a gaming e social. Per il presidente Acquaroli la sfida è prevenire, soprattutto tra i giovani.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/11/30/dodici-milioni-contro-le-dipendenze-approvato-il-piano-regionale-occhio-anche-a-gaming-e-social/2132191/",
+          "published": "2026-11-30",
+          "tags": [
+            "Dipendenze",
+            "Giovani"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "La prevenzione tra i giovani è decisiva. Domanda per un contenuto: bastano 12 milioni per scuola, famiglie e servizi sul territorio?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità privata, mobilitazione: presidio il 3 dicembre davanti alla Regione",
+          "summary": "Fp Cgil, Cisl Fp e Uil Fp Marche protestano per il contratto Aris-Aiop, scaduto dal 31 dicembre 2018, che riguarda circa 1.500 addetti in una decina di strutture. Giovedì 3 dicembre dalle 10 alle 12 presidio in piazzale Loi e richiesta di incontro all'assessore alla Sanità.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/11/30/sanit-privata-prosegue-la-mobilitazione-ancora-in-stallo-il-rinnovo-del-contratto/221145",
+          "published": "2026-11-30",
+          "tags": [
+            "Lavoro",
+            "Sanità privata"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Un contratto fermo da sette anni pesa su lavoratori e servizi. Domanda per un contenuto: che ruolo ha la Regione quando il privato accreditato eroga servizi pubblici?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Provincia di Pesaro e Urbino, vota l'80,5%: sei seggi al centrodestra, cinque al centrosinistra",
+          "summary": "Hanno votato 523 amministratori su 650 aventi diritto. Dei 12 consiglieri, sei vanno al centrodestra, uno alla lista del sindaco di Urbino e cinque al centrosinistra. Il Pd rivendica l'elezione di tre under 30.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-elezioni-provincia-pesaro-urbino-votato-amministratori/",
+          "published": "2026-11-30",
+          "tags": [
+            "Province",
+            "Elezioni"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Il voto di secondo livello rilancia il tema della rappresentanza. Domanda per un contenuto: perché i giovani amministratori restano pochi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Italia Viva Marche: «Con il centrosinistra anche alle comunali del 2027»",
+          "summary": "Il partito ribadisce la collocazione nel centrosinistra e annuncia che sosterrà la coalizione nelle comunali della primavera 2027, tra cui Porto San Giorgio, Fabriano e Jesi. Dopo le iniziative di alcuni iscritti jesini, precisa che le trattative a titolo diverso non impegnano il partito.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/politica/italia-viva-marche-centrosinistra-elezioni-comunali-jesi.html",
+          "published": "2026-11-30",
+          "tags": [
+            "Alleanze",
+            "Comunali 2027"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Le alleanze locali si definiscono già in vista del 2027. Domanda per un contenuto: quale spazio resta per una proposta riformista autonoma?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
