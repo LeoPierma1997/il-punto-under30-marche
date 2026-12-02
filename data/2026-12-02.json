@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-02",
+  "label": "Mercoledì 2 dicembre 2026",
+  "intro": "La trattativa governo-banche sulla manovra passa per Superbonus e Irap, mentre in Israele Eisenkot punta a un governo di minoranza; nelle Marche il Consiglio regionale torna sui compensi dell'ex capo di gabinetto nell'inchiesta Ricostruzione e si chiudono le indagini su Ricci a Pesaro.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Trump e Aliyev firmano la Carta strategica: gli Usa revocano i vincoli sugli aiuti all'Azerbaigian",
+          "summary": "Alla presenza del presidente azero Ilham Aliyev, Trump ha cancellato in via permanente la «Sezione 907», la norma che da oltre trent'anni limitava gli aiuti americani a Baku per il conflitto con l'Armenia, ora chiuso. Il presidente Usa l'ha definita una «fase uno» verso accordi più ampi; Washington non dovrà più rinnovare ogni anno una deroga e si apre la strada alla cooperazione nella difesa.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/02/caucaso-trump-e-aliyev-firmano-carta-strategica-gli-usa-revocano-dopo-34-anni-i-vincoli-su",
+          "published": "2026-12-02",
+          "tags": [
+            "Caucaso",
+            "Usa"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Gli Usa ridisegnano gli equilibri del Caucaso con accordi bilaterali, mentre l'Europa guarda. Domanda per un contenuto: che ruolo può avere l'UE nella stabilità di una regione che è anche corridoio energetico?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Il Qatar cerca di rilanciare i negoziati di pace tra Stati Uniti e Iran",
+          "summary": "Un portavoce del ministero degli Esteri qatariota ha detto a Doha che si lavora per «riattivare il percorso negoziale» tra Washington e Teheran, sostenendo che anche successi parziali possono aprire la strada a un accordo. Doha ha inoltre criticato l'uso degli aiuti umanitari come pressione politica e chiesto più forniture a Gaza.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/01/qatar-cerca-di-rilanciare-i-negoziati-di-pace-tra-stati-uniti-e-iran",
+          "published": "2026-12-01",
+          "tags": [
+            "Medio Oriente",
+            "Iran"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "La mediazione passa dal Golfo, non da Bruxelles. Domanda per un contenuto: quale strumento ha l'Europa per pesare nelle trattative sull'Iran?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Israele, Eisenkot verso un governo di minoranza con il sostegno politico di Trump",
+          "summary": "Gadi Eisenkot ha chiuso gli accordi con i partiti del «Change Bloc», che contano 48 seggi (ne servono 61) e hanno già diviso 17 ministeri: Bennett alle Finanze, Lapid agli Esteri, Liberman alla Difesa. Si tratta con Ebraismo Unito e con Ra'am per ottenere almeno l'astensione; l'obiettivo è presentarsi alla Knesset prima del 6 dicembre. Trump ha avuto lunedì il primo colloquio con Eisenkot.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/eisenkot-parla-per-la-prima-volta-con-trump-auspica-di-lavorare-presto_1964d886-22fd-422a-acec-1b96c683fea4.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Israele",
+            "Governo"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Un governo senza maggioranza assoluta, nato da una coalizione eterogenea: stabilità o fragilità? Domanda per un contenuto: cosa insegna all'Italia la politica delle coalizioni larghe tenute insieme dall'avversario comune?",
+            "refs": []
+          }
+        },
+        {
+          "title": "L'Estonia chiude i valichi con la Russia: camion bloccati al confine con la Lettonia",
+          "summary": "Secondo le dogane russe del Nord-Ovest erano in coda oltre 300 camion a ciascuno dei valichi di Burachki e Ubylinka. Il premier estone Kristen Michal ha definito la chiusura una questione di sicurezza nazionale, accusando Mosca di intensificare gli attacchi in Estonia e in Europa. La Russia respinge le accuse di sabotaggio e parla di «nuova Cortina di ferro».",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/01/estonia-chiude-i-valichi-con-la-russia-centinaia-di-camion-fermi-al-confine-con-la-lettoni",
+          "published": "2026-12-01",
+          "tags": [
+            "Baltico",
+            "Russia"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "La sicurezza dei confini orientali costa anche in termini economici. Domanda per un contenuto: l'Italia e l'UE sono pronte a sostenere i Paesi di frontiera con una difesa davvero comune?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Il comitato di esperti Ue: il gruppo ESN di Vannacci viola i valori fondamentali dell'Unione",
+          "summary": "Il Comitato di personalità indipendenti, con membri di Parlamento, Consiglio e Commissione, giudica in un rapporto di 16 pagine che due partiti di ESN (Forum voor Democratie e il polacco Podatek Dochodowy) commettono violazioni manifeste e gravi dei valori dell'articolo 2 del Trattato Ue. Per un terzo partito, l'ungherese Mi Hazánk, la violazione sarebbe palese, ma non è stato possibile valutarne la gravità. Il parere tocca il gruppo in cui è approdato Roberto Vannacci.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/01/tegola-per-vannacci-il-gruppo-di-estrema-destra-esn-viola-i-valori-fondamentali-dellue/",
+          "published": "2026-12-01",
+          "tags": [
+            "UE",
+            "Estrema destra"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Lo Stato di diritto non è un dettaglio tecnico. Domanda per un contenuto: dove si ferma il pluralismo quando un partito mette in discussione i valori fondanti dell'Unione?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, governo e banche trattano: ipotesi stralcio dello spalma-Superbonus e intervento sulla deducibilità Irap",
+          "summary": "Il governo non intende ridurre il contributo complessivo da 5,8 miliardi chiesto al settore finanziario, ma il dialogo è «aperto». La soluzione passerebbe per lo stralcio della spalmatura in dieci anni dei crediti Superbonus (circa 18,5 miliardi di compensazioni rinviate) e per un intervento sull'Irap, con le banche che chiedono una durata limitata della norma. L'esecutivo auspica la rinuncia ai ricorsi paventati dagli istituti.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/01/trattativa-governo-banche-si-apre-il-confronto-sullirap_31406776-8874-4c07-be6b-3ba26efc8a03.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Manovra",
+            "Banche"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una tassa temporanea che rischia di diventare strutturale e di ricadere sui clienti. Domanda per un contenuto: la manovra aiuta davvero i giovani o distribuisce piccoli bonus a molte categorie?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ex Ilva, i sindacati chiedono a Meloni un incontro urgente a Palazzo Chigi",
+          "summary": "I sindacati si appellano alla premier per un tavolo sull'ex Ilva, mentre restano aperti la gara (con i piani di Arvedi e Jindal da conoscere nel dettaglio) e l'accesso alla cassa integrazione per i lavoratori dell'indotto, al centro di un decreto in esame alla Camera. La prefettura di Taranto ha convocato un incontro il 3 dicembre con Inps, imprese, commissari e sindacati.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/i-sindacati-chiedono-a-meloni-convocazione-urgente-a-chigi-per-ex-ilva_59cfa1e5-a11c-4971-99bf-9c0a3540c245.html",
+          "also": [
+            {
+              "source": "ANSA Economia",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/litaliana-danieli-potenziale-partner-tecnologico-di-jindal-per-lex-ilva_6b795ceb-f3a2-447a-871a-89dfa9e8d930.html"
+            }
+          ],
+          "published": "2026-12-01",
+          "tags": [
+            "Ex Ilva",
+            "Lavoro"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Anni di crisi, tavoli e decreti senza una strategia industriale chiara. Domanda per un contenuto: che politica industriale serve per la siderurgia italiana nella transizione energetica?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Decreto sicurezza: emendamento dei relatori alza fino a sette anni la pena per le violenze nei cortei",
+          "summary": "In commissione Giustizia alla Camera i relatori propongono di portare da 2-5 a fino a 7 anni la pena per violenze organizzate in gruppo durante le manifestazioni, con possibilità di intercettazioni; per i danneggiamenti commessi da tre o più persone la reclusione sarebbe da 1 a 4 anni. Il Pd annuncia sub-emendamenti per cancellare la norma, la Lega rivendica la stretta contro le devastazioni.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/01/emendamento-relatori-al-decreto-sicurezzapene-fino-a-7-anni-per-i-violenti-nei-cortei_83b306b6-ff78-40b4-8b4b-547a4cc538fa.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Sicurezza",
+            "Parlamento"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Reprimere i violenti è giusto, ma senza scorciatoie sulle libertà. Domanda per un contenuto: come si distingue una norma efficace da un inasprimento di pene solo simbolico?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rai, bufera su Spotlight e Report: opposizioni e sindacato denunciano violazioni dell'autonomia editoriale",
+          "summary": "A Rainews24 la puntata di Spotlight sul condono edilizio è finita al centro delle polemiche: Fabio Rampelli (FdI) non ha risposto alle domande della cronista e ha inviato un proprio video, andato in onda integralmente su indicazione del direttore Federico Zurzolo; l'inviata ha ritirato la firma. Il Cdr e l'Usigrai protestano, il direttore parla di protesta «singolare» e respinge le accuse; le opposizioni attaccano.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/01/bufera-rai-tra-casi-spotlight-e-report-violata-lautonomia-editoriale_db9265db-0cb9-44ea-aa5c-177d9a207eb5.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Rai",
+            "Informazione"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Il servizio pubblico appartiene ai cittadini, non ai partiti di turno. Domanda per un contenuto: come si garantisce l'autonomia editoriale della Rai a prescindere da chi governa?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Campo largo, Conte: «Nessuno slittamento, solo rifiniture» su Ucraina e patrimoniale",
+          "summary": "Il leader del M5S dice che i tavoli del campo progressista hanno lavorato su tutti i settori e che restano da limare solo i punti su Ucraina e patrimoniale, mentre sul resto c'è convergenza. Venerdì è prevista una riunione dei capigruppo sul programma.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/01/conte-nel-campo-largo-nessuno-slittamento-solo-rifiniture-da-superare_5cafa0eb-7578-4ef3-acb3-ce0653ad7553.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Opposizioni",
+            "Campo largo"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Un'alleanza che rinvia i nodi su Ucraina e fisco può governare? Calenda ha criticato l'ipotesi di allearsi con Conte e punta a un centro liberale e riformista autonomo.",
+            "refs": [
+              {
+                "label": "Calenda a L'Espresso – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta Ricostruzione, in Consiglio regionale il caso dei compensi dell'ex capo di gabinetto Pistarelli",
+          "summary": "Il vicepresidente del Consiglio Enrico Piergallini ha sollevato in aula la maggiorazione del 20% (circa 90mila euro) riconosciuta tra il 2020 e il 2025 a Fabio Pistarelli, ex capo di gabinetto di Acquaroli, arrestato il 22 ottobre nell'inchiesta Ricostruzione. L'assessora al Bilancio Pantaloni ha spiegato che la norma regionale prevede una quota fino al 20% legata a obiettivi valutati da un organismo indipendente. L'opposizione protesta; le accuse dell'inchiesta non sono accertate.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/01/oltre-180mila-euro-tra-vitalizio-e-premio-produttivita-in-5-anni-la-bufera-su-pistarelli-in-consiglio-regionale/2132584/",
+          "also": [
+            {
+              "source": "Vivere Marche",
+              "url": "https://www.viveremarche.it/2026/12/01/inchiesta-ricostruzione-a-pistarelli-90-mila-euro-di-premio-per-gli-obiettivi-raggiunti-la-minoranza-acquaroli-ha-perso-il-controllo-su-tutto/222107"
+            },
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/politica/terremoto-ricostruzione-bonus-pistarelli-acquaroli.html"
+            }
+          ],
+          "published": "2026-12-01",
+          "tags": [
+            "Ricostruzione",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il tema è la trasparenza di chi gestisce i fondi della ricostruzione. Domanda per un contenuto: quali regole servono perché premi e incarichi nella pubblica amministrazione siano davvero verificabili?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ricostruzione, Cesetti (Pd): fuori i politici dalla struttura commissariale e commissione d'inchiesta subito",
+          "summary": "Il consigliere regionale Fabrizio Cesetti chiede profili esclusivamente tecnici nella struttura commissariale e l'istituzione immediata di una commissione d'inchiesta, dopo la conferma della Giunta che Sandro Cacchiarelli svolgeva una consulenza presso la struttura Sisma 2026 tramite Invitalia. L'inchiesta di Dda e Guardia di Finanza riguarda presunte infiltrazioni negli appalti post sisma, con ipotesi di corruzione e turbative d'asta, ancora da accertare.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/politica/inchiesta-ricostruzione-cesetti-pd-fuori-politica-struttura-commissariale.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Ricostruzione",
+            "Opposizione"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Competenza tecnica e separazione dalla politica sono il minimo per gestire miliardi pubblici. Domanda per un contenuto: come si blindano appalti e consulenze post sisma dal rischio di clientele?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, chiuse le indagini su Matteo Ricci e altri 26 indagati sugli affidamenti alle associazioni culturali",
+          "summary": "La Procura ha firmato il 26 novembre l'avviso di conclusione delle indagini sugli affidamenti diretti del Comune di Pesaro alle associazioni Opera Maestra e Stella Polare. Tra i 27 indagati c'è l'ex sindaco e oggi europarlamentare Pd Matteo Ricci; per i pm le irregolarità avrebbero generato popolarità e consenso. Si tratta di ipotesi accusatorie ancora da verificare in giudizio.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/01/indagine-pesaro-concluse-le-indagini-su-ricci-e-altri-26-indagati_46202884-e3f6-41b6-a5b5-feb641a8a13e.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Giustizia",
+            "Pesaro"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Garantismo e trasparenza devono stare insieme: nessuna condanna prima del giudizio, ma regole chiare sugli affidamenti. Domanda per un contenuto: come si evitano affidamenti diretti opachi senza paralizzare la cultura locale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ricostruzione, tre proroghe dall'ordinanza del commissario Castelli",
+          "summary": "Dopo l'intesa con i presidenti di Abruzzo, Lazio, Marche e Umbria, il commissario Guido Castelli ha prorogato al 31 dicembre 2026 il termine per depositare il contratto d'incarico al progettista, e al 31 dicembre 2027 le richieste di contributo per danni gravi e le domande di conservazione delle strutture temporanee delle attività economiche.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/01/proroghe-sulla-ricostruzione-privata-e-per-tenere-le-strutture-temporanee/2132557/",
+          "published": "2026-12-01",
+          "tags": [
+            "Ricostruzione",
+            "Sisma"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Le proroghe danno respiro, ma dopo anni di sisma servono tempi certi. Domanda per un contenuto: perché la ricostruzione privata resta così lenta e come semplificarla?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità Marche, a novembre prestazioni +14% sul 2025, ma il divario tra domanda e offerta «resta enorme»",
+          "summary": "L'assessore regionale alla Sanità Paolo Calcinaro ha indicato per novembre un aumento del 14% delle prestazioni rispetto allo stesso mese del 2025, oltre 20.000 tra visite ed esami in più, ammettendo però che nonostante il lavoro intenso il divario tra domanda e offerta resta ampio.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/01/prestazioni-sanitarie-nelle-marche-a-novembre-14-su-stesso-mese-2025_05637bee-a905-43bc-a91e-7f7c2377ba7f.html",
+          "published": "2026-12-01",
+          "tags": [
+            "Sanità",
+            "Liste d'attesa"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "I numeri crescono ma le liste d'attesa restano il tema per molti giovani e famiglie. Domanda per un contenuto: bastano più prestazioni o serve riorganizzare il sistema?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Jesi, primario di Urologia: Nobili (Avs) denuncia il silenzio della Giunta sulla trasparenza del bando",
+          "summary": "Il capogruppo Avs Andrea Nobili lamenta che a oltre due mesi dalla sua interrogazione del 28 settembre la Giunta non ha risposto sulla procedura dell'Ast Ancona per l'incarico quinquennale alla guida dell'Urologia di Jesi; i termini del bando scadono il 6 dicembre. Contesta anche la ravvicinata successione di procedure avviate dall'Ast.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/01/jesi-primario-di-urologia-nobili-avs-bando-in-scadenza-giunta-regionale-in-silenzio-sulla-trasparenza/221925",
+          "published": "2026-12-01",
+          "tags": [
+            "Sanità",
+            "Trasparenza"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Le nomine in sanità devono essere imparziali e verificabili. Domanda per un contenuto: come si garantisce il merito nelle nomine dei primari?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Zone franche doganali: la Regione apre la manifestazione di interesse, domande entro il 1° marzo 2027",
+          "summary": "La Regione Marche ha approvato l'avviso per raccogliere manifestazioni di interesse in vista di una o più Zone Franche Doganali intercluse. L'assessore Giacomo Bugaro precisa che non è un bando per contributi ma uno strumento di ascolto per raccogliere dati su flussi commerciali, logistica, aree idonee e investimenti.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/01/zone-franche-doganali-le-marche-avviano-la-manifestazione-di-interesse-per-rafforzare-competitivit-logistica-e-attrazione-degli-investimenti/221965",
+          "published": "2026-12-01",
+          "tags": [
+            "Imprese",
+            "Export"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Strumenti per export e logistica possono attrarre investimenti, se partono dai bisogni reali delle imprese. Domanda per un contenuto: quali infrastrutture servono per rendere le Marche competitive?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Formazione professionale, approvata la programmazione IeFP 2027/2028: 67 percorsi nelle Marche",
+          "summary": "La Giunta ha approvato l'offerta di Istruzione e Formazione Professionale: 16 corsi biennali, 15 triennali per i 14-17enni, 6 di quarto anno e 30 percorsi in sussidiarietà negli istituti professionali, con modello duale e apprendistato di primo livello. Per l'assessore Consoli è uno strumento contro la dispersione scolastica e per l'occupabilità giovanile.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/01/iefp-approvata-la-programmazione-regionale-20272028-dellofferta-formativa-di-istruzione-e-formazione-professionale/222062",
+          "published": "2026-12-01",
+          "tags": [
+            "Giovani",
+            "Formazione"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "La formazione professionale può avvicinare giovani e imprese. Domanda per un contenuto: come far sì che questi percorsi portino davvero a un lavoro stabile nelle Marche?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
