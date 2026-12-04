@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-04",
+  "label": "Venerdì 4 dicembre 2026",
+  "intro": "Attacchi al porto russo di Temryuk, tensione su un nuovo governo in Israele e solidarietà migratoria UE per il 2027; in Italia Meloni e von der Leyen sul bilancio europeo, il condono nella manovra e l'inflazione al 5,5%; nelle Marche Acquaroli risponde sull'inchiesta sisma tra proteste a Civitanova, mentre si completa la Ancona-Perugia a quattro corsie.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Esplosioni nel porto russo di Temryuk, snodo per gas e petrolio",
+          "summary": "Esplosioni sono state avvertite poco dopo la mezzanotte vicino a Temryuk, nella regione di Krasnodar, dopo un attacco attribuito presumibilmente alle forze ucraine. La fonte è il canale di monitoraggio ucraino Exilenova+, ripreso dal Kyiv Independent; non ci sono conferme ufficiali. Il porto sul Mar d'Azov è uno dei principali snodi del Sud della Russia per l'export di gas, petrolio e merci.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/esplosioni-nel-porto-russo-di-temryuk_53576d6b-0b93-4328-b593-e4f37312e3b9.html",
+          "published": "2026-12-04",
+          "tags": [
+            "Ucraina",
+            "Energia"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Colpire le infrastrutture energetiche russe: pressione legittima o rischio di escalation? Una domanda utile per un contenuto sul sostegno europeo a Kiev e sui costi dell'energia per l'Italia.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Israele, Eisenkot e i partner pronti a formare un nuovo governo",
+          "summary": "Il partito Yashar di Gadi Eisenkot fa sapere che, dopo un incontro con i leader dei partiti alleati, sono stati concordati i principi guida per formare «nel minor tempo possibile» un nuovo governo. La nota non annuncia però formalmente una coalizione da presentare al Parlamento, a tre giorni dalla scadenza fissata.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/03/eisenkot-e-i-partner-pronti-a-formare-nuovo-governo-il-prima-possibile_9535c622-4af7-491d-9247-d043322e154e.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Israele",
+            "Governo"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Cosa cambia per l'Europa e per il Mediterraneo con un nuovo esecutivo a Gerusalemme? Spunto per ragionare sul ruolo dell'UE in Medio Oriente.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Migrazione, il Consiglio UE fissa la solidarietà tra Paesi per il 2027",
+          "summary": "Il Consiglio UE ha definito i criteri del meccanismo di solidarietà annuale previsto dal nuovo patto sulla migrazione: per il 2027 la soglia è di 300mila ricollocamenti. Le forme di contributo sono ricollocamenti, sostegno finanziario e misure alternative come personale e consulenze. Cipro, Grecia, Italia e Spagna, riconosciute sotto pressione migratoria, potranno chiedere aiuto ed essere esentate dall'obbligo di prestarne.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/03/immigrazione-il-consiglio-ue-definisce-i-criteri-di-solidarieta-tra-paesi-per-il-2027/",
+          "published": "2026-12-03",
+          "tags": [
+            "Migrazione",
+            "UE"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Il patto migratorio europeo entra nella fase operativa: l'Italia ne è beneficiaria. Domanda per un contenuto: serve più Europa nella gestione dei flussi, e con quali regole certe?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Gaza, piogge torrenziali allagano tende e rifugi: l'ONU chiede più aiuti",
+          "summary": "Con circa due terzi della popolazione di Gaza in tende o strutture di fortuna, il maltempo espone i residenti al freddo. Il segretario generale ONU Guterres ha sollecitato Israele a consentire l'ingresso immediato di tende, pompe e mezzi pesanti e ha chiesto più valichi e finanziamenti urgenti. Gli operatori umanitari hanno posato oltre 61.500 sacchi di sabbia in 12 ore.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/video/2026/12/04/gaza-piogge-torrenziali-allagano-tende-e-rifugi-onu-chiede-piu-aiuti-e-valichi",
+          "published": "2026-12-04",
+          "tags": [
+            "Gaza",
+            "Aiuti"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Emergenza umanitaria e ruolo dell'Europa: che cosa può fare concretamente l'UE per garantire accessi e aiuti? Un tema da trattare senza slogan.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Caso Nvidia, Huang ammette: chip contrabbandati in Cina",
+          "summary": "Davanti alla commissione bancaria del Senato USA, nella prima testimonianza pubblica da quando è esploso il caso, il CEO di Nvidia Jensen Huang ha detto di credere che computer con i chip dell'azienda vengano contrabbandati. Ha riconosciuto la necessità di rafforzare i protocolli di sicurezza. L'audizione segue di due giorni un interrogatorio a porte chiuse di quasi 12 ore da parte di membri della Camera.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/03/caso-nvidia-huang-ammette-contrabbando-di-chip-durante-audizione-al-senato-usa",
+          "published": "2026-12-03",
+          "tags": [
+            "Tecnologia",
+            "USA-Cina"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Chip avanzati e controlli sulle esportazioni: un esempio di come tecnologia e geopolitica si intreccino. Spunto: l'Europa ha una strategia sui semiconduttori e sulla sicurezza tecnologica?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Meloni a von der Leyen: «Serve un bilancio Ue equilibrato»",
+          "summary": "Dopo gli incontri con Macron e Merz, la presidente della Commissione von der Leyen ha visto Meloni a Palazzo Chigi per circa un'ora per ricucire lo strappo dell'ultimo Consiglio europeo. La premier ha ribadito la «linea rossa»: l'Italia firmerà un accordo sul bilancio pluriennale solo con condizioni dignitose e rispondenti agli interessi nazionali. Domenica Meloni riceverà ad Atreju Marine Le Pen, che cercherà sostegno per rallentare l'iter.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/meloni-riceve-von-der-leyen-serve-un-accordo-equilibrato-sul-bilancio_4aa4e48f-5900-4697-8e4f-874439aee3d7.html",
+          "published": "2026-12-04",
+          "tags": [
+            "Bilancio Ue",
+            "Governo"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il bilancio UE decide risorse per coesione, ricerca e giovani. Domanda per un contenuto: è nell'interesse dell'Italia bloccare il negoziato o contribuire a migliorarlo da protagonista?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra, la maggioranza difende il condono edilizio, resta il nodo sanità",
+          "summary": "La maggioranza difende la mediazione sul condono: tempi definiti ai Comuni per chiudere le pratiche pendenti dei condoni 1985, 1994 e 2003, con silenzio-assenso oltre il termine. Salvini indica ottobre 2027 e aprile 2028 e boccia la data del 31 dicembre 2028 proposta da FdI. Le opposizioni si preparano a dare battaglia, i Comuni lamentano di essere lasciati soli, e la sanità resta il punto irrisolto mentre si avvicina lo sciopero di medici e infermieri del 5 dicembre.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/primo-pacchetto-di-20-emendamenti-del-governo-da-scuola-a-minacce-ibride_ec5bda4c-3095-4037-8759-0096e597a1c0.html",
+          "published": "2026-12-04",
+          "tags": [
+            "Manovra",
+            "Sanità"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Condono e sanità: dove vanno le priorità della manovra? Spunto per un contenuto che confronti le risorse dedicate alle sanatorie con quelle per il personale sanitario e per i giovani.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Salvini: «Meloni e Tajani mollino i socialisti in Europa»",
+          "summary": "Dalla sede della Lega a Milano, Salvini auspica che conservatori di Meloni e popolari di Tajani costruiscano al Parlamento europeo una maggioranza di centrodestra con Le Pen, Abascal e la Lega, lasciando i socialisti: sarebbe, dice, «rivoluzionario». Il giorno prima Bardella aveva definito Meloni «grandissima dirigente europea».",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/salvini-in-europa-meloni-e-tajani-mollino-i-socialisti-sarebbe-una-rivoluzione_dee5a0db-fb19-4872-9c7f-333934e60c5c.html",
+          "published": "2026-12-04",
+          "tags": [
+            "Europa",
+            "Centrodestra"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "L'ipotesi di una maggioranza spostata a destra a Bruxelles riguarda l'europeismo dell'Italia. Domanda per un contenuto: quale maggioranza europea serve per Ucraina, mercato unico e bilancio?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ocse: Italia record per aumento dell'inflazione, al 5,5% a ottobre",
+          "summary": "L'Ocse segnala che l'Italia ha registrato il maggior incremento dell'inflazione tra i Paesi dell'area: +1,3 punti, fino al 5,5% a ottobre 2026, il livello più alto da luglio 2023. Aumenti superiori a 0,5 punti anche in Australia, Belgio, Estonia, Finlandia e Grecia.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/ocse-italia-record-per-aumento-inflazione-sale-al-55-ad-ottobre_e3918e36-8ac2-49c8-8196-cc2f3f8e5ff1.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Inflazione",
+            "Economia"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Prezzi in rialzo e potere d'acquisto di giovani e famiglie: quali misure strutturali, oltre ai bonus, aiutano salari e lavoro? Un tema concreto per i social.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Campo largo, primarie a Milano e tavolo sul programma nazionale",
+          "summary": "La segretaria del Pd Schlein ha assicurato che a Milano le primarie per il candidato sindaco si faranno, con tempi e regole decisi dal partito locale; Mario Calabresi ha presentato il suo programma e il sindaco Sala chiede di chiarire presto le modalità di voto. A Roma i capigruppo del centrosinistra proseguono il lavoro sul programma, con nodi ancora aperti su Ucraina e patrimoniale.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/il-campo-largo-riparte-da-milano-con-le-primarie-calabresi-presenta-il-programma_586c1780-c0b2-40f5-b303-e9cdc7753c7d.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Opposizioni",
+            "Primarie"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Un campo largo ancora diviso su Ucraina e patrimoniale: che offerta riformista resta per gli elettori moderati? Domanda per un contenuto.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta sisma, Acquaroli: «Diffamatorio accusarci di aver fatto entrare la mafia»",
+          "summary": "Intervenendo a Civitanova Marche all'iniziativa di FdI «A testa alta», il presidente della Regione Francesco Acquaroli ha respinto le accuse di aver favorito infiltrazioni nella ricostruzione, definendole «diffamatorie». Ha distinto tra ricostruzione pubblica e privata, sostenendo che le infiltrazioni, per quanto letto, riguarderebbero quella privata. L'inchiesta è in corso e le accuse non sono accertate.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/03/inchiesta-sisma-acquaroli-diffamatorio-accusarci-di-aver-fatto-entrare-la-mafia_166b89d6-f22e-4d16-afb1-c5ee1051755f.html",
+          "published": "2026-12-04",
+          "tags": [
+            "Ricostruzione",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Fiducia nelle istituzioni e controlli sui subappalti nella ricostruzione: domanda per un contenuto sulle regole di trasparenza e vigilanza che servono nelle Marche.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Civitanova, tensione tra centri sociali e polizia alla protesta contro la giunta",
+          "summary": "Centinaia di manifestanti hanno protestato davanti al teatro Rossini contro la giunta regionale dopo l'inchiesta sulla ricostruzione. Contro gli agenti in assetto antisommossa sono stati lanciati uova, arance, vernice e petardi; il corteo è stato respinto con gli scudi e lo schieramento delle forze dell'ordine è stato rafforzato.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/03/protesta-nelle-marche-dopo-inchiesta-sisma-tensione-tra-centri-sociali_749ee672-1a01-4b22-88af-b92bcd07b167.html",
+          "published": "2026-12-04",
+          "tags": [
+            "Protesta",
+            "Sicurezza"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Protesta politica legittima e violenza non convivono: spunto per un contenuto sul confronto democratico e sul rispetto delle forze dell'ordine.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Confindustria Ancona, Fermo e Macerata verso l'unificazione",
+          "summary": "Prima assemblea congiunta a Civitanova Marche, con il presidente nazionale Orsini, per avviare il progetto di unione delle tre territoriali: 1.200 imprese e 50mila addetti, oltre il 60% di industria ed export marchigiani, il tredicesimo polo territoriale di Confindustria. I presidenti puntano su competenze, rapporto tra scuole, Its, università e imprese e formazione continua per le Pmi.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/03/confindustria-territoriali-di-ancona-fermo-e-macerata-verso-lunificazione_4ad8e71d-b06d-4122-a365-e49aa6ff8c08.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Industria",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Aggregarsi per pesare di più: il progetto punta su formazione e competenze. Domanda per un contenuto: come legare davvero imprese, Its e università per i giovani marchigiani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ancona-Perugia, completata a quattro corsie l'intera direttrice",
+          "summary": "Inaugurato il tratto Valfabbrica-Casacastalda sulla SS 318: con questa apertura, secondo Anas, l'intera direttrice Perugia-Ancona è a quattro corsie. Il raddoppio, da 147,6 milioni di euro, è lungo 3,1 km, di cui 2,4 in galleria, con due viadotti.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/ancona-perugia-4-corsie-oggi-taglio-nastro.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Infrastrutture",
+            "Anas"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Un'opera che collega due regioni e le aree interne: quali altre infrastrutture mancano alle Marche, dall'entroterra ai porti? Spunto per un contenuto sul territorio.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ancona, la giunta approva il bilancio di previsione 2027-2029",
+          "summary": "Il bilancio 2027 prevede 99 milioni di euro di investimenti (circa 13 di mutui) e 124 milioni di parte corrente, con tariffe comunali invariate. Il sindaco Silvetti sottolinea le risorse per il percorso verso Capitale italiana della Cultura 2028. Il documento andrà al Consiglio comunale entro dicembre.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/03/comune-di-ancona-la-giunta-delibera-il-bilancio-di-previsione-2027-2029_87d54264-45b1-4a46-96ed-4b54efae9f9f.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Ancona",
+            "Bilancio"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Bilanci comunali e Capitale della Cultura 2028: quanto di questi investimenti ricade su giovani, lavoro e servizi? Domanda per un contenuto.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Tumore del pancreas, la Regione si prepara all'accesso al farmaco Daraxonrasib",
+          "summary": "La Regione Marche si prepara a rendere disponibile il daraxonrasib, farmaco per il tumore del pancreas metastatico inserito dall'Aifa tra quelli erogabili dal SSN. Gli oncologi regionali hanno avviato il confronto sul percorso di accesso: potranno riceverlo pazienti adulti già trattati con almeno una terapia, secondo i criteri Aifa.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/03/tumore-pancreas-la-regione-si-prepara-a-garantire-laccesso-al-farmaco-daraxonrasib_ffc97920-ef85-4c20-ba50-1d415f5e6bc5.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Sanità",
+            "Farmaci"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Tempi di accesso alle nuove cure: quanto conta la rapidità regionale nell'applicare le decisioni nazionali? Spunto per un contenuto sulla sanità marchigiana.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità picena promossa da Agenas: Ascoli e San Benedetto al top",
+          "summary": "Il Programma nazionale esiti 2026 di Agenas, su 1.066 strutture e dati del 2025, conferma l'alta qualità degli ospedali Mazzoni di Ascoli e Madonna del Soccorso di San Benedetto, senza aree critiche. L'Ast di Ascoli segnala anche un aumento del 7% delle prestazioni ambulatoriali nell'ultimo anno.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/03/sanita-picena-promossa-da-agenas-gli-ospedali-di-ascoli-e-san-benedetto-al-top_20d3df45-b9a7-43ae-89dc-81f9bb41b011.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Sanità",
+            "Agenas"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Eccellenze locali e liste d'attesa: i dati Agenas dicono anche dove migliorare? Domanda per un contenuto basata su numeri verificabili.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Termovalorizzatore nelle Marche, Senigallia dice no a Corinaldo",
+          "summary": "Il centrodestra di Senigallia ribadisce dopo una mozione congiunta che la termovalorizzazione è una necessità per la Regione, ma che Corinaldo e la vallata non sono il luogo adatto. Il nuovo Piano regionale dei rifiuti è arrivato dopo circa undici anni senza strumenti organici di programmazione.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/politica/termovalorizzatore-marche-senigallia-contraria-corinaldo.html",
+          "published": "2026-12-03",
+          "tags": [
+            "Rifiuti",
+            "Territorio"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Tutti riconoscono la necessità dell'impianto, nessuno lo vuole vicino: come si decide su un'opera strategica senza fermarsi alla sindrome Nimby? Domanda per un contenuto.",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
