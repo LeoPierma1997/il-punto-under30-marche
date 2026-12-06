@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-06",
+  "label": "Domenica 6 dicembre 2026",
+  "intro": "Dallo Stretto di Hormuz, dove i Pasdaran dicono di aver colpito cinque petroliere, ad Atreju, dove Meloni annuncia 2,5 miliardi contro il caro bollette; nelle Marche il centrodestra difende Acquaroli sull'inchiesta Ricostruzione e si prepara la manovra regionale da sei miliardi.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Hormuz, i Pasdaran dicono di aver colpito cinque petroliere; precipita un F-16 americano",
+          "summary": "I Guardiani della Rivoluzione iraniani sostengono che cinque petroliere siano state colpite da esplosioni e incendi mentre trasbordavano greggio su rotte che Teheran considera vietate, nella parte orientale dello Stretto di Hormuz. Nelle stesse ore un F-16 statunitense è caduto nello Stretto: il pilota, in buone condizioni, è stato soccorso con l'aiuto di un drone navale e la causa è in corso di accertamento. La tensione resta alta a dieci mesi dall'avvio della guerra americana contro l'Iran.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/pasdaran-cinque-petroliere-colpite-mentre-tentavano-di-attraversare-hormuz_9c81b52f-8d3a-4eaf-be8d-993b9e76a2f3.html",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/05/f-16-usa-precipita-nello-stretto-di-hormuz-pilota-salvo-grazie-a-un-drone-navale"
+            }
+          ],
+          "published": "2026-12-05",
+          "tags": [
+            "Medio Oriente",
+            "Energia"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Quanto costa all'Europa, in bollette e sicurezza, un Hormuz instabile? Spunto: perché senza una politica estera e di difesa comune restiamo spettatori di crisi che pesano sui nostri conti.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Venezuela, attaccato il corteo di Machado: la presidente ad interim Rodriguez invita alla calma",
+          "summary": "Il corteo della leader dell'opposizione e premio Nobel per la pace Maria Corina Machado è stato bersagliato da lanci di pietre a Guanare, nell'ovest del Paese, durante un viaggio per chiedere elezioni libere già dal 2027. La presidente ad interim Delcy Rodriguez ha chiesto la fine della «violenza politica» da entrambe le parti, mentre Machado ha parlato di «regime criminale che sta morendo».",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/venezuela-attacco-al-corteo-di-machado-rodriguez-invita-alla-calma_8e9f4ada-f9a2-4a7f-8f6a-c32a1a5cfb4d.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Venezuela",
+            "Democrazia"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Elezioni libere e opposizione che può manifestare senza essere aggredita: sono la misura minima di una democrazia. Che ruolo può avere l'Europa per chiederle in modo credibile?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Euro digitale, l'intesa Ue è vicina: mercoledì il negoziato finale",
+          "summary": "Parlamento europeo e Consiglio puntano a chiudere mercoledì 9 dicembre il negoziato sull'euro digitale. Tra gli ultimi nodi c'è la tutela di chi rischia di restare escluso dai servizi bancari per sanzioni di Paesi terzi, come gli Stati Uniti, non riconosciute dall'Ue: si va verso il principio dell'accesso universale alla moneta digitale della Bce, ma le misure operative potrebbero slittare. Si valuta anche una clausola di revisione.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html",
+          "published": "2026-12-05",
+          "tags": [
+            "Euro digitale",
+            "UE"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una moneta digitale europea è anche una questione di autonomia strategica dai circuiti di pagamento extra-Ue. Come spiegarlo ai giovani, che già pagano quasi solo in digitale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Mark Carney riceverà il premio Carlo Magno per i legami Canada-Ue",
+          "summary": "Il premio Carlo Magno 2027 va al premier canadese Mark Carney, primo canadese e non europeo a riceverlo; la cerimonia è prevista a maggio ad Aquisgrana. Per il presidente del comitato Armin Laschet è importante che le «medie potenze uniscano le forze» davanti ai tentativi di dominio di Russia, Stati Uniti e Cina.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/05/mark-carney-ricevera-il-premio-carlo-magno-per-i-legami-canada-ue",
+          "published": "2026-12-05",
+          "tags": [
+            "UE",
+            "Canada"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "In un mondo di grandi potenze, l'Europa ha bisogno di alleanze tra Paesi affini. Quali accordi commerciali e di difesa dovremmo costruire con partner democratici?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Mercosur, Lula avverte Milei: gli accordi unilaterali «superano la linea rossa»",
+          "summary": "Il presidente brasiliano Lula ha detto che l'Argentina e l'Uruguay stanno oltrepassando una «linea rossa» negoziando accordi commerciali per conto proprio, e che il Brasile potrebbe fare lo stesso. Milei ha definito il Mercosur «obsoleto» e rivendica la libertà di trattare, puntando a un'intesa di libero scambio con gli Stati Uniti. Lo scontro coincide con l'inizio della presidenza di turno argentina del blocco.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/04/mercosur-lula-avverte-milei-gli-accordi-commerciali-unilaterali-superano-la-linea-rossa",
+          "published": "2026-12-04",
+          "tags": [
+            "Mercosur",
+            "Commercio"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Un blocco commerciale regge se le regole comuni valgono per tutti: lezione utile anche per l'Ue, mentre cerca di chiudere accordi con l'America Latina.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Atreju, Meloni apre la campagna elettorale e annuncia 2,5 miliardi contro il caro bollette",
+          "summary": "Dal palco di Atreju la premier ha attaccato il «campo largo» e annunciato un nuovo intervento da circa 2,5 miliardi per ridurre la bolletta elettrica delle famiglie, «pronto nelle prossime settimane» e forse già prima di Natale. Il segretario del Pd Schlein ha replicato elencando promesse non mantenute (Albania, accise, pensioni a mille euro) e chiedendo al governo di farsi da parte. Fdi prepara una conferenza programmatica a marzo a Milano.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_3bd7e1fa-c580-40fc-ba88-db5a247600fb.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/laffondo-del-centrosinistra-meloni-lontana-dal-paese-dice-solo-bugie_963a90b0-b3bf-4876-889a-921e6e7de8a0.html"
+            }
+          ],
+          "published": "2026-12-05",
+          "tags": [
+            "Governo",
+            "Bollette"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "2,5 miliardi di sostegni una tantum o una riforma strutturale dei costi dell'energia? Spunto: la differenza tra tamponare il caro bollette e abbassarlo davvero con più rinnovabili, nucleare e rete.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità, Fdi mette in dubbio il dato Istat su 5,6 milioni di rinunce alle cure",
+          "summary": "Il capogruppo di Fdi al Senato Lucio Malan ha definito «tutto da verificare» il dato Istat, dal rapporto Bes di ottobre, secondo cui oltre 5,6 milioni di persone hanno rinunciato ad almeno una prestazione sanitaria. Pd e M5s hanno risposto con durezza («parole surreali»). Meloni ha intanto rivendicato il rinnovo del contratto di medici e sanitari, con 560 euro in più al mese.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/i-dubbi-di-fdi-sui-dati-istat-sulla-sanita-insorgono-pd-e-m5s_81dde385-b799-42f9-9be7-faf084542737.html",
+          "also": [
+            {
+              "source": "ANSA Economia",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/meloni-ai-medici-in-piazza-ha-gia-dato-risposte-lultimo-cdm_5d6c8b71-f1d0-485c-8c76-5d45a2c35595.html"
+            }
+          ],
+          "published": "2026-12-05",
+          "tags": [
+            "Sanità",
+            "Dati"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Se non ci fidiamo delle statistiche ufficiali, come si governa? Spunto: partire dal dato (liste d'attesa, rinunce alle cure) per proporre riforme concrete del Ssn.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Condono edilizio in manovra: come funzionerebbe il «condono dei condoni»",
+          "summary": "Il governo prepara un emendamento alla legge di bilancio per smaltire le pratiche rimaste aperte dai condoni del 1985, 1994 e 2003. Chi vuole aderire dovrebbe riattivare la vecchia domanda entro circa aprile 2027 e pagare un contributo straordinario ancora da definire; i comuni avrebbero termini differenziati, con silenzio-assenso se non rispondono. Non sono previsti fondi per rafforzare il personale, e i dettagli non sono definitivi.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/04/governo-accordo-condono-silenzio-assenso-legge-di-bilancio-2027/",
+          "published": "2026-12-04",
+          "tags": [
+            "Condono",
+            "Manovra"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un nuovo condono premia chi ha violato le regole e scarica la burocrazia sui comuni. Che messaggio dà a chi le regole le rispetta, a partire dai giovani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Avio, la vendita a Iceye manda in confusione il governo",
+          "summary": "Secondo la ricostruzione del Post, l'offerta della società finlandese Iceye per Avio, azienda italiana dello spazio, ha colto di sorpresa i ministri: Urso e Giorgetti non sapevano dell'operazione, di cui si è discusso tra Leonardo e Palazzo Chigi, e sono emerse consulenze di due ex ministri. Il caso mostra un governo che procede in ordine sparso su un settore strategico.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/04/avio-governo-montecit/",
+          "published": "2026-12-04",
+          "tags": [
+            "Industria",
+            "Spazio"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Chi decide sulla politica industriale dello spazio? Spunto: servono regole chiare e una strategia europea, non decisioni prese in ordine sparso.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Amazon logistica, accordi con Cgil, Cisl e Uil su premi, tecnologie e tutele",
+          "summary": "Per circa 14mila lavoratori di Amazon logistica Italia sono stati firmati tre accordi: premi di risultato fino a 1.100 euro nel 2027, regole sull'uso delle tecnologie con divieto di profilazione dei lavoratori, stabilizzazione dell'occupazione e maggiori tutele per malattie gravi e congedi per la cura dei figli.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/sindacati-siglati-con-amazon-italia-logistica-accordi-su-sicurezza-salute-e-tutele_15576c0f-ff7a-4f7a-96e2-0859ac1212a1.html",
+          "published": "2026-12-05",
+          "tags": [
+            "Lavoro",
+            "Sindacati"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Contrattazione, premi legati alla produttività e tutela dei dati dei lavoratori: un modello replicabile nel resto della logistica e nei lavori digitali dei giovani?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta Ricostruzione, il centrodestra fa quadrato su Acquaroli, il Pd chiede una commissione d'inchiesta",
+          "summary": "I partiti del centrodestra che guidano la Regione hanno respinto le richieste di dimissioni del presidente Acquaroli, parlando di «macchina del fango» dopo l'arresto per corruzione dell'ex capo di gabinetto Fabio Pistarelli (accuse ancora da accertare in giudizio). Il Pd riconosce l'onestà personale di Acquaroli ma chiede una commissione d'inchiesta sugli aspetti politici e, per Cesetti, anche le dimissioni del commissario Castelli. Polemica sull'eurodeputato Ciccioli, che davanti alla piazza di Civitanova ha detto «scemi».",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/regione_marche_centrodestra_difende_acquaroli_basta_macchina_fango_niente_dimissioni-9932056.html",
+          "also": [
+            {
+              "source": "Corriere Adriatico",
+              "url": "https://www.corriereadriatico.it/marche/marche_pd_attacco_centrodestra_regione_morani_cesetti_atim_svem_post_sisma_cos_altro_deve_succedere-9932053.html"
+            },
+            {
+              "source": "Cronache Maceratesi",
+              "url": "https://www.cronachemaceratesi.it/2026/12/05/ho-detto-scemi-e-ricci-ai-manifestanti-per-un-fumogeno-lanciato-vicino-a-me-pistarelli-sindrome-da-ex-politico/2134356/"
+            }
+          ],
+          "published": "2026-12-05",
+          "tags": [
+            "Ricostruzione",
+            "Regione"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Le responsabilità penali le accerta la magistratura, quelle politiche spettano alla politica. Spunto: trasparenza sugli appalti del post sisma e controlli preventivi, non solo difese d'ufficio o processi in piazza.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Bilancio regionale, la manovra da sei miliardi in Consiglio dopo Natale: scontro sui tempi",
+          "summary": "La legge di bilancio 2027-2029 arriverà in commissione il 14 dicembre e in aula il 28 e 29 dicembre, primo atto importante dopo l'inchiesta Ricostruzione. Il Pd Piergallini giudica i tempi «inaccettabili» per una manovra da sei miliardi; la presidente della commissione Marcozzi (Fi) ribatte che consiglieri e opposizione possono lavorare sul testo.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_bilancio_regionale_manovra_scontro_opposizione_maggioranza_cosa_succede-9933886.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Bilancio",
+            "Consiglio regionale"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Sei miliardi meritano un esame serio. Spunto: quali priorità per i giovani marchigiani (lavoro, casa, trasporti, sanità) emergono dal bilancio e quanto spazio ricevono?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Uncem, Meloni: dalla ricostruzione dell'Appennino centrale a una politica per la montagna",
+          "summary": "All'assemblea nazionale dell'Uncem la premier ha indicato nella ricostruzione dell'Appennino centrale il punto di partenza per una nuova politica nazionale per la montagna. Il commissario Castelli lo ha letto come riconoscimento del ruolo strategico delle aree interne e ha citato NextAppennino e il «diritto a restare» in vista della programmazione europea 2028-2034.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/05/assemblea-uncem-la-premier-meloni-dalla-ricostruzione-dellappennino-centrale-a-una-nuova-politica-per-la-montagna/2134327/",
+          "published": "2026-12-05",
+          "tags": [
+            "Entroterra",
+            "Montagna"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Il «diritto a restare» vale se ci sono servizi, lavoro e connessioni per i giovani delle aree interne. Come misurare i risultati, al di là degli annunci?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Caro materiali, dal Mit altri 14,7 milioni per le opere pubbliche marchigiane",
+          "summary": "Il ministero delle Infrastrutture ha riconosciuto ammissibili richieste del Fondo per la prosecuzione delle opere pubbliche per circa 14,7 milioni a 32 stazioni appaltanti marchigiane, di cui 8,9 alla Regione. Tra le opere figurano il nuovo ospedale di Fermo e interventi per le università di Macerata e Politecnica delle Marche. A livello nazionale le richieste ammissibili sono 1.071, per oltre 1,06 miliardi.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/05/caro-materiali-per-opere-pubbliche-per-le-marche-dal-mit-altri_03f61be1-bb0b-42a9-85a7-9936323ca533.html",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/attualita/regione-univpm-rettorato-soldi-mit-matteo-salvini.html"
+            }
+          ],
+          "published": "2026-12-05",
+          "tags": [
+            "Infrastrutture",
+            "Fondi"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Il caro materiali non deve fermare ospedali e università. Spunto: tempi certi di cantiere e monitoraggio pubblico dell'avanzamento dei lavori.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Zes Marche, un anno dopo: 122 milioni di investimenti e oltre mille posti stimati",
+          "summary": "L'assessore allo Sviluppo economico Bugaro rende noti i numeri del primo anno di Zona economica speciale: 14 autorizzazioni già rilasciate (33,34 milioni, 236 posti) e altre 17 in arrivo (89,06 milioni, 928 posti), per 122 milioni e 1.164 posti di lavoro stimati. Bugaro rivendica la scelta contestata dal centrosinistra e valorizza l'autorizzazione unica.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_zes_investimenti_posti_lavoro_sviluppo-9933894.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Zes",
+            "Lavoro"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Posti di lavoro stimati non sono posti di lavoro creati. Spunto: monitorare quanti diventano occupazione stabile e qualificata per i giovani.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Vigili del fuoco, anche nelle Marche adesione allo sciopero del 19 dicembre",
+          "summary": "I sindacati Conapo, Fns Cisl e Confsal Vvf annunciano l'adesione del personale marchigiano allo sciopero nazionale del 19 dicembre dopo il fallimento della conciliazione al Viminale. Protestano contro l'esclusione dalle misure della manovra per le forze di polizia (oltre 90 milioni all'anno) e chiedono 11 milioni annui, fondi per gli straordinari e assunzioni.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/vigili_del_fuoco_sciopero_marche_non_chiediamo_privilegi_equita_pari_dignita-9931742.html",
+          "published": "2026-12-04",
+          "tags": [
+            "Sicurezza",
+            "Sindacati"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Chi garantisce il soccorso pubblico merita risorse adeguate. Spunto: dove trovare le coperture in manovra, e con quali priorità.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Confindustria, Ancona, Macerata e Fermo insieme: prima assemblea unitaria a Civitanova",
+          "summary": "Circa 700 persone all'Eurosuole Forum di Civitanova per la prima assemblea della futura Confindustria che riunirà Ancona, Macerata e Fermo. Il presidente nazionale Orsini ha definito i campanilismi «il problema italiano» e invitato a fare una «fusione a caldo», condivisa. Presenti Acquaroli e vari assessori regionali.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/confindustria_fusione_macerata_ancona_fermo_presidente_nazionale_orsini-9929883.html",
+          "published": "2026-12-04",
+          "tags": [
+            "Imprese",
+            "Confindustria"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Unire rappresentanze e servizi per pesare di più nel dibattito su infrastrutture, energia e lavoro. Vale anche per gli enti locali e le Province?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Scuole superiori di Pesaro Urbino al freddo: polemica, la Provincia alza la temperatura",
+          "summary": "Dopo le segnalazioni di famiglie e studenti da Campus, liceo Marconi, Urbino e altri istituti, Avs denuncia che la Provincia spegnerebbe i termosifoni alle 11 per mancanza di risorse, con ragazzi a scuola fino alle 16.40. La Provincia ha annunciato correttivi dopo il ponte dell'Immacolata e l'aumento della temperatura.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/scuole-superiori-pesaro-urbino-freddo-polemica-provincia-temperatura-riscaldamento/",
+          "published": "2026-12-05",
+          "tags": [
+            "Scuola",
+            "Province"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Aule fredde sono un problema di diritto allo studio e di finanza locale. Spunto: le Province hanno risorse adeguate per gestire edifici scolastici?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
