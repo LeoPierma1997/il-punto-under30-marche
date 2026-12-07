@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-07",
+  "label": "Lunedì 7 dicembre 2026",
+  "intro": "Eisenkot presenta alla Knesset il governo di minoranza in Israele, mentre Le Pen e Salvini fanno asse ad Atreju e Draghi richiama l'Europa all'azione; nelle Marche l'inchiesta sugli affidi di Pesaro, i dati Agenas sugli ospedali e il piano per l'inceneritore.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Israele, Eisenkot presenta un governo di minoranza per chiudere l'era Netanyahu",
+          "summary": "Gadi Eisenkot, leader del partito Yashar, ha informato il presidente Herzog che porterà alla Knesset il suo governo di minoranza per la fiducia: il voto è atteso lunedì. Ha 47 deputati su 61 necessari e dipenderà dall'appoggio esterno delle liste arabo-israeliane, che hanno 19 seggi. Netanyahu attacca chi lo sosterrà, parlando di «governo del disastro».",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/06/eisenkot-annuncia-un-governo-di-minoranza-in-israele-per-chiudere-lera-netanyahu",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/eisenkot-annuncia-a-herzog-il-nuovo-governo_7807d720-23f4-4a1e-980d-de728f70dc14.html"
+            }
+          ],
+          "published": "2026-12-06",
+          "tags": [
+            "Israele",
+            "Governo"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Un cambio di leadership a Gerusalemme può riaprire spazi diplomatici su Gaza e sul Medio Oriente? Domanda utile per un contenuto sul ruolo che l'Europa dovrebbe avere, e non ha, nei negoziati.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Hormuz, il Comando Usa: l'F-16 precipitato è stato colpito da fuoco amico",
+          "summary": "Lo Us Central Command ha spiegato che il pilota dell'F-16 caduto il 4 dicembre vicino a Hormuz è stato costretto a espellersi per un puntamento errato di un altro velivolo statunitense, in un contesto operativo «dinamico» dopo minacce iraniane. La conferma arriva mentre resta alta la tensione nello Stretto.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/usa-f-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_75ba91c0-b45e-4731-bf03-dec161c1555a.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/gli-usa-confermano-lf-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_9201064c-5a15-41a7-8a08-a72c4db4f928.html"
+            },
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/07/lf-16-degli-usa-precipitato-vicino-a-hormuz-colpito-probabilmente-da-fuoco-amico"
+            }
+          ],
+          "published": "2026-12-06",
+          "tags": [
+            "Hormuz",
+            "Iran"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "L'escalation nel Golfo pesa su energia e bollette europee. Spunto: senza una politica estera e di difesa comune, l'Europa subisce le crisi invece di gestirle.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Draghi ad Amburgo: l'Europa è debole per colpa dell'inazione",
+          "summary": "Ricevendo il premio Marion Dönhoff, Mario Draghi ha detto che la debolezza dei governi europei nasce dal silenzio di fronte ai bisogni delle persone e dall'inerzia, terreno fertile per i populismi di segno opposto. «I nostri valori non sono un'eredità da custodire, sono un progetto da realizzare», ha avvertito, aggiungendo che non c'è tempo illimitato per agire.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html"
+            }
+          ],
+          "published": "2026-12-06",
+          "tags": [
+            "Europa",
+            "Draghi"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il discorso fa da controcanto a Le Pen ad Atreju: integrazione che rinvia le decisioni su crescita, AI, sicurezza e difesa, o sovranismo? Un tema forte per un contenuto europeista rivolto ai giovani.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Zelensky: «Trump ha invitato Putin al G20 di Miami e non me. Perché?»",
+          "summary": "Il presidente ucraino ha confermato di non essere stato invitato al G20 di Miami. In un'intervista a Newsmax ha osservato che Trump ha invitato il leader russo, che non andrà, e ha definito la scelta un errore dei «global players». Putin, al congresso di Russia Unita, ha intanto detto che le «migliaia di sanzioni» non riusciranno a schiacciare la Russia.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_453fa3b9-7df2-4bb4-a3fa-756385e0de9c.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/putin-ci-vogliono-schiacciare-con-migliaia-di-sanzioni-ma-non-avverra-mai_4cc7e09a-30f7-44ca-9f3f-d0e11fd171d9.html"
+            }
+          ],
+          "published": "2026-12-06",
+          "tags": [
+            "Ucraina",
+            "G20"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Chi decide il tavolo negoziale sull'Ucraina se l'Ucraina non è invitata? Spunto sul rischio di una pace decisa sopra la testa di Kiev e dell'Europa.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Libano, per il quinto giorno Hezbollah blocca le strade di Beirut",
+          "summary": "Centinaia di sostenitori di Hezbollah hanno bloccato le arterie principali della capitale, con lanci di pietre contro le forze di sicurezza. Le proteste seguono la decisione del governo di deferire al Consiglio giudiziario il caso di un carico di armi sequestrato in ottobre, per cui sono state incriminate 13 persone. Il leader Qassem promette opposizione con «mezzi pacifici, politici e popolari».",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/06/hezbollah-in-libano-promette-proteste-a-oltranza-contro-il-governo",
+          "published": "2026-12-06",
+          "tags": [
+            "Libano",
+            "Hezbollah"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Il governo libanese prova ad affermare il monopolio statale della forza. Domanda: l'Europa sta sostenendo abbastanza gli Stati che cercano di riprendersi il controllo del proprio territorio?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Condono edilizio in manovra: la bozza si allarga, silenzio-assenso anche con vincoli paesaggistici",
+          "summary": "Secondo le ultime bozze dell'emendamento, il silenzio-assenso potrebbe valere anche nelle aree con vincoli paesaggistici e le demolizioni si fermerebbero in attesa della sanatoria; sanabili anche difformità successive alla fine dei lavori. Salvini parla di alleggerire la burocrazia sulle 4,2 milioni di pratiche giacenti nei Comuni; le stime indicano un gettito di 8,6 miliardi. Si lavora anche a 600 milioni in più per la sanità.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-sanabili-anche-le-difformita-realizzate-dopo-la-fine-dei-lavori_976af2de-ba4b-485a-a18d-eb9a93bba034.html"
+            },
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/nuova-bozza-condono-stop-alle-demolizioni-in-attesa-della-sanatoria_5575f219-4303-40d7-a4ee-5a3efa875d50.html"
+            }
+          ],
+          "published": "2026-12-06",
+          "tags": [
+            "Condono",
+            "Manovra"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Sanare le pratiche ferme è una cosa, estendere il silenzio-assenso ai vincoli paesaggistici un'altra. Spunto: serve una legge di bilancio con riforme strutturali, o un altro condono che premia chi ha violato le regole?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Atreju, Le Pen incontra Meloni e Salvini e lancia l'asse delle destre «latine»",
+          "summary": "La leader di Rn ha pranzato con Meloni, che non incontrava da dieci anni, e ha passeggiato con Salvini. Dal palco di Atreju ha proposto un «Rinascimento dell'Europa» fondato su un'alleanza tra Italia, Spagna e Francia se a primavera saranno guidate dalle destre, attaccando la «follia verde» di von der Leyen e immaginando una minoranza di blocco con Polonia. Salvini ha invocato una «santa alleanza» contro il fanatismo islamico.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/salvini-ad-atreju-serve-una-santa-alleanza-contro-il-fanatismo-islamico_9a50755b-8784-48ba-bd74-5a10c26797ad.html"
+            },
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/le-pen-assicura-incontrero-zelensky_d778afcf-93db-4ddc-8886-449cb1b6ba06.html"
+            }
+          ],
+          "published": "2026-12-06",
+          "tags": [
+            "Atreju",
+            "Destre Ue"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Una minoranza di blocco contro le leggi di Bruxelles è la strada per contare di più o per paralizzare l'Europa? Spunto per un contenuto sul confronto tra sovranismo e integrazione.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Caro energia, Meloni annuncia 2,5 miliardi: agenda piena tra manovra e dl bollette bis",
+          "summary": "Dopo l'annuncio di un nuovo intervento da 2,5 miliardi per le famiglie, il governo deve far convivere manovra, decreto bollette bis (da convertire entro il 12 gennaio 2027) e misure sui carburanti. Il nodo sono le coperture: tra le ipotesi, l'Irap all'8,9% per le aziende energetiche nel 2027 e fondi Pnrr non utilizzati. Gli industriali chiedono un confronto diretto con l'esecutivo.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/il-caro-energia-affolla-lagenda-di-governo-tra-dl-bollette-bis-e-nuovo-intervento_16b1acfb-da7a-4d40-82f7-7776409ac731.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Energia",
+            "Bollette"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Sussidi a pioggia o riforma del mercato energetico? Per i giovani, che pagano il debito di domani, conta come si coprono queste misure.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fine vita, il cardinale Ravasi: «Lo Stato può decidere senza guardare solo alla visione della Chiesa»",
+          "summary": "In un'intervista a QN, Ravasi sostiene che lo Stato ha la legittimità di legiferare sul fine vita e invita a non decidere «sull'onda dell'urgenza», ricordando i quattro paletti fissati dalla Corte costituzionale. Aggiunge che sospendere un trattamento può essere lecito se configura accanimento terapeutico, e critica le destre radicali europee su accoglienza e multilateralismo.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/il-cardinale-ravasi-sul-fine-vita-lo-stato-decida-in-certi-casi-giusto_9b6aa066-a2e1-454c-a9cb-59d37bd195be.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Fine vita",
+            "Diritti"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Il Parlamento è in ritardo su un tema che la Consulta ha già indicato. Spunto: una legge laica e prudente sul fine vita, che non lasci tutto ai tribunali.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Mattarella in Giordania alla conferenza «On humanity in war»",
+          "summary": "Il presidente della Repubblica partecipa alla conferenza sull'umanità in guerra, sul Mar Morto, con oltre 100 delegazioni. L'obiettivo è rilanciare il rispetto dei diritti dei civili nei conflitti, in un momento di crisi del diritto internazionale. Mattarella ha più volte denunciato le «guerre senza regole».",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/mattarella-e-i-diritti-dei-civili-in-guerra-lattenzione-dellitalia-e-altissima_6c438fb4-1b01-4df5-8224-69ec5b9e62da.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Mattarella",
+            "Diritto int."
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Il multilateralismo regge solo se i Paesi lo difendono con atti concreti. Domanda: l'Italia e l'Ue sono coerenti quando invocano regole che altri ignorano?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta Pesaro sugli affidi, Santini: «Ricci non sapeva degli accordi tra me ed Esposto»",
+          "summary": "Nell'inchiesta su affidi senza gara del Comune di Pesaro (circa 500mila euro, 2020-2024), chiusa con 27 indagati tra cui Ricci, Santini ha detto agli inquirenti che la «pressione» del sindaco a fare in fretta portava a «scorciatoie» non sempre legali, ma che nessuno conosceva gli accordi illeciti con Esposto. Per l'accusa Ricci non avrebbe ottenuto un vantaggio patrimoniale, ma di consenso. Sono accuse da accertare in giudizio.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/06/inchiesta-pesaro-santini-ricci-non-sapeva-di-accordi-tra-me-ed-esposto_d9902354-a60d-4109-a914-b10b5896d4e8.html",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/cronaca/affidopoli-dichiarazioni-santini-ricci-accordi.html"
+            }
+          ],
+          "published": "2026-12-06",
+          "tags": [
+            "Pesaro",
+            "Inchiesta"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Garantismo e trasparenza vanno insieme: le responsabilità penali le decide il giudice, ma sulle procedure di affidamento la politica deve dare regole chiare e controlli.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Inceneritore nelle Marche: nominato il gruppo di lavoro, scelta del sito entro il 2028",
+          "summary": "La Regione ha nominato il gruppo che dovrà individuare i siti idonei al futuro inceneritore, guidato dall'Ata di Ancona e composto dai rappresentanti delle cinque Ata provinciali, di Arpam e della Regione. La decisione finale è prevista entro il 2028.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_inceneritore_pool_esperti_decidere_territorio-9932052.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Rifiuti",
+            "Regione"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Un piano rifiuti serve, ma i tempi lunghi pesano sulle bollette. Spunto: scegliere il sito con criteri tecnici e trasparenti, ascoltando i territori.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità marchigiana, il dossier Agenas: Macerata in testa, nodo respiratorio",
+          "summary": "Il Programma nazionale esiti 2026 di Agenas (esclusa Torrette) vede Macerata con giudizi alti o molto alti in sette aree su otto, seguita da Senigallia e San Benedetto con cinque su sette; Ascoli, Fano e Fermo a quota quattro. Le valutazioni basse si concentrano sull'area respiratoria, in particolare la mortalità per Bpco.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/ictus_infarti_gravidanze_ospedali_luci_ombre_report_agenas_sanita_marche-9933869.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Sanità",
+            "Agenas"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "I dati Agenas dicono dove investire. Spunto: liste d'attesa e qualità vanno misurate e rese pubbliche, anche per ospedali dell'entroterra.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Alluvione 2014, i comitati attaccano Mangialardi dopo le udienze a L'Aquila",
+          "summary": "Il Coordinamento dei Comitati Alluvione 2014-2022 critica l'allora sindaco di Senigallia Maurizio Mangialardi, oggi consigliere regionale, sulla base di testimonianze al processo in corso a L'Aquila: si parla di argini in terra del 1920 e di aree a rischio ridotte nel Pai. Sono tesi dei comitati, riferite in aula da alcuni testimoni, non accertamenti giudiziari.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/senigallia/alluvione-2014-coordinamento-comitati-alluvionati-contro-mangialardi/",
+          "published": "2026-12-05",
+          "tags": [
+            "Alluvione",
+            "Senigallia"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Prevenzione idrogeologica: dopo un decennio, quanto sono davvero sicuri gli argini? Spunto: pianificazione del rischio e manutenzione prima delle emergenze.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Natale, artigiani in prima linea: nelle Marche il 34% delle imprese lavora per le feste",
+          "summary": "Secondo uno studio di Confartigianato, il 40% degli addetti artigiani marchigiani opera nei settori natalizi, terza regione in Italia dopo Campania e Toscana. Sono 12.310 le imprese coinvolte, il 34,1% del totale; Fermo è seconda provincia con il 55%. Le associazioni invitano a comprare Made in Marche.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/natale_artigiani_prima_linea_comprate_made_marche-9935614.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Artigianato",
+            "Lavoro"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Le piccole imprese sono la spina dorsale delle Marche, ma servono meno burocrazia e meno fisco sul lavoro, non solo appelli ad acquistare locale.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Caro-voli di Natale: da Ancona a Catania servono 561 euro",
+          "summary": "Assoutenti denuncia prezzi record per i voli festivi: per Catania con partenza il 23 dicembre e ritorno il 6 gennaio il minimo è 561 euro da Ancona, contro 416-482 da altri aeroporti del Nord. Anche per Palermo, Calabria e Puglia le tariffe superano spesso i 300-400 euro.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/caro-voli-natale-2026-prezzi.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Trasporti",
+            "Prezzi"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Per studenti e lavoratori fuori sede tornare a casa è un costo. Spunto: collegamenti aerei e continuità territoriale per le Marche, e concorrenza sulle tratte.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Marche, tornano i casi di Covid: più diffusi dell'influenza, 15 ricoverati",
+          "summary": "Secondo il Corriere Adriatico nella stagione dei virus circola molto la variante «canadese», un sottolignaggio di Omicron ad alta diffusività ma non più aggressivo delle precedenti. Nelle Marche i casi di Covid risultano più diffusi dell'influenza classica e 15 pazienti sono ricoverati in ospedale.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/schede/marche_influenza_variante_covid_vaccino_virus_contagi-9931753.html",
+          "published": "2026-12-06",
+          "tags": [
+            "Sanità",
+            "Covid"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Prevenzione e vaccinazioni stagionali sono un tema di sanità pubblica. Domanda: la Regione comunica abbastanza e rende accessibili i vaccini ai giovani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Co.E.S. Marche, assemblea regionale a Lido di Fermo sul futuro del 118",
+          "summary": "Oltre 180 soci dell'associazione dei conducenti dell'emergenza sanitaria si sono riuniti a Lido di Fermo. Il presidente nazionale Daniele Orletti ha aggiornato sul lavoro della commissione Affari sociali della Camera sul riconoscimento della figura professionale dell'autista soccorritore.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ascoli/attualita-sanitsa-assemblea-regionale-118-autista-soccorritore/",
+          "published": "2026-12-05",
+          "tags": [
+            "Sanità",
+            "118"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Chi lavora nell'emergenza chiede riconoscimento e formazione. Domanda: la riforma dei soccorritori può migliorare il 118 anche nelle aree interne?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
