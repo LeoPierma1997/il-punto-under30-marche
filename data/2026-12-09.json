@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-09",
+  "label": "Mercoledì 9 dicembre 2026",
+  "intro": "L'AfD conquista la guida della Sassonia-Anhalt e divide il centrodestra italiano, mentre Mosca rilancia i raid in Ucraina. Nelle Marche restano al centro l'inchiesta sulla ricostruzione e lo sciopero alla Rest Edile.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Sassonia-Anhalt, Siegmund (AfD) eletto premier: primo di estrema destra alla guida di un Land dal dopoguerra",
+          "summary": "Il parlamento regionale di Magdeburgo ha eletto Ulrich Siegmund con 44 voti al secondo turno; il nuovo premier ha giurato subito dopo. In aula i leader federali dell'AfD, Alice Weidel e Tino Chrupalla, si sono abbracciati. In piazza si sono svolte manifestazioni contro la nuova giunta.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/video/2026/12/08/ulrich-siegmund-afd-eletto-premier-della-sassonia-anhalt-primo-di-estrema-destra-dal-dopog",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/video/2026/12/08/germania-proteste-contro-la-possibile-prima-giunta-regionale-guidata-da-afd-in-sassonia-an"
+            }
+          ],
+          "published": "2026-12-08",
+          "tags": [
+            "Germania",
+            "Estrema destra"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Come si risponde, da europeisti, a un'AfD che arriva a guidare un governo regionale? Un tema per ragionare su argini politici e sul peso delle alleanze nell'Europarlamento.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Mosca annuncia un attacco massiccio su Kiev e Zaporizhzhia",
+          "summary": "Il ministero della Difesa russo, citato dalla Tass, dichiara di aver colpito nella notte con armi di precisione e droni stabilimenti militari e metallurgici e un'infrastruttura di trasporto nella città di Zaporizhzhia e nella regione di Kiev. Il bilancio è quello fornito da Mosca e non è verificato in modo indipendente.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/mosca-lanciato-massiccio-attacco-nelle-regioni-di-kiev-e-zaporizhzhia_799d9fc9-263a-4d55-8ab7-20b665888cf4.html",
+          "published": "2026-12-09",
+          "tags": [
+            "Ucraina",
+            "Guerra"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Mentre la guerra prosegue, quale sostegno concreto garantisce l'Europa a Kiev? Si può partire dal confronto tra le parole dei governi e gli aiuti realmente consegnati.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Usa avvertono l'Iran di una \"risposta devastante\" e sanzionano una rete petrolifera",
+          "summary": "Il segretario al Tesoro Scott Bessent ha usato toni duri verso Teheran. Le nuove sanzioni colpiscono società di copertura e intermediari marittimi collegati all'ex deputato ucraino Viktor Baranskyi, accusati di facilitare spedizioni di greggio dei Pasdaran. Bessent sostiene che l'Iran perderà tutte le entrate petrolifere entro fine dicembre.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/08/stati-uniti-avvertono-liran-di-una-risposta-devastante-e-sanzionano-rete-petrolifera-irani",
+          "published": "2026-12-08",
+          "tags": [
+            "Iran",
+            "Sanzioni"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Pressione economica e blocco navale riducono i rischi o li aumentano? Il tema è quale ruolo possa avere l'Europa in un Golfo dove passano energia e commercio.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Trump preme sulla Fed per tagliare i tassi alla vigilia della decisione",
+          "summary": "Secondo Cnbc, un'assistente di Trump avrebbe inviato ai membri del board della Fed un'email con un messaggio del presidente che chiede tassi più bassi. Su Truth Trump scrive che gli Usa dovrebbero avere i tassi più bassi al mondo. La Fed comunica oggi la sua decisione e, secondo ANSA, gli analisti si attendono un aumento.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/cnbc-assistente-trump-ha-scritto-al-board-della-fed-per-chiedere-taglio_248b4448-e507-406d-85fb-4e6fde1ee8e0.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/trump-al-board-della-fed-usa-dovrebbero-avere-i-tassi-piu-bassi_ce0f1866-4577-40c7-8d1c-6cd015c3e256.html"
+            }
+          ],
+          "published": "2026-12-09",
+          "tags": [
+            "Fed",
+            "Economia"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "L'indipendenza delle banche centrali è un presidio liberale: cosa succede ai mercati e ai mutui europei quando la politica spinge sui tassi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ue, la lista nera dei paradisi fiscali sale a 25 giurisdizioni",
+          "summary": "La Commissione europea aggiunge Iraq, Kuwait e Papua Nuova Guinea all'elenco delle giurisdizioni non collaborative in materia fiscale. Escono dall'elenco cinque Paesi, tra cui Monaco, Algeria e Namibia. Le restrizioni scattano dopo la pubblicazione della decisione in Gazzetta ufficiale.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/07/kuwait-e-papua-nuova-guinea-nella-lista-nera-dellue-dei-paradisi-fiscali/",
+          "published": "2026-12-07",
+          "tags": [
+            "Ue",
+            "Fisco"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Una fiscalità europea più coordinata passa anche da liste come questa: serve a contrastare l'elusione o resta un esercizio simbolico?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Condono edilizio, FdI chiede di ignorare i vincoli successivi al 2003; fredda la Lega",
+          "summary": "Fratelli d'Italia propone di rendere ininfluenti per la sanatoria i vincoli ambientali e paesaggistici arrivati dopo il 2003. La Lega, che segue la stesura del testo, è fredda e Forza Italia sospende il giudizio. Nell'emendamento atteso a giorni compare anche l'autocertificazione dopo il silenzio-assenso.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fdi-insiste-sul-condono-stop-ai-vincoli-post-2003.-la-freddezza-della_5267f2e9-1661-44b8-bf53-e75bff27c9e2.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fdi-per-sbloccare-il-condono-stop-ai-vincoli-successivi-al-2003_348dbc7d-87e1-49d6-93e5-9d716d52501d.html"
+            },
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/bozza-condono-arriva-lautocertificazione-della-sanatoria_ec7c2ca9-2234-41c0-b031-ad40c3de4880.html"
+            }
+          ],
+          "published": "2026-12-08",
+          "tags": [
+            "Condono",
+            "Manovra"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un nuovo condono edilizio in manovra: quale messaggio dà a chi rispetta le regole e come incide su paesaggio e fiducia nello Stato? Una domanda per un contenuto sul merito.",
+            "refs": []
+          }
+        },
+        {
+          "title": "La Lega plaude all'AfD in Sassonia-Anhalt, FdI prende le distanze",
+          "summary": "La Lega è il primo partito italiano a congratularsi con l'AfD per l'elezione di Siegmund; Vannacci ne sottolinea il \"coraggio\". Forza Italia resta in silenzio, mentre Fazzolari definisce il partito tedesco \"molto distante\" da come la pensa. Le opposizioni chiedono a Meloni con chi stia.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la-lega-plaude-alla-vittoria-di-siegmund-in-sassonia-anhalt.-fdi-prende-le-distanze_049bc8ed-19a7-4c86-8247-3c7c67f04853.html",
+          "published": "2026-12-08",
+          "tags": [
+            "Destre",
+            "Alleanze"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Le divisioni del centrodestra sulle alleanze europee aprono uno spazio per chi propone una chiara collocazione europeista. Come si racconta questa differenza ai giovani elettori?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fazzolari: il decreto per gli aiuti all'Ucraina sarà rinnovato",
+          "summary": "Il sottosegretario Giovanbattista Fazzolari ha confermato ad Atreju che il decreto che disciplina l'invio di aiuti economici e militari a Kiev, in scadenza a fine anno, verrà rinnovato. Il programma del centrodestra, ha aggiunto, prevederà pieno sostegno al popolo ucraino \"in ogni forma\".",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_b4c576fe-f799-4d21-8a74-ba0d863d4217.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fazzolari-anche-con-meloni-si-diceva-ue-a-rischio.-le-pen-netta-su-kiev_e89cf43b-a3fe-439a-bc33-854669bd9b1c.html"
+            }
+          ],
+          "published": "2026-12-08",
+          "tags": [
+            "Ucraina",
+            "Governo"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Il rinnovo del decreto è una conferma o un tema su cui la maggioranza resta divisa? Si può chiedere coerenza tra le parole e il voto in Parlamento.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Stellantis, Mirafiori su un solo turno: Torino chiede l'intervento di Palazzo Chigi",
+          "summary": "Dopo la scelta di non rinnovare 330 contratti interinali e di riportare la produzione a Mirafiori su un solo turno, il sindaco Stefano Lo Russo riconvocherà il tavolo sull'automotive con Regione, sindacati e imprese. Giudica inefficace l'azione del ministro delle Imprese e chiede il coinvolgimento diretto della presidenza del Consiglio.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/lo-russo-su-stellantis-indispensabile-coinvolgimento-presidenza-consiglio_702999f8-7321-4383-8241-6d4c4078bcc5.html",
+          "published": "2026-12-08",
+          "tags": [
+            "Industria",
+            "Lavoro"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "A pagare il taglio dei turni sono soprattutto i lavoratori precari e giovani. Quale politica industriale serve per l'auto, oltre ai tavoli di crisi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Gas a 79 euro al megawattora per le tensioni nello stretto di Hormuz",
+          "summary": "Il prezzo del gas sul mercato di Amsterdam sale di circa il 6%, a 79 euro al megawattora, per gli attacchi alle navi in transito a Hormuz. Salgono anche il petrolio (Wti a 82,5 dollari) e il Brent, vicino ai 91 dollari al barile.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/il-prezzo-del-gas-a-79-euro-con-tensioni-ad-hormuz-sale-anche-il-petrolio_41193976-ad61-4aa8-861c-639d7af640d7.html",
+          "published": "2026-12-08",
+          "tags": [
+            "Energia",
+            "Prezzi"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Ogni crisi nel Golfo si traduce in bollette più care: quanto pesa ancora la dipendenza energetica italiana e quali scelte strutturali mancano?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta sisma, sciopero alla Crucianelli Rest Edile dopo il preavviso di interdittiva antimafia",
+          "summary": "I lavoratori dell'azienda di Tolentino scioperano oggi per chiedere che ogni decisione tenga conto dei posti di lavoro e dell'indotto. L'Anagrafe antimafia ha notificato il preavviso di cancellazione; il commissario Guido Castelli apprezza la soluzione che garantisce la continuità dei cantieri con misure straordinarie di gestione. L'inchiesta della Dda di Ancona ipotizza appalti pilotati e infiltrazioni nei subappalti: le accuse non sono accertate.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/08/inchiesta-sisma-lavoratori-rest-edile-in-sciopero-tutelare-la-continuita-aziendale_0e08f998-0542-4a64-b9f4-8b875bd7815e.html",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/08/castelli-bene-soluzione-per-continuita-di-rest-edile-con-interdittiva_97d91479-55bd-401e-99d5-f3a8cd2d2c61.html"
+            }
+          ],
+          "published": "2026-12-08",
+          "tags": [
+            "Ricostruzione",
+            "Antimafia"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Come si tutela la legalità nella ricostruzione senza fermare i cantieri e i lavoratori? Una domanda sul controllo preventivo degli appalti post sisma.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Inchiesta Pesaro, emergono le chat tra Ricci e Santini",
+          "summary": "Dopo la revoca dell'immunità all'europarlamentare Matteo Ricci, sono state estratte le sue conversazioni con l'ex collaboratore Massimiliano Santini sugli affidamenti a due associazioni culturali. Ricci respinge ogni accusa. L'indagine coinvolge 27 persone ed è stato notificato l'avviso di chiusura indagini; le accuse non sono accertate.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/08/inchiesta-pesaro-ricci-in-chat-mi-chiamano-per-cose-di-cui-non-so-nulla_b02a4f9f-1946-4403-a2e7-fd347bc29f49.html",
+          "published": "2026-12-08",
+          "tags": [
+            "Giustizia",
+            "Pesaro"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Trasparenza negli affidamenti senza gara e garantismo: come si tengono insieme in una vicenda ancora senza sentenza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ricostruzione, Fede (M5S): perché la destra non vuole una commissione d'inchiesta?",
+          "summary": "Il deputato Giorgio Fede chiede perché Fratelli d'Italia, che promuove commissioni d'inchiesta su vicende passate, non senta l'esigenza di fare luce sulla ricostruzione post sisma. Cita le indagini giudiziarie, la vicenda dell'interdittiva alla Crucianelli e i dubbi sulle ordinanze commissariali, precisando di non voler sostituirsi alla magistratura.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/08/inchiesta-ricostruzione-fede-m5s-destra-appassionata-di-commissioni-dinchiesta-perch-sulle-marche-tutti-zitti/226728",
+          "published": "2026-12-08",
+          "tags": [
+            "Opposizioni",
+            "Ricostruzione"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Serve uno strumento di trasparenza politica, oltre all'azione della magistratura, sulla ricostruzione marchigiana? Un tema su cui chiedere chiarezza a tutte le forze.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Corruzione, Libera: nelle Marche indagati in aumento del 40% nel 2026",
+          "summary": "Il dossier di Libera conta 106 inchieste sulla corruzione in Italia dall'1 gennaio al 1 dicembre 2026, con 907 indagati. Nelle Marche le inchieste censite sono 3 con 45 indagati (+40% sul 2025), con infiltrazioni riconducibili a 'Ndrangheta e Camorra emerse nell'inchiesta sulla ricostruzione.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/08/corruzione-106-inchieste-in-italia-nel-2026-nelle-marche-indagati-in-aumento-del-40-tra-clan-e-appalti-del-sisma/226542",
+          "published": "2026-12-08",
+          "tags": [
+            "Legalità",
+            "Dati"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Con la ricostruzione in corso, quali anticorpi servono nella pubblica amministrazione marchigiana? Un dato utile per un contenuto su legalità e appalti.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Caso Palio di Ancona: l'opposizione denuncia il marchio depositato dal figlio di un'assessora",
+          "summary": "I gruppi di opposizione in Consiglio comunale sostengono che la domanda di registrazione del marchio del Palio sia stata depositata a ottobre a nome del figlio dell'assessora di FdI Orlanda Latini, con uso commerciale ampio. Sottolineano che la manifestazione è pubblica e sostenuta dal Comune. Le affermazioni sono dell'opposizione.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/palio-ancona-opposizione-marchio-registrato-figlio-assessora-latini.html",
+          "published": "2026-12-08",
+          "tags": [
+            "Ancona",
+            "Comune"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Un evento sostenuto con risorse pubbliche può avere un marchio privato? Una domanda su trasparenza e conflitti di interesse a livello locale.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Monte San Giusto, scontro sul distretto sanitario e sui fondi della ricostruzione",
+          "summary": "Il capogruppo di maggioranza Mauro Spinelli attacca l'opposizione, che critica il sindaco Andrea Gentili per i fondi mancanti al distretto sanitario nell'ex Eca danneggiato dal sisma. Secondo lui la struttura commissariale ha escluso l'opera e finanziato altri interventi. Posizioni di parte, riportate da una delle due parti.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/08/distretto-sanitario-siamo-alle-comiche-lopposizione-prima-chiede-di-sistemarlo-poi-giustifica-castelli-che-non-lo-finanzia/2135367/",
+          "published": "2026-12-08",
+          "tags": [
+            "Sanità",
+            "Sisma"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "I servizi sanitari di prossimità nelle aree del cratere dipendono da scelte sulle priorità dei fondi: chi decide, e con quali criteri?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, rottamazione dei tributi: FdI rivendica oltre 3 milioni da recuperare",
+          "summary": "I consiglieri di FdI sostengono che la definizione agevolata dei tributi comunali abbia portato 540 istanze ammesse, 58 aziende coinvolte e oltre 5,2 milioni di debiti emersi, con più di 3 milioni da recuperare. Rivendicano la proposta e attaccano la maggioranza di centrosinistra. I dati sono presentati dal partito.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/pesaro-rottamazione-tributi-oltre-3-milioni-da-recuperare-fdi-altro-che-flop/",
+          "published": "2026-12-08",
+          "tags": [
+            "Pesaro",
+            "Tributi"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Le definizioni agevolate aiutano davvero i cittadini in difficoltà o premiano chi non paga? Un tema fiscale da guardare anche a livello comunale.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Lupi, nelle Marche 200 capi predati nel 2025: Coldiretti chiede interventi alla Regione",
+          "summary": "Dopo la vitella sbranata a San Severino Marche, Coldiretti Macerata segnala 103mila euro di danni, circa 200 capi e 90 aziende coinvolte nel 2025, con una stima 2026 in aumento del 50%. Chiede alla Regione di rivedere i criteri di indennizzo e adottare misure di protezione degli allevamenti, soprattutto nelle aree interne.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/08/vitella-sbranata-dai-lupi-a-san-severino-nel-2025-200-capi_f168544b-7d50-48b8-b7cd-c4b7909a3edd.html",
+          "published": "2026-12-08",
+          "tags": [
+            "Entroterra",
+            "Agricoltura"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Come si tiene insieme la tutela della fauna con la sopravvivenza delle imprese agricole nelle aree interne, che i giovani lasciano?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
