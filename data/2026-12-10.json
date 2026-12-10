@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-10",
+  "label": "Giovedì 10 dicembre 2026",
+  "intro": "La Knesset vota il governo Eisenkot e il Parlamento europeo vara l'accordo di metà mandato che conferma Metsola. In Italia si lavora su condono e risoluzioni sull'Ucraina; nelle Marche restano caldi il caso Rest Edile, la sanità e il Frecciargento.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Israele, la Knesset vota il governo Eisenkot che deve sostituire Netanyahu",
+          "summary": "Il Parlamento israeliano è convocato per giovedì alle 14 (13 CET) per il voto di fiducia al governo guidato da Gadi Eisenkot, destinato a sostituire Benjamin Netanyahu. Basta la maggioranza semplice sui 120 seggi: il blocco di Eisenkot conta su 47 deputati, a cui dovrebbero aggiungersi 19 voti favorevoli o astensioni di due liste della minoranza araba. L'estrema destra attacca Eisenkot proprio per la dipendenza da questi partiti.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/09/israele-la-knesset-vota-giovedi-il-governo-gadi-eisenkot",
+          "published": "2026-12-09",
+          "tags": [
+            "Israele",
+            "Governi"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Dopo anni di Netanyahu, quale ruolo può avere l'Europa nel sostenere un governo centrista a Gerusalemme? Può nascere un contenuto sul valore delle coalizioni larghe che isolano gli estremi.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Parlamento europeo, accordo tra PPE, S&D e Renew: Metsola verso un terzo mandato",
+          "summary": "I capigruppo Weber (PPE), García Pérez (S&D) e Hayer (Renew) hanno presentato l'accordo di metà mandato 2027-2029 che regola l'agenda legislativa e la distribuzione delle cariche. Roberta Metsola sarà ricandidata alla presidenza dell'Eurocamera. Eunews osserva che i Socialisti potevano sganciarsi dalla maggioranza Ursula ma hanno scelto di restare.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/09/ancora-tu-il-ppe-i-socialisti-e-renew-si-accordano-per-un-terzo-mandato-di-roberta-metsola-alleurocamera/",
+          "published": "2026-12-09",
+          "tags": [
+            "UE",
+            "Parlamento europeo"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Renew entra in un accordo che garantisce stabilità alla maggioranza europeista: quale peso avranno i liberali nelle scelte legislative dei prossimi tre anni? Un tema per spiegare ai giovani come funziona l'Eurocamera.",
+            "refs": []
+          }
+        },
+        {
+          "title": "La Fed rialza i tassi dello 0,25% e Trump attacca la banca centrale",
+          "summary": "La Federal Reserve ha alzato all'unanimità i tassi di 0,25 punti, portandoli nella forchetta tra il 4% e il 4,25%, e prevede almeno altri due rialzi nel 2027. Trump ha reagito sui social accusando la banca centrale di voler distruggere l'economia e chiedendo tassi più bassi. Il presidente della Fed Warsh ha parlato di un buon rapporto con il presidente.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html",
+          "also": [
+            {
+              "source": "ANSA Economia",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi-dello-025-malgrado-le-pressioni-di-trump_97977992-370d-4e16-969f-892fd019584e.html"
+            }
+          ],
+          "published": "2026-12-09",
+          "tags": [
+            "Fed",
+            "Economia"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un presidente che pressa la banca centrale e ne esce sconfitto: l'indipendenza delle istituzioni monetarie protegge anche i mutui europei? Spunto per un post sul rapporto tra politica e stabilità dei prezzi.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Houthi colpiscono la Kingdom Tower di Riad: 13 feriti, la tensione nel Golfo si estende al Libano",
+          "summary": "Gli Houthi, sostenuti dall'Iran, hanno colpito con un missile il grattacielo di 99 piani nella capitale saudita, ferendo 13 persone. È il terzo edificio colpito a Riad in meno di una settimana. Gli Houthi rivendicano anche attacchi a Gedda e a impianti energetici sauditi, come risposta ai raid sauditi sullo Yemen; ANSA segnala inoltre la mobilitazione degli Hezbollah in Libano.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/09/colpita-la-kingdom-tower-a-riad-torna-a-salire-la-tensione-nel-golfo_bcbe363f-5426-471c-aba2-3069ca670ae0.html",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/09/riyadh-attacco-houthi-colpisce-la-kingdom-tower-13-feriti"
+            }
+          ],
+          "published": "2026-12-09",
+          "tags": [
+            "Medio Oriente",
+            "Golfo"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Il Golfo è snodo di energia e commercio che pesa sulle bollette italiane. Quale ruolo diplomatico può giocare l'Europa prima che il conflitto si allarghi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Euro digitale, accordo tra Parlamento europeo e Consiglio Ue",
+          "summary": "Parlamento europeo e Consiglio Ue hanno raggiunto l'accordo sull'euro digitale. Secondo ANSA l'intesa riguarda anche il contante, con lo stop ai cartelli 'no cash' nei negozi. I dettagli tecnici del testo non sono ancora riportati nell'articolo.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_f24d49ae-2463-48f2-b21f-c3bcd2a91bb3.html",
+          "published": "2026-12-10",
+          "tags": [
+            "UE",
+            "Euro digitale"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "L'euro digitale rafforza l'autonomia europea nei pagamenti? Una domanda utile per spiegare cosa cambia per i giovani che pagano già quasi tutto dallo smartphone.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Condono edilizio, trattativa a oltranza: il governo prende tempo, decisione forse al 15 dicembre",
+          "summary": "Dopo una riunione a Palazzo Chigi convocata da Salvini con vari ministri, la maggioranza non chiude il pacchetto di emendamenti alla manovra atteso entro il 10 dicembre in commissione Bilancio. Sul condono potrebbe servire tempo fino al 15 dicembre. Tra i punti fermi, l'esclusione dei casi di inedificabilità e delle aree a rischio idrogeologico; restano aperti anche i temi banche e pensioni.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/trattativa-a-oltranza-sul-condono-il-governo-prende-tempo-_ade02969-16f2-47c6-bce1-02b05c884626.html",
+          "published": "2026-12-09",
+          "tags": [
+            "Condono",
+            "Manovra"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un condono edilizio ripropone il tema della legalità e del rischio idrogeologico, con territori fragili come le Marche. Chi paga il conto di una sanatoria in zona a rischio?",
+            "refs": [
+              {
+                "label": "Calenda ad AdnTalks – Adnkronos, 11 novembre 2026",
+                "url": "https://www.adnkronos.com/politica/calenda-adnkronos-intervista-adntalks_6ZjgjtOB4wmCGStGjUeNsn"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Ucraina, risoluzioni sul Consiglio Ue: il centrodestra scrive il sostegno per il 2027, il centrosinistra si divide",
+          "summary": "La bozza del centrodestra impegna il governo ad assicurare il sostegno finanziario a Kiev per il 2027 e ribadisce la contrarietà all'uso del bilancio Ue a garanzia di prestiti senza limiti. Il testo definisce inaccettabili azioni come quella nel porto di Bengasi. Nel centrosinistra manca l'intesa: Pd, M5s, Avs, Iv e Più Europa presenteranno risoluzioni separate.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/la-bozza-di-risoluzione-del-centrodestra-sostegno-finanziario-allucraina-per-il-2027_bee280bd-3148-4258-8b5c-2289cf4720ca.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/manca-lintesa-su-kiev-non-ce-la-risoluzione-unitaria-del-centrosinistra_0cc89d13-1841-4693-8450-cc8552d7f63e.html"
+            }
+          ],
+          "published": "2026-12-09",
+          "tags": [
+            "Ucraina",
+            "Parlamento"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Il sostegno a Kiev è anche una questione di coerenza delle forze politiche: chi si presenta come alternativa di governo ha una linea comune sull'Ucraina?",
+            "refs": [
+              {
+                "label": "Calenda a Nova/Corriere – Agenzia Nova, 2 novembre 2026",
+                "url": "https://www.agenzianova.com/news/elezioni-calenda-azione-correra-da-sola-centro-decisivo-dopo-il-voto/"
+              },
+              {
+                "label": "Calenda ad AdnTalks – Adnkronos, 11 novembre 2026",
+                "url": "https://www.adnkronos.com/politica/calenda-adnkronos-intervista-adntalks_6ZjgjtOB4wmCGStGjUeNsn"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Avvenire escluso dall'accredito al G20 di Miami: opposizioni e Fnsi chiedono al governo di intervenire",
+          "summary": "Il quotidiano dei vescovi si è visto negare l'accredito al G20 di Miami. Il direttore Marco Girardo si aspetta che il governo chieda spiegazioni agli Usa. Opposizioni e sindacati dei giornalisti sollecitano Palazzo Chigi; Avvenire ringrazia la Farnesina per le iniziative avviate per consentire la partecipazione.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/avvenire-escluso-dal-g20-solidarieta-contro-la-vendetta-di-trump-_1773fb80-a00e-495b-a769-dd6237da93c4.html",
+          "published": "2026-12-09",
+          "tags": [
+            "Libertà di stampa",
+            "Usa"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "La libertà di stampa si difende anche con i rapporti tra alleati. Il governo italiano deve chiedere conto a Washington quando un giornale viene escluso?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Vigilanza Rai, venerdì le nomine d'ufficio: le opposizioni le respingono",
+          "summary": "La Russa ha anticipato che venerdì Camera e Senato ricostituiranno la commissione di Vigilanza Rai con nomine d'ufficio, partendo da capigruppo, vicecapigruppo e tesorieri. Per La Russa la commissione resta in vita anche se le minoranze si dimetteranno. Boccia (Pd) respinge le nomine e valuta di rivolgersi al Quirinale.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/venerdi-le-nomine-dufficio-della-vigilanza-rai-le-opposizioni-le-respingiamo-al-mittente_3de09c92-0f56-491c-bb5f-22f677d969da.html",
+          "published": "2026-12-09",
+          "tags": [
+            "Rai",
+            "Parlamento"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "La commissione di Vigilanza è un presidio di pluralismo: come si garantisce una Rai fuori dal controllo dei partiti, qualunque sia la maggioranza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Arriva l'Imu precompilata: sperimentazione dal 2027 in 2.000 Comuni",
+          "summary": "Una piattaforma Sogei permetterà di vedere gli immobili posseduti, calcolare l'Imu e semplificare il pagamento, con accesso tramite Spid, Cie o Cns. La sperimentazione parte dal saldo di dicembre 2027 in oltre 2.000 Comuni; il regime pieno è previsto nel 2028. La sottosegretaria Savino parla di semplificazione per cittadini ed enti.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/arriva-limu-precompilata-sperimentazione-al-via-nel-2027-in-2.000-comuni_d42f8e1b-4b68-4858-99ed-4209cc35e0e2.html",
+          "published": "2026-12-09",
+          "tags": [
+            "Fisco",
+            "Imu"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Meno burocrazia fiscale è una battaglia liberale concreta. Basta la precompilata o serve ridurre il numero degli adempimenti locali?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Rest Edile, incontro con i sindacati: si cercano alternative al commissariamento",
+          "summary": "Dopo il preavviso di cancellazione dall'Anagrafe antimafia (22 pagine), l'azienda di Tolentino ha incontrato Fillea, Filca e Feneal con il nuovo amministratore Luca Mira. Il legale dell'azienda parla di alternative da costruire con il Prefetto; la società ha 20 giorni per far valere le proprie ragioni. I 270 lavoratori temono che il commissariamento porti alla chiusura.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/09/rest-edile-incontro-coi-sindacati-stiamo-valutando-le-alternative-al-commissariamento-dellaziendafoto-video/2135867/",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/09/inchiesta-sisma-sciopero-dei-lavoratori-della-rest-edile-di-tolentino_e7a8a530-d228-4efe-8b95-5684a37f4b2c.html"
+            }
+          ],
+          "published": "2026-12-09",
+          "tags": [
+            "Antimafia",
+            "Lavoro"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Come si coniugano legalità negli appalti e tutela di 270 posti di lavoro? Un caso per ragionare su prevenzione antimafia e ricostruzione post sisma.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Strutture sociosanitarie in crisi: Mangialardi accusa la Giunta Acquaroli",
+          "summary": "Quindici associazioni, che rappresentano oltre 200 strutture, 12.350 posti letto e 15mila lavoratori, hanno lanciato l'allarme con un coordinamento regionale: tre anni di perdite e rischio di chiusura di servizi e aumento delle rette. Mangialardi, dall'opposizione, sostiene che la crisi fosse annunciata e che la maggioranza abbia bocciato gli emendamenti per aumentare il contributo regionale.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/09/mangialardi-strutture-sociosanitarie-al-collasso-una-crisi-annunciata-che-la-giunta-acquaroli-ha-scelto-di-non-affrontare/227577",
+          "published": "2026-12-09",
+          "tags": [
+            "Sanità",
+            "Welfare"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Chi garantisce l'assistenza agli anziani se le strutture chiudono? Un tema per chiedere alla Regione tariffe e programmazione chiare.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Case di Comunità, Ruggeri (M5S): nel Pesarese lontane dagli ospedali e senza certezze sul personale",
+          "summary": "La consigliera regionale M5S Marta Ruggeri ha presentato un'interrogazione sull'attivazione, annunciata per il 15 dicembre, degli ambulatori nelle Case di Comunità a supporto dei pronto soccorso. Contesta la scelta di sedi diverse dagli ospedali (Fossombrone, Vallefoglia, Cagli) a fronte di oltre 80mila accessi annui nei tre presidi.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/09/case-di-comunit-ruggeri-m5s-lontane-dagli-ospedali-nel-pesarese-e-senza-certezze-sul-personale-regione-dia-risposte/227246",
+          "published": "2026-12-09",
+          "tags": [
+            "Sanità",
+            "Pronto soccorso"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Le Case di Comunità funzionano se sono vicine ai cittadini e hanno personale: quali garanzie servono per alleggerire davvero i pronto soccorso?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Frecciargento Roma-Marche più lento: la Regione protesta contro Trenitalia",
+          "summary": "L'assessore regionale ai Trasporti Francesco Baldelli ha inviato a Trenitalia una lettera di dura disapprovazione. Il Frecciargento 8852 Roma-Ravenna partirà da Termini alle 16,15 invece che alle 17,25 e impiegherà fino a 70 minuti in più. La Regione contesta una decisione unilaterale, comunicata poche ore prima della vendita dei biglietti.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_frecciargento_piu_lento_regione_contro_trenitalia_informati_ultimo-9941445.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Trasporti",
+            "Ferrovie"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Il treno è l'unico collegamento diretto con Roma per molti pendolari marchigiani. Come si difende il diritto alla mobilità delle aree periferiche?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rapporto Confindustria: nelle Marche la manifattura vale un euro su quattro, ma i distretti sono in affanno",
+          "summary": "Il Rapporto Industria 2026 del Centro Studi Confindustria indica che nelle Marche la manifattura pesa per il 25% del valore aggiunto, contro il 13% del Centro Italia. I distretti storici si indeboliscono e attirano fondi e grandi gruppi anche stranieri. Il rapporto boccia le infrastrutture stradali e ferroviarie della regione.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/confindustria_marche_imprese_cercano_rilancio_ma_strade_ferrovia_bocciate-9939301.html",
+          "published": "2026-12-09",
+          "tags": [
+            "Industria",
+            "Distretti"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Un modello basato sul made in Italy classico regge ancora? Il tema è come attrarre investimenti e competenze senza perdere il controllo delle imprese.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Tari, nelle Marche aumenti sopra la media: Ancona la città più cara, Fermo la più conveniente",
+          "summary": "Secondo l'Osservatorio Prezzi e Tariffe di Cittadinanzattiva, la Tari nelle Marche cresce più che nel resto d'Italia, con una spesa media che sfiora i 300 euro a famiglia. Ancona è la più cara, Fermo la più economica. A Urbino si registrano i rincari maggiori, per la somma di due aumenti.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/tari_famiglie_marchigiane_tartassate_ancona_cara_fermo_conveniente_classifica-9941373.html",
+          "also": [
+            {
+              "source": "Corriere Adriatico",
+              "url": "https://www.corriereadriatico.it/marche/maurizio_gambini_sindaco_urbino_tari_cara_termovalorizzatore_aumenti-9941374.html"
+            }
+          ],
+          "published": "2026-12-10",
+          "tags": [
+            "Tari",
+            "Famiglie"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Perché i costi dei rifiuti salgono così in fretta? Una domanda su efficienza dei gestori e tasse locali, con un confronto tra Comuni.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, protocollo con Cgil, Cisl e Uil per legalità negli appalti pubblici",
+          "summary": "Il Comune di Pesaro ha firmato con i sindacati un protocollo in otto articoli sugli appalti di lavori, servizi e forniture. L'accordo punta su qualità dell'occupazione, corretta applicazione dei contratti nazionali, regolarità delle imprese e sicurezza dei lavoratori. Il sindaco Andrea Biancani parla di massima attenzione alla legalità.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/09/a-pesaro-un-protocollo-per-garantire-legalita-in-appalti-pubblici-e-tutela-lavoratori_dd6c37b9-f262-44d7-98c1-33c77764237f.html",
+          "published": "2026-12-09",
+          "tags": [
+            "Appalti",
+            "Legalità"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Dopo le inchieste sulla ricostruzione, i protocolli sugli appalti bastano? Serve anche trasparenza sui controlli e sui subappalti.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Regione Marche e Inail rinnovano il protocollo per la sicurezza sul lavoro",
+          "summary": "La Giunta ha approvato l'ottavo protocollo d'intesa triennale con la direzione regionale Inail, in linea con il Piano nazionale della prevenzione 2026-2031. L'assessore alla Sanità Paolo Calcinaro lo indica come strategia condivisa e continuativa per la prevenzione. L'accordo prevede interventi congiunti e condivisione di dati ed esperienze.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/09/salute-e-sicurezza-sul-lavoro-rinnovato-il-protocollo-dintesa-tra-regione-e-inail/227460",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/attualita/sicurezza-lavoro-marche-protocollo-inail-2026.html"
+            }
+          ],
+          "published": "2026-12-09",
+          "tags": [
+            "Lavoro",
+            "Sicurezza"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "La sicurezza sul lavoro riguarda soprattutto i giovani, spesso con contratti precari. Quali risultati misurabili dovrebbe portare il protocollo?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
