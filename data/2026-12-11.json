@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-11",
+  "label": "Venerdì 11 dicembre 2026",
+  "intro": "Eisenkot ottiene la fiducia della Knesset, mentre Costa rinvia a gennaio la trattativa sul bilancio Ue. In Italia manovra e condono agitano la maggioranza e il campo largo si divide sull'Ucraina; nelle Marche restano al centro Rest Edile, sanità e inchiesta sulla ricostruzione.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Israele, la Knesset dà la fiducia al governo Eisenkot: 58 voti a 50",
+          "summary": "Con 58 voti favorevoli e 50 contrari Gadi Eisenkot diventa primo ministro, alla guida di un esecutivo che ha solo otto voti di scarto sull'opposizione. Netanyahu siede ora tra i banchi dell'opposizione e Trump ha telefonato al nuovo premier per congratularsi. Fuori dal Parlamento la destra protesta contro la coalizione sostenuta anche dai partiti arabi.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Israele",
+            "Governo"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Un governo nato per escludere Netanyahu può reggere senza un programma comune? Cosa cambia per la crisi in Medio Oriente e per il ruolo dell'Europa?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/video/2026/12/10/israele-proteste-della-destra-contro-il-governo-eisenkot-sostenuto-dai-partiti-arabi"
+            },
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/trump-si-e-congratulato-al-telefono-con-eisenkot_c049ad87-2695-4445-8da3-6da47085a90d.html"
+            }
+          ]
+        },
+        {
+          "title": "Spagna senza governo: Costa rinvia a gennaio i negoziati sul bilancio Ue 2028-2034",
+          "summary": "Dopo la lettera del premier uscente Sánchez, che segnala l'impossibilità di negoziare nell'attuale contesto istituzionale, il presidente del Consiglio europeo rinvia la trattativa sul quadro finanziario pluriennale alla seconda metà di gennaio 2027. Salta anche la nuova proposta prevista per oggi. È il secondo rinvio dopo il fallimento del vertice straordinario di novembre.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/10/sanchez-e-caduto-il-nuovo-ancora-non-ce-costa-rinvia-i-negoziati-sul-bilancio-ue-a-gennaio-2027/",
+          "published": "2026-12-10",
+          "tags": [
+            "Bilancio Ue",
+            "Spagna"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un bilancio europeo rinviato due volte: quanto costa all'Europa la mancanza di una decisione, proprio mentre servono difesa, competitività e coesione?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Eunews",
+              "url": "https://www.eunews.it/2026/12/10/leurogruppo-con-sanchez-legittimo-chiedere-di-rinviare-il-vertice-dei-leader/"
+            }
+          ]
+        },
+        {
+          "title": "Kiev, nuovo raid russo: colpito il ponte Yuzhny e un sito industriale a Dnipro",
+          "summary": "Il ministero della Difesa russo dichiara di aver colpito di notte il ponte stradale e ferroviario Yuzhny sul Dnipro a Kiev, una sottostazione elettrica e lo stabilimento Makarov a Dnipro. Zelensky parla di sedici missili balistici in meno di un'ora su infrastrutture civili. Il ripristino dei danni è già in corso.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/raid-russo-su-kiev-colpito-il-ponte-yuzhny_a7511728-df80-4d21-bc09-a0b8a681648d.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Ucraina",
+            "Guerra"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Gli attacchi alle infrastrutture civili in pieno inverno: quale deve essere la risposta europea oltre alle dichiarazioni di solidarietà?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-i-russi-hanno-colpito-kiev-e-dnipro-con-missili-balistici_d1b2d4ed-4f28-4945-abf0-a7475c592220.html"
+            }
+          ]
+        },
+        {
+          "title": "Eurogruppo all'Italia: usare con cautela la flessibilità di bilancio e fare le riforme",
+          "summary": "La dichiarazione dei ministri dell'area euro sulle leggi di bilancio invita i Paesi ad alto debito a usare con cautela la flessibilità della clausola nazionale di salvaguardia. Il richiamo non nomina l'Italia, ma per debito e crescita debole la riguarda più di tutti, dopo l'allentamento delle regole di spesa per energia e difesa.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/10/leurogruppo-allitalia-usare-con-cautela-la-flessibilita-di-bilancio-e-fare-le-riforme/",
+          "published": "2026-12-10",
+          "tags": [
+            "Conti pubblici",
+            "Eurogruppo"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Spazio fiscale per energia e difesa, ma con un debito altissimo: come finanziare queste priorità senza scaricare il conto sui giovani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Bollette, i ministri Ue trovano l'accordo sugli oneri di rete",
+          "summary": "I ministri dell'Energia hanno concordato la posizione del Consiglio sul regolamento sugli oneri di rete, che pesano circa un quarto della bolletta elettrica. Più trasparenza e tariffe comparabili, con un modello standard curato dall'agenzia dei regolatori ACER, e più contatori intelligenti. Ora si apre il negoziato con il Parlamento europeo.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/10/verso-bollette-elettriche-piu-leggere-in-ue-il-consiglio-trova-laccordo-sugli-oneri-di-rete/",
+          "published": "2026-12-10",
+          "tags": [
+            "Energia",
+            "Ue"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Bollette più leggere passano anche da reti più efficienti: l'Italia è pronta a investire in infrastrutture e interconnessioni?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, alta tensione nella maggioranza su condono e superbollo",
+          "summary": "A un giorno dal vertice di Palazzo Chigi, durato oltre tre ore, resta la tensione sul nuovo testo del condono edilizio: il ministro Giuli non scioglie le riserve sul silenzio-assenso delle soprintendenze. Sul superbollo auto, spinto dalla Lega, l'emendamento dei relatori è in bilico e non è escluso che slitti ad altro provvedimento.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Manovra",
+            "Condono"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un nuovo condono edilizio in una legge di bilancio: chi ci guadagna davvero e quali sono i rischi per paesaggio e sicurezza sismica?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "ANSA Economia",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/manovra-sul-superbollo-pressing-lega-ma-lemendamento-dei-relatori-e-in-bilico_a9166030-c168-4b28-aa17-9e99a604dfbb.html"
+            }
+          ]
+        },
+        {
+          "title": "Meloni sul bilancio Ue: «irricevibile» così com'è, no a un finanziamento strutturale per Kiev",
+          "summary": "Alla Camera, in vista del Consiglio europeo, la premier giudica il bilancio Ue non accettabile se alcuni Paesi pagano più di quanto ricevono, e boccia un finanziamento strutturale per Kiev («la guerra è un'eccezione»). Tensioni nella maggioranza sull'Ucraina, poi risoluzione unitaria. Al Senato la replica è stata chiusa in anticipo dopo uno scontro con il M5s.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/la-premier-boccia-il-bilancio-ue-con-il-rinvio-piu-tempo-per-trattare_d7c3cb34-75b1-4ced-b560-0b281441ebea.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Consiglio Ue",
+            "Governo"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Chiedere più risorse per l'Italia e ridurre il sostegno all'Ucraina possono stare insieme? Quale idea d'Europa emerge da queste posizioni?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html"
+            }
+          ]
+        },
+        {
+          "title": "Campo largo diviso sull'Ucraina: cinque risoluzioni, Conte chiede lo stop alle armi",
+          "summary": "Il centrosinistra arriva al voto sul Consiglio europeo con cinque documenti diversi. Avs e M5s da un lato, il Pd dall'altro, Iv e Più Europa all'estremo opposto sull'Ucraina. Conte chiede alla premier di dire a Zelensky che arriverà solo aiuto umanitario; Schlein parla di sforzo unitario e di un nuovo tavolo dei capigruppo.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/campo-largo-in-ordine-sparso-conte-insiste-su-stop-armi-a-kiev_db0954a2-2016-487c-a06f-12ec364e71aa.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Opposizioni",
+            "Ucraina"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Un'alternativa di governo che non riesce a votare una risoluzione comune sull'Ucraina: quale credibilità in politica estera?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra, il governo ritira lo spalma-Superbonus e deposita cinque emendamenti",
+          "summary": "Marcia indietro sull'articolo 37: viene soppressa la norma che spalmava su dieci anni circa 20,5 miliardi di crediti del Superbonus. Tra i cinque emendamenti anche fondi per l'IA. Il grosso delle novità su pensioni, condono, sanità e idroelettrico è rimandato alla prossima settimana.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/dietrofront-sul-superbonus-piu-fondi-per-lia_a9989c02-1412-49f4-9bdc-8c6c03cd25fb.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Manovra",
+            "Superbonus"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il Superbonus continua a pesare sui conti: che lezione ne ricavano le future politiche di incentivo, a partire da quelle per i giovani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ocse: l'Italia quarta per pressione fiscale, al 43,1% del Pil",
+          "summary": "Secondo Revenue Statistics 2026, nel 2025 la pressione fiscale italiana sale al 43,1% dal 42,5% del 2024 e dal 41,5% del 2023. La media Ocse è del 34,2%. In testa la Francia (oltre il 44%), poi Austria e Danimarca al 43,7%; la Germania è al 38,9%.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/in-italia-la-pressione-fiscale-e-al-431-quarta-tra-i-paesi-ocse_3b7244db-9343-4545-bedc-c9f27643c066.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Fisco",
+            "Ocse"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Meno tasse sul lavoro è possibile mentre il carico complessivo cresce? Quali scelte di spesa servono per alleggerire chi lavora e le nuove generazioni?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Rest Edile, presidio dei lavoratori in Prefettura a Macerata sul rischio di interdittiva antimafia",
+          "summary": "I lavoratori della Crucianelli Rest Edile di Tolentino, impegnata nella ricostruzione post sisma e coinvolta nell'inchiesta della Dda, manifestano davanti alla Prefettura mentre si tiene il vertice con il prefetto, il commissario Castelli e i sindacati. L'azienda sostiene che i subappalti dell'inchiesta pesino per il 4% del fatturato, con 519 cantieri e oltre 60 milioni di crediti verso l'Usr.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/10/inchiesta-sisma-presidio-lavoratori-rest-edile-davanti-a-prefettura-di-macerata_6807af91-0deb-4a0e-be4d-0cfc4c920958.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Ricostruzione",
+            "Antimafia"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Come si tutelano insieme legalità e lavoratori in un'impresa chiave per i cantieri del sisma? Servono regole per evitare che a pagare siano i dipendenti?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Cronache Maceratesi",
+              "url": "https://www.cronachemaceratesi.it/2026/12/10/la-crucianelli-al-confronto-col-prefetto-i-subappalti-dellinchiesta-hanno-inciso-sul-4-del-fatturato/2136325/"
+            }
+          ]
+        },
+        {
+          "title": "Inchiesta ricostruzione, il M5s attacca Meloni e cita Pistarelli, ex capo di gabinetto di Acquaroli",
+          "summary": "La senatrice Di Girolamo contesta alla premier l'attacco a Scarpinato citando Fabio Pistarelli, ex capo di gabinetto del presidente Acquaroli, in carcere con l'accusa di aver preso tangenti sui fondi della ricostruzione. Le accuse sono ancora da accertare. Il caso entra nello scontro politico nazionale dopo la bagarre al Senato.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/10/inchiesta-ricostruzione-di-girolamo-m5s-meloni-attacca-scarpinato-intanto-pistarelli-in-carcere/228364",
+          "published": "2026-12-10",
+          "tags": [
+            "Inchiesta",
+            "Ricostruzione"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Chiarezza sui fondi del sisma significa anche trasparenza della Regione: quali garanzie servono perché la ricostruzione non sia più legata a inchieste?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/10/inchiesta-pesaro-pd-marche-ricci-non-sapeva-da-lui-lezione-di-trasparenza_669664f0-d455-4abe-bb0a-75c5eecf2607.html"
+            }
+          ]
+        },
+        {
+          "title": "Sanità, Catena (Pd) chiede i dati sulle sedute operatorie dell'Ast di Macerata",
+          "summary": "Il consigliere regionale Leonardo Catena presenta un'interrogazione e un accesso agli atti sui cinque presìdi dell'Ast di Macerata, con dati aggiornati al 9 dicembre, per sapere quante sedute siano state svolte e quanti interventi rinviati recuperati, dopo gli annunci di Acquaroli e dell'assessore Calcinato sul ripristino del calendario.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/10/catena-pd-chiede-i-dati-sul-reale-ripristino-di-attivita-chirurgiche-ast-macerata_0061fddd-3545-4c66-9d7b-fbeccdab8cf6.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Sanità",
+            "Macerata"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Liste d'attesa e interventi rinviati: quali dati pubblici servono perché i cittadini possano valutare la sanità marchigiana?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Cronache Maceratesi",
+              "url": "https://www.cronachemaceratesi.it/2026/12/10/sedute-operatorie-interrogazione-di-catena-vogliamo-sapere-se-sono-riprese-secondo-la-programmazione/2136256/"
+            }
+          ]
+        },
+        {
+          "title": "Inceneritore, Mangialardi: «impresa impossibile» scegliere il sito, non serve e costa troppo",
+          "summary": "Il consigliere regionale Pd Maurizio Mangialardi critica il progetto di termovalorizzatore nelle Marche, sostenendo che costi troppo e che sarebbe difficile individuare dove realizzarlo. Il tema dei rifiuti è tornato centrale anche con gli aumenti della Tari in molti comuni.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/10/mangialardi-limpresa-impossibile-di-chi-scegliera-dove-realizzare-linceneritore_36e0cc3a-f86e-4129-8a7f-1addef6c67a6.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Rifiuti",
+            "Regione"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Termovalorizzatore sì o no: come si tiene insieme tariffe, ambiente e autosufficienza impiantistica? Serve un confronto sui dati, non sulle sigle.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Salaria, i lavori tra Trisungo e Acquasanta riprenderanno a gennaio 2027",
+          "summary": "Il Comitato operativo viabilità in Prefettura ad Ascoli ha definito il cronoprogramma: superato lo stallo del cantiere fermo per le difficoltà dell'impresa, grazie a una modifica contrattuale che rinegozia i costi. Nulla osta commissariale e perizia di variante Anas sono attesi nei prossimi giorni. Novità anche sul raccordo Ascoli-Mare.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/10/cantiere-salaria-tra-trisungo-e-acquasanta-ripresa-lavori-a-gennaio_18f4c605-960d-4fb6-b2c4-cf042b5aee7e.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Infrastrutture",
+            "Piceno"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Cantieri fermi per anni nell'entroterra: come evitare che i ritardi siano la normalità per le aree del cratere?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Provinciali a Macerata, il centrosinistra presenta la lista: «sull'acqua daremo battaglia»",
+          "summary": "Il voto per il Consiglio provinciale di Macerata è fissato per il 20 dicembre e chiama alle urne 707 tra consiglieri e sindaci. Il centrosinistra presenta i candidati puntando su acqua e rifiuti e critica le iniziative della Provincia sul turismo, materia di cui non avrebbe competenza. Il Pd auspica il ritorno al suffragio universale.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/10/corsa-alle-provinciali-il-centrosinistra-presenta-la-lista-sullacqua-daremo-battaglia/2136259/",
+          "published": "2026-12-10",
+          "tags": [
+            "Provinciali",
+            "Macerata"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Province elette solo dagli amministratori: serve ripensare competenze e voto diretto per rendere l'ente più vicino ai cittadini?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Torrette, inaugurata l'Admission Room per snellire il pronto soccorso",
+          "summary": "All'Azienda ospedaliero universitaria delle Marche apre un reparto cuscinetto per i pazienti già visitati in attesa di ricovero, curati direttamente dai medici dei reparti. Parte con otto posti letto e da metà gennaio salirà a 14. L'assessore Calcinaro parla del sovraffollamento come problema non solo marchigiano.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/10/ancona-inaugurata-a-torrette-ladmission-room-14-posti-letto-per-snellire-il-pronto-soccorso/228182",
+          "published": "2026-12-10",
+          "tags": [
+            "Sanità",
+            "Ancona"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Pronto soccorso affollati: bastano posti letto in più o servono più personale e medicina territoriale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fondazione Marche Cultura, Nobili (Avs) e Mangialardi (Pd): «quadro preoccupante»",
+          "summary": "I due consiglieri regionali contestano alla Giunta il cumulo di incarichi di presidente, direttore generale e responsabile anticorruzione, l'intervento dell'Anac dopo la loro segnalazione e l'ipotesi di una sanatoria retroattiva. Chiedono chiarimenti sulla gestione della Fondazione.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/politica/fondazione-marche-cultura-agostini-mangialardi-nobili-pd-avs.html",
+          "published": "2026-12-10",
+          "tags": [
+            "Trasparenza",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Chi controlla chi negli enti regionali? Il tema è prevenire conflitti di interesse con regole chiare prima che intervenga l'Anac.",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
