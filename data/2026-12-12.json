@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-12",
+  "label": "Sabato 12 dicembre 2026",
+  "intro": "Via libera Ue al 22° pacchetto di sanzioni alla Russia e fumata nera sull'Ets. In Italia vertice sulla manovra tra superbollo e condono, mentre nelle Marche tiene banco il caso Crucianelli.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Via libera degli ambasciatori Ue al 22° pacchetto di sanzioni contro la Russia",
+          "summary": "Il Coreper ha trovato l'intesa sul 22° pacchetto: più pressione sui settori energetico e finanziario, restrizioni ai viaggi e nuove liste di soggetti colpiti. Il regime di sanzioni settoriali viene esteso su base di 36 mesi. Lunedì il Consiglio Affari esteri dovrebbe accoglierlo prima dell'adozione formale.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/11/gli-ambasciatori-dei-paesi-ue-danno-il-via-libera-al-22esimo-pacchetto-di-sanzioni-a-mosca/",
+          "published": "2026-12-11",
+          "tags": [
+            "Ue",
+            "Sanzioni"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Sanzioni più durature significano che Bruxelles pianifica una pressione di lungo periodo su Mosca. Un contenuto utile: perché l'Europa deve restare compatta nel sostegno a Kiev, e quale costo avrebbe cedere.",
+            "refs": [
+              {
+                "label": "Calenda a L'Espresso – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Ets, fumata nera tra i ministri Ue dell'Ambiente: l'intesa slitta al 2027",
+          "summary": "Dopo oltre dieci ore di trattative il Consiglio Ambiente non ha trovato la maggioranza qualificata sul testo di compromesso per la revisione del mercato del carbonio. La presidenza irlandese rinvia al prossimo anno. Il commissario Hoekstra segnala che un gruppo di Stati aveva scelto di non accordarsi.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/fonti-fumata-nera-sulla-revisione-ets-e-i-paesi-ue-rinviano-lintesa_535e7ff7-a244-45c0-8e79-814fe2ff470f.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Ue",
+            "Clima"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Un'Europa che rinvia sul carbonio lascia imprese e investitori nell'incertezza. Domanda per il post: come si coniugano competitività industriale e decarbonizzazione senza regole stabili?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Media Usa: piani per un blitz militare contro Cuba, possibile entro fine anno",
+          "summary": "Secondo The Atlantic, che segue il New York Times, l'amministrazione Usa ha esortato i leader cubani all'esilio minacciando un intervento militare. Piani d'azione attendono il via libera di Rubio e Trump, che potrebbe arrivare già a dicembre, prima dell'insediamento del nuovo Congresso a maggioranza democratica. L'Avana smentisce l'offerta di esilio.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/12/media-gli-usa-valutano-blitz-militare-contro-cuba-possibile-entro_6d82a436-8ea2-45ea-a7a2-3fd437359b05.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/cuba-cossio-smentisce-lofferta-usa-di-esilio-ai-vertici-del-regime_2b47d2c3-8c6d-4645-a2c4-eece9410530b.html"
+            }
+          ],
+          "published": "2026-12-12",
+          "tags": [
+            "Usa",
+            "Cuba"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Notizia basata su fonti anonime e smentita da L'Avana: va trattata con cautela. Spunto di riflessione: quale ruolo per l'Europa quando Washington valuta azioni di forza fuori da una cornice multilaterale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ucraina colpisce impianti chimici, elettrici e di semiconduttori in Russia",
+          "summary": "Nella notte droni e missili ucraini hanno colpito stabilimenti in varie regioni russe, tra cui l'impianto chimico Azot di Novomoskovsk. Secondo Kyiv Independent, citato da ANSA, sarebbe la risposta al raid su un minibus a Zaporizhzhia che l'11 dicembre ha fatto almeno 26 morti. Le informazioni vengono da canali di monitoraggio.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Ucraina",
+            "Guerra"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Sostenere Kiev significa anche riconoscerne il diritto a colpire le capacità belliche russe. Il tema divide le forze politiche italiane: è un punto su cui chiedere chiarezza.",
+            "refs": [
+              {
+                "label": "Calenda a L'Espresso – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Usa, il Congresso approva i fondi: evitato lo shutdown a Natale",
+          "summary": "Il Senato ha dato il via libera alla legge che finanzia la gran parte delle agenzie federali fino al 19 marzo, dopo il sì della Camera. Il testo passa a Trump, che ha segnalato il suo sostegno alla firma.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Usa",
+            "Bilancio"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il rischio di blocco del governo federale ricorre ogni anno: spunto per confrontare la stabilità dei conti pubblici europei con l'instabilità del sistema americano.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, vertice con Meloni: via libera al taglio del superbollo, il condono resta aperto",
+          "summary": "Dopo il vertice di maggioranza a Palazzo Chigi sono stati depositati 34 emendamenti dei relatori. Solo per il 2027 la soglia del superbollo sale da 185 a 200 kW, con un costo di 69,4 milioni in tre anni e uno sconto fino a 300 euro. Sul condono non c'è ancora intesa e il Mef potrebbe dare parere contrario a un emendamento sull'Imu precompilata.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
+          "also": [
+            {
+              "source": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/11/governo-accordo-condono-legge-bilancio-ministro-giuli/"
+            }
+          ],
+          "published": "2026-12-11",
+          "tags": [
+            "Manovra",
+            "Fisco"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Risorse per il superbollo mentre il condono divide la maggioranza: quali sono le priorità per i giovani e per i redditi da lavoro? Una domanda utile da porre nel contenuto social.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Campo largo, tensione sulle primarie: Avs avverte che senza intesa sull'Ucraina non si fanno",
+          "summary": "Cinque risoluzioni diverse in Parlamento mostrano le distanze nell'opposizione. Bonelli (Avs) dice che senza accordo sul programma le primarie non si fanno; Magi (+Europa) pone un ultimatum analogo. Restano distanze anche sulla patrimoniale.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Opposizioni",
+            "Primarie"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Un'alleanza che non trova una posizione comune sull'Ucraina propone agli elettori una politica estera incerta. Spunto: la chiarezza sull'Ucraina come criterio per giudicare le coalizioni.",
+            "refs": [
+              {
+                "label": "Calenda a L'Espresso – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Tajani incontra Marina Berlusconi: Forza Italia si allea con il Partito radicale",
+          "summary": "L'incontro è stato definito sereno e centrato sull'unità di Forza Italia. Sabato il Consiglio nazionale ufficializzerà l'intesa con il Partito radicale su giustizia, referendum e carceri, il nuovo simbolo e l'appartenenza al Ppe, con ospiti Metsola e Weber.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Forza Italia",
+            "Centrodestra"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il centro dello scacchiere si muove: cosa significa per l'area liberale e riformista? Domanda di riflessione, senza attribuire posizioni a partiti.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Vigilanza Rai: i presidenti delle Camere nominano d'ufficio i membri d'opposizione",
+          "summary": "La commissione era ferma da luglio dopo le dimissioni in blocco. La Russa e Fontana hanno designato i capigruppo e i vice delle minoranze; Pd, M5s, Avs e Iv annunciano nuove dimissioni, mentre secondo ANSA Azione, con Richetti, si sfila.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/11/i-presidenti-delle-camere-inviano-le-lettere-per-le-nomine-dufficio-dei-componenti_9e2375b3-a51d-4f7a-bd77-f1a4ef7faf39.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Rai",
+            "Parlamento"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il blocco della Vigilanza mostra il peso della Rai nello scontro politico. Azione ha già detto di rifiutare incarichi 'per conto della destra': un punto per spiegare il metodo dell'opposizione.",
+            "refs": [
+              {
+                "label": "Richetti (Azione) sulla Vigilanza Rai – ANSA via Il Nordest, 15 novembre 2026",
+                "url": "https://www.ilnordest.it/italia-ed-esteri/rai-richetti-az-non-faro-mai-il-presidente-di-nulla-per-conto-della-destra-rcuipndd"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Inps: un terzo dei dipendenti pubblici andrà in pensione entro dieci anni",
+          "summary": "Nel 2025 i lavoratori pubblici erano oltre 3,76 milioni; il 37% (1,4 milioni) ha almeno 55 anni. Il monte retribuzioni sale a 138,5 miliardi (+4,8%) e la retribuzione media a 36.838 euro. Le donne, il 61,4%, guadagnano in media il 23,4% in meno.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/inps-nei-prossimi-10-anni-un-terzo-lavoratori-pubblici-avra-leta-per_3e51b318-aa22-4acf-ae02-b391e380eed3.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Pensioni",
+            "PA"
+          ],
+          "icon": "hourglass",
+          "spunto": {
+            "text": "Un ricambio generazionale enorme nella PA: occasione per assumere giovani competenti con concorsi rapidi? Domanda per il contenuto social.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Crucianelli, interdittiva antimafia in arrivo: lavoratori in sciopero, Acquaroli parla di legalità",
+          "summary": "Il preavviso di interdittiva alla Crucianelli Restedile di Tolentino segue un'inchiesta. I lavoratori hanno scioperato mentre in prefettura a Macerata si teneva l'incontro con il commissario Castelli. Acquaroli: 'La ricostruzione e la legalità vengono prima di tutti', ma comprende la preoccupazione dei lavoratori.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/11/interdittiva-a-crucianelli-acquaroli-comprendo-la-preoccupazione-dei-lavoratori_3d0a537d-1edf-4189-8a8f-3c24187a3175.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Ricostruzione",
+            "Legalità"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Come tutelare i posti di lavoro senza arretrare sulla legalità nella ricostruzione? Domanda di riflessione, in attesa di sviluppi.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Marche, più occupati ma anche più disoccupati: la Cgil denuncia 'emergenza discontinuità'",
+          "summary": "Nel terzo trimestre 2026 gli occupati sono 662mila (+10mila, +1,6%), ma i disoccupati salgono di 15mila (+51%) a 45mila. Crescono i dipendenti e calano gli autonomi e le costruzioni (-13,2%). Dati Istat e Inps letti dalla Cgil Marche.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/11/nelle-marche-piu-occupati-e-piu-disoccupati-cgil-emergenza-discontinuita-lavorativa_79c90d7a-dff5-4316-b16c-0d84d2670e24.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Lavoro",
+            "Istat"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Occupazione che cresce ma meno stabile: quali politiche per i giovani marchigiani? Domanda per il post.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, Biancani chiede ad Acquaroli un consiglio monotematico sul futuro del San Salvatore",
+          "summary": "Il sindaco lamenta l'assenza di risposte della Regione sul destino dell'attuale ospedale e dell'ex manicomio San Benedetto. Chiede di riattivare entro gennaio posti di riabilitazione e RSA di Galantara e invita il presidente a spiegare il piano in città.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-biancani-invita-acquaroli-consiglio-nuovo-ospedale-futuro-san-salvatore/",
+          "published": "2026-12-11",
+          "tags": [
+            "Sanità",
+            "Pesaro"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Chi programma la sanità territoriale e come coinvolge i cittadini? Spunto di riflessione.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Jesi, il Tar respinge il ricorso di Edison contro lo stop all'impianto rifiuti alla Zipa",
+          "summary": "Il Tar Marche ha respinto il ricorso di Edison Next Recology contro il diniego della Provincia di Ancona. Il sindaco Fiordelmondo rinvia i commenti per il lutto per la morte di Augusto Melappioni; si attendono le motivazioni e le scelte della società.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/11/jesi-respinto-il-ricorso-di-edison-il-sindaco-fiordelmondo-il-percorso-di-partecipazione-ha-raccolto-i-suoi-frutti/229378/",
+          "published": "2026-12-11",
+          "tags": [
+            "Ambiente",
+            "Jesi"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Ambiente, impianti e partecipazione: come conciliare gestione dei rifiuti e consenso? Domanda aperta.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ancona, il Pd attacca la Giunta Silvetti sulle agevolazioni Tari",
+          "summary": "Il gruppo Pd sostiene che la Giunta abbia cancellato le agevolazioni Isee ampliate nel 2021-22 dalla precedente amministrazione, che portavano la riduzione dal 25% al 40% per una fascia e la platea fino a 30mila euro. È la versione dell'opposizione; la replica della Giunta non è riportata.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/politica/tari-tariffe-agevolazioni-pd-ancona-dini-silvetti.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Tari",
+            "Ancona"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Tributi locali ed equità: come proteggere le fasce deboli senza sacrificare i conti? Domanda.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, bilancio 2027: 37 milioni di cantieri, ma mancano 10,5 milioni in tre anni",
+          "summary": "Il bilancio arriva in consiglio il 22 dicembre. Biancani lamenta 3,7 milioni in meno rispetto al 2026, tra costi contrattuali, energia e fondi sociali. Orari ridotti degli uffici dal 2 gennaio (600mila euro risparmiati), 3,7 milioni alle strade.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/11/bilancio-di-previsione-pesaro-37-milioni-nuovi-cantieri-di-cui-37-milioni-per-strade_3966f5c0-411c-4b76-ad3c-4bb812f3a132.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Bilancio",
+            "Pesaro"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Comuni stretti tra costi crescenti e trasferimenti: come garantire servizi senza tagli? Domanda.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Concessioni balneari, la CNA da Senigallia: 'Basta incertezze' per oltre 1.300 imprese marchigiane",
+          "summary": "Al convegno di Senigallia la CNA chiede regole certe e tempi definiti, dopo l'avvio della mappatura del litorale e del Tavolo nazionale sulla scarsità della risorsa. Il sindaco Olivetti segnala il rischio di contenziosi: in città ci sono circa 400 concessioni.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/11/concessioni-balneari-cna-basta-incertezze-non-si-pu-tenere-in-ostaggio-un-intero-settore/229364/",
+          "published": "2026-12-11",
+          "tags": [
+            "Balneari",
+            "Turismo"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Certezza del diritto per le imprese e rispetto delle regole europee: come si tengono insieme? Domanda.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, ancora nessuna risposta del Governo sull'impiego dell'esercito in 'Strade sicure'",
+          "summary": "L'assessora Mengucci spiega che il Ministero dell'Interno non ha chiesto integrazioni a Comune o Prefettura, a quasi un anno dalla mozione. Una risoluzione della Commissione Difesa prevede 3.200 militari aggiuntivi, per arrivare a 10.000.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/sicurezza-pesaro-mengucci-ancora-nessuna-risposta-governo-impiego-esercito/",
+          "published": "2026-12-11",
+          "tags": [
+            "Sicurezza",
+            "Pesaro"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Sicurezza urbana: servono più militari o più presidio e prevenzione? Domanda di riflessione.",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
