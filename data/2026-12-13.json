@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-13",
+  "label": "Domenica 13 dicembre 2026",
+  "intro": "Trump spinge Kiev verso un accordo mentre Putin salta il G20 di Miami. In Italia manovra bloccata su condono e pensioni e campo largo diviso sull'Ucraina; nelle Marche tengono banco i treni più lenti e il credito alle piccole imprese.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Trump: «Zelensky deve trovare un accordo, Putin più propenso»",
+          "summary": "Dopo una telefonata molto tesa con il presidente ucraino, Donald Trump sostiene che Kiev debba chiudere un'intesa con Mosca perché tra i due Paesi si perdono 25mila vite al mese. Il presidente Usa dice di ritenere Putin più disponibile a un accordo di Zelensky.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/trump-zelensky-deve-trovare-un-accordo-putin-piu-propenso_154c9589-beb7-4362-b97a-9d7c9a6dd336.html",
+          "published": "2026-12-13",
+          "tags": [
+            "Ucraina",
+            "Usa"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Chiedere a Kiev di cedere per avere la pace significa premiare chi ha aggredito. Calenda ha posto il sostegno all'Ucraina tra le condizioni non negoziabili di Azione: un contenuto utile su cosa dovrebbe fare l'Europa se Washington cambia linea.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              },
+              {
+                "label": "Calenda a L'Espresso – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Putin non andrà al G20 di Miami: secondo Bloomberg per evitare Zelensky",
+          "summary": "Secondo Bloomberg, Putin ha rinunciato al vertice G20 del 14 e 15 dicembre a Miami per scongiurare un possibile incontro con Zelensky, che Trump non ha invitato. La Russia sarà rappresentata dal ministro degli Esteri Lavrov.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/media-putin-assente-al-g20-di-miami-per-i-timori-di-un-incontro-con-zelensky_4ac2c7ce-3ec2-4e4a-916f-a5c407856adf.html",
+          "published": "2026-12-12",
+          "tags": [
+            "G20",
+            "Russia"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Un G20 senza Putin e senza Zelensky mostra quanto il negoziato si giochi sopra la testa di Kiev e dell'Europa. Domanda per il post: chi rappresenta gli europei al tavolo?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, Trump: «Non ci stiamo ancora pensando» ma l'isola è «in una situazione disperata»",
+          "summary": "Interpellato sull'ipotesi di un'azione militare contro Cuba, Trump ha risposto che per ora non ci si pensa, definendo disperata la situazione dell'isola, e ha preferito non approfondire la possibilità di trovare a L'Avana una figura simile alla venezuelana Delcy Rodríguez. Le parole arrivano dopo le indiscrezioni dei media Usa su piani di intervento.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/13/-trump-attacco-a-cuba-non-ci-stiamo-ancora-pensando-_898c4e9a-93e0-43f4-b3f2-b6a60bf7e129.html",
+          "published": "2026-12-13",
+          "tags": [
+            "Cuba",
+            "Usa"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Una frase sibillina non chiude il dossier: il diritto internazionale vale anche per gli alleati? Un tema per riflettere su che ruolo debba avere l'Europa quando Washington minaccia l'uso della forza.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Bilancio Ue 2028-2034, l'Irlanda avverte: rinviare il vertice a gennaio complica l'accordo",
+          "summary": "Il ministro delle Finanze irlandese Simon Harris si dice deluso per il rinvio a gennaio del vertice dei leader sul quadro finanziario pluriennale 2028-2034 e teme che il rinvio renda l'intesa più difficile. Per la presidenza irlandese il dossier era la priorità del semestre.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/11/bilancio-pluriennale-lirlanda-avverte-rinviare-vertice-dei-leader-a-gennaio-complica-le-cose/",
+          "published": "2026-12-11",
+          "tags": [
+            "Ue",
+            "Bilancio"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il bilancio pluriennale decide quanto l'Europa investirà su difesa, competitività e coesione fino al 2034. Domanda per il post: i giovani europei possono permettersi un'Unione che rinvia le scelte?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Puigdemont torna a Barcellona da uomo libero: l'indipendentismo catalano è in calo",
+          "summary": "L'ex presidente catalano Carles Puigdemont è rientrato a Barcellona dopo anni di latitanza a Waterloo, accolto da cori e ovazioni al parlamento regionale. Dice di tornare «con le convinzioni intatte», mentre il sostegno all'indipendentismo risulta in calo.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/12/puigdemont-torna-a-barcellona-da-uomo-libero-indipendentismo-catalano-in-calo",
+          "published": "2026-12-12",
+          "tags": [
+            "Spagna",
+            "Catalogna"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Il ritorno chiude una stagione di scontro istituzionale in Spagna. Domanda di riflessione: come si tengono insieme autonomie e unità nazionale dentro un'Europa più integrata?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, stallo sul condono: resta il no del ministro Giuli. Il Mef cerca 600 milioni per la sanità",
+          "summary": "La maggioranza non trova l'intesa sul condono edilizio: il parere del ministro della Cultura Giuli resta negativo perché mancano i 12 mesi per le soprintendenze e il rispetto dei vincoli del condono 2003. Intanto il Mef cerca le coperture per 600 milioni aggiuntivi alla sanità e valuta di estendere la rivalutazione piena delle pensioni agli assegni fino a circa 3mila euro.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/fumata-nera-sul-condono-e-stallo-nella-maggioranza_f646bcd3-f136-41fe-ba9b-d7fb6037d4de.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Manovra",
+            "Condono"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un condono in una legge di bilancio che dovrebbe dare priorità a sanità e pensioni è una scelta di campo. Domanda per il post: perché premiare chi ha violato le regole e non chi le rispetta?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pensioni, la Cisl chiude la mobilitazione: «La stretta sulla rivalutazione è ingiusta»",
+          "summary": "Chiudendo la mobilitazione «Il patto che unisce», la segretaria Cisl Daniela Fumarola chiede di cancellare la stretta sulla rivalutazione, definita la «faglia più grande» della manovra. La manovra prevede l'adeguamento pieno all'inflazione solo fino a circa 2.440 euro lordi al mese; la Cisl chiede anche Opzione donna meno vincolata e Ape sociale strutturale.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/fumarola-la-stretta-sulla-rivalutazione-delle-pensioni-e-ingiusta-va-cancellata_6fe6440d-0ab1-4105-ba71-b303a1755179.html",
+          "also": [
+            {
+              "source": "ANSA Economia",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/il-pressing-cisl-sulle-pensioni-avanti-con-il-patto-sociale_9b562d42-c401-46e5-869b-1e7a37198cd2.html"
+            }
+          ],
+          "published": "2026-12-12",
+          "tags": [
+            "Pensioni",
+            "Sindacati"
+          ],
+          "icon": "hourglass",
+          "spunto": {
+            "text": "Chi oggi ha vent'anni pagherà il conto di ogni correttivo fatto in deficit sulle pensioni. Domanda per il post: come si tutelano i pensionati senza scaricare il debito sui giovani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Campo largo, il tavolo si ferma sull'Ucraina: il Pd «non può andare avanti», primarie in bilico",
+          "summary": "Dopo le parole di Conte contro l'invio di armi a Kiev, il tavolo dei capigruppo del centrosinistra non ha trovato un accordo e non è stato riconvocato. Per il capogruppo dem Boccia l'unità non può essere una convenienza elettorale e il patto prevedeva prima il programma e poi le primarie. Il M5s sostiene di aver proposto una mediazione sugli «aiuti» a Kiev.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/si-ferma-il-tavolo-del-centrosinistra-sul-nodo-ucraina.-per-il-pd-impossibile-andare_1feb49e4-2c7f-4503-acd8-fe71858a26db.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/conte-da-patrioti-dire-basta-armi-a-kiev-ci-sta-trascinando-in-guerra_0455b33e-667e-4f6f-b8a8-cec10d8b4bbc.html"
+            }
+          ],
+          "published": "2026-12-13",
+          "tags": [
+            "Opposizione",
+            "Ucraina"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Calenda sostiene che nel campo largo sia Conte a fissare la linea e che le primarie siano una farsa che aiuta Meloni. Il nodo Kiev sembra dargli ragione: un'alleanza senza una politica estera comune può governare?",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              },
+              {
+                "label": "Calenda a L'Espresso – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Il Pd chiede l'audizione di Salvini in Antimafia sul Ponte di Messina",
+          "summary": "Dalle intercettazioni del Ros agli atti dell'inchiesta di Caltanissetta emergono i timori di Gianni De Gennaro, presidente di Eurolink e morto meno di un mese fa, su possibili infiltrazioni mafiose nel Ponte sullo Stretto. Il Pd con Verini torna a chiedere che riferiscano governo e Salvini, che replica di essere tranquillo. Al momento si tratta di timori emersi da intercettazioni, non di accertamenti.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/salvini-se-de-gennaro-era-preoccupato-sul-ponte-sapeva-dove-trovarmi_517b699d-ec0d-42b5-aeff-1b849c3138ee.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Ponte",
+            "Antimafia"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Una grande opera pubblica richiede trasparenza totale sugli appalti. Domanda per il post: quali controlli servono perché i fondi del Ponte non diventino un rischio di infiltrazioni?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Atreju, Meloni carica FdI: «Abbiamo fatto scuola». Si apre la marcia verso le elezioni",
+          "summary": "Chiusa la festa di FdI al Circo Massimo, con l'intervento dello spagnolo Abascal, Meloni rivendica un partito «unico» e prepara la strategia verso il voto: un punto con i fedelissimi è atteso a gennaio. Prima, la coalizione sarà messa alla prova da manovra e dossier aperti come il condono.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/ad-atreju-la-spinta-di-abascal-meloni-prepara-la-strategia-verso-il-voto_d170d6d3-5a97-44ce-912b-7d7533be071d.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Governo",
+            "Elezioni"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Dialogare con la destra sovranista europea è compatibile con una politica di sostegno all'Ucraina e all'Unione? Domanda utile per raccontare la contraddizione del centrodestra.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Treni, Frecciargento più lento: anche FdI contro Trenitalia. Baldelli chiede l'intervento del Mit",
+          "summary": "La rimodulazione del Frecciargento Roma-Ravenna allunga i tempi: un pendolare per Pesaro impiegherà 34 minuti in più. L'assessore regionale Francesco Baldelli ha scritto a Trenitalia e il deputato Antonio Baldelli (FdI) ha presentato un'interrogazione al ministero guidato da Salvini. Uno studio Uil ricorda che nel 1980 per raggiungere Roma ci voleva meno tempo di oggi.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/filiera_fdi_adesso_punta_piedi_trenitalia_francesco_antonio_baldelli_frecciargento-9943563.html",
+          "also": [
+            {
+              "source": "Corriere Adriatico",
+              "url": "https://www.corriereadriatico.it/marche/paradosso_binari_marchigiani_treni_piu_lenti_di_45_anni_fa_1980_roma_meno_tempo-9943560.html"
+            },
+            {
+              "source": "CentroPagina",
+              "url": "https://www.centropagina.it/pesaro/il-treno-roma-pesaro-impiega-34-minuti-in-piu-biancani-di-chi-sono-le-responsabilita/"
+            }
+          ],
+          "published": "2026-12-11",
+          "tags": [
+            "Trasporti",
+            "Ferrovie"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Treni più lenti di 45 anni fa sono un freno per giovani e lavoratori. Domanda per il post: perché le Marche restano ai margini delle priorità infrastrutturali anche con governo amico?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Piccole imprese marchigiane, credito più difficile: CNA segnala prestiti in calo del 6,6%",
+          "summary": "Secondo CNA Marche, che incrocia l'Osservatorio dell'artigianato Ebam e il rapporto della Banca d'Italia, nel primo semestre 2026 sale al 12,6% la quota di imprese che vede peggiorare l'accesso al credito. Le artigiane che hanno investito scendono all'11,7%, il minimo dopo la fase pandemica.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/12/per-le-piccole-imprese-accesso-al-credito-sempre-pi-difficile-cna-nelle-marche-i-prestiti-calano-del-66/229606/",
+          "published": "2026-12-12",
+          "tags": [
+            "Imprese",
+            "Credito"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Senza credito le piccole imprese non assumono né investono, e i giovani trovano meno lavoro qualificato. Domanda per il post: quali strumenti regionali servono per sbloccare i finanziamenti alle imprese?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Caporalato, la Finanza controlla 11 aziende vitivinicole e olivicole nell'Anconetano: 5 lavoratori in nero",
+          "summary": "I controlli straordinari della Guardia di Finanza di Ancona, con gli ispettori dell'ICQRF, hanno riguardato 11 aziende agricole del territorio contro caporalato e lavoro irregolare. In un'azienda viticola sono stati individuati 5 lavoratori completamente in nero.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ancona/cronaca-ancona-aziende-vitivinicolo-olivicolo-finanza-lavoratori-nero/",
+          "published": "2026-12-12",
+          "tags": [
+            "Lavoro",
+            "Legalità"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Il lavoro nero danneggia chi lavora e le imprese che rispettano le regole. Domanda per il post: bastano i controlli o serve rendere più conveniente l'assunzione regolare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fioravanti (Anci Marche) ad Atreju: «Contro lo spopolamento serve il diritto di restare»",
+          "summary": "Il sindaco di Ascoli e presidente di Anci Marche Marco Fioravanti è intervenuto ad Atreju sul ruolo dei Comuni e sullo spopolamento delle aree interne. Chiede che nessuno debba lasciare il proprio paese per mancanza di servizi, infrastrutture o lavoro, e più sinergia tra Comuni, Regione e Governo.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/12/fioravanti-ad-atreju-contro-lo-spopolamento-serve-il-diritto-di-restare_8df60d44-8869-4109-909d-df0b926ce6a2.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Aree interne",
+            "Comuni"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Lo spopolamento si combatte con servizi, trasporti e lavoro, non con slogan. Domanda per il post: quali misure concrete tengono i giovani nell'entroterra marchigiano?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Piano esiti Agenas 2026: l'ospedale di Macerata il migliore delle Marche dopo Torrette",
+          "summary": "Il Piano nazionale esiti 2026 di Agenas colloca l'ospedale di Macerata al secondo posto regionale dopo Torrette, con giudizi alti o molto alti in sette aree cliniche su otto. Il sindaco Parcaroli parla di «sanità d'eccellenza» e ringrazia gli operatori.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/12/ospedali-macerata-al-top-nelle-marche-solo-torrette-supera-il-capoluogo-parcaroli-una-sanita-deccellenza/2136963/",
+          "published": "2026-12-12",
+          "tags": [
+            "Sanità",
+            "Agenas"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "I dati sugli esiti sono un metro oggettivo per valutare gli ospedali. Domanda per il post: come si garantisce la stessa qualità anche nei piccoli ospedali e nelle liste d'attesa?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Marche, il Covid circola più dell'influenza: 20mila casi di infezioni respiratorie in una settimana",
+          "summary": "Nella settimana dal 30 novembre al 6 dicembre il Sars-Cov-2 resta il patogeno più diffuso in Italia secondo la rete Respivirnet dell'Iss. Nelle Marche si contano circa 20mila casi di infezioni respiratorie acute.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/schede/marche_virus_influenza_covid_infezioni_respiratorie-9946849.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Sanità",
+            "Virus"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Con pronto soccorso spesso affollati in inverno, prevenzione e vaccinazioni contano. Domanda per il post: la sanità regionale è pronta all'ondata stagionale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Porto di Ancona, prima nave di combustibile solido secondario al terminal Morandi",
+          "summary": "Il terminal del Gruppo Morandi ha gestito ad Ancona la prima nave di combustibile solido secondario (CSS), aprendo un nuovo traffico legato a recupero ed economia circolare. Il gruppo ha usato mezzi elettrici e sottolinea che il porto attrae traffici quando impresa e infrastrutture lavorano insieme.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/12/porto-di-ancona-prima-nave-combustibile-solido-secondario-al-terminal-gruppo-morandi_c5ac5edb-f91f-45e8-b96f-3710179a6255.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Porto",
+            "Economia"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Il porto è un'infrastruttura strategica per l'economia marchigiana. Domanda per il post: come si coniugano nuovi traffici, sostenibilità e lavoro qualificato?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Giornata delle Marche a Cagli: Acquaroli premia Peci, con il caso dei teatri esclusi dall'Unesco",
+          "summary": "La Giornata delle Marche, istituita dalla Regione, si è tenuta al Teatro di Cagli, tra gli esclusi dal patrimonio Unesco. Il Premio del Presidente è andato a Mariassunta Peci del Ministero della Cultura, il Picchio d'oro alla Comunità di Capodarco di Fermo; il sindaco Alessandri punta a una rivalutazione.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/cagli_giornata_marche_acquaroli_premia_peci_unesco_vittoria_tutti_teatri_esclusi_picchio_doro_capodarco-9943552.html",
+          "published": "2026-12-11",
+          "tags": [
+            "Regione",
+            "Cultura"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il riconoscimento Unesco è un'occasione di promozione, ma i teatri esclusi chiedono attenzione. Domanda per il post: come si valorizza tutto il patrimonio culturale marchigiano, non solo quello premiato?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
