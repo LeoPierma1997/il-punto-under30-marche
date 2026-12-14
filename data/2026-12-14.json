@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-14",
+  "label": "Lunedì 14 dicembre 2026",
+  "intro": "Al G20 di Miami Trump esclude Zelensky mentre Putin interviene da remoto; Israele ricuce con Spagna e Irlanda. In Italia si sblocca il condono e Conte e Schlein si vedono dopo la rottura sull'Ucraina; nelle Marche pesa il caso di Urbania, con l'allerta della Digos arrivata troppo tardi.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "G20 a Miami: Putin in videocollegamento, Zelensky non invitato",
+          "summary": "Trump ospita il G20 senza Zelensky, escluso con la motivazione che la Russia è membro del gruppo e l'Ucraina no. Putin interverrà solo da remoto. Secondo fonti Ue, il presidente del Consiglio europeo Costa resterà in sala durante il suo intervento e condannerà l'invasione; in serata è previsto un coordinamento tra Regno Unito, Francia, Italia, Germania e Polonia.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/13/g20-a-miami-trump-riunisce-i-big-del-mondo-ma-lascia-fuori-zelensky",
+          "published": "2026-12-13",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/13/fonti-ue-costa-restera-nella-sala-per-putin-condannera-la-guerra_d275effb-e020-4104-9add-e6bc526e355b.html"
+            }
+          ],
+          "tags": [
+            "G20",
+            "Ucraina"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Un G20 con Putin collegato e Zelensky fuori dalla porta è un'immagine forte per un contenuto sul peso dell'Europa. Calenda ha messo il sostegno a Kiev tra le condizioni non negoziabili di Azione: si può chiedere cosa farà l'Europa se i negoziati restano sopra la sua testa.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Putin: «Certamente» pronti a respingere un eventuale attacco dell'Europa",
+          "summary": "Intervistato dal reporter di Vesti Pavel Zarubin, Putin ha risposto «certamente» alla domanda se la Russia sia pronta a respingere un attacco europeo, qualora l'Europa decidesse di entrare in guerra. Lo riporta la Tass. Intanto Zelensky chiede ai partner del G20 di non dimenticare chi è l'aggressore.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/putin-russia-pronta-a-respingere-eventuale-attacco-delleuropa_b0271d22-4565-438f-b63f-9f34afb29fc5.html",
+          "published": "2026-12-13",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_b906a7df-29f0-41ac-ada0-1ee0899b1a27.html"
+            }
+          ],
+          "tags": [
+            "Russia",
+            "Difesa Ue"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "La retorica di Mosca su un'Europa «aggressore» è propaganda, ma pone una domanda concreta: l'Europa ha gli strumenti di difesa comune per rispondere con credibilità? Spunto per un post sulla difesa europea.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Israele riapre le ambasciate in Spagna e Irlanda, Lapid: a Gaza «una tragedia umana»",
+          "summary": "Il nuovo ministro degli Esteri israeliano Yair Lapid annuncia il ritorno dell'ambasciatore a Madrid e la riapertura della sede a Dublino, chiusa dal dicembre 2024, per ricucire i rapporti con i due Paesi. Lapid parla di tragedia umana per i palestinesi di Gaza; il ministro Eisenkot ha annunciato per oggi il via libera alla commissione d'inchiesta sul 7 ottobre.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/13/israele-rimanda-lambasciatore-a-madrid-primo-passo-per-ricucire-i-rapporti-con-la-spagna",
+          "published": "2026-12-13",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/il-neo-ministro-israeliano-lapid-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_94665955-6fcd-4271-9d29-40596b8e398f.html"
+            }
+          ],
+          "tags": [
+            "Israele",
+            "Diplomazia"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Il cambio di toni di Gerusalemme riapre uno spazio diplomatico per i Paesi europei che avevano riconosciuto la Palestina. Domanda utile per i social: l'Ue sa parlare con una voce sola sul Medio Oriente?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Iran: Trump vede il ministro saudita, la Libia offre di ospitare i colloqui con Usa",
+          "summary": "Il ministro della Difesa saudita Khalid bin Salman ha portato a Trump un messaggio di Mohammed bin Salman e chiede di allentare le tensioni con l'Iran. A Tripoli il ministro degli Esteri iraniano Araghchi, nella prima visita di un capo della diplomazia di Teheran in Libia dal 2011, ha ricevuto la disponibilità di Tripoli a ospitare eventuali colloqui tra Usa e Iran.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/trump-vede-il-ministro-della-difesa-saudita-allentare-la-tensione-in-iran_99ef5013-8e67-4712-8423-b3ceb62aed2e.html",
+          "published": "2026-12-14",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/13/araghchi-a-tripoli-la-libia-pronta-a-ospitare-colloqui-tra-usa-e-iran_844a8061-5c9f-46b0-aaea-8ea2c47b33d7.html"
+            }
+          ],
+          "tags": [
+            "Iran",
+            "Medio Oriente"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "La mediazione passa da Riad, Doha, Islamabad e Tripoli, non da Bruxelles. Per l'Italia, che guarda al Mediterraneo, è una domanda da porre: perché l'Europa non è tra i mediatori?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Xi incontrerà Costa e von der Leyen a margine del G20",
+          "summary": "Il presidente cinese Xi Jinping ha in programma un incontro con Costa e con la presidente della Commissione von der Leyen a margine del G20 di Miami. Lo riferisce l'emittente di Stato cinese Cctv.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/13/xi-ha-in-programma-un-incontro-con-costa-e-von-der-leyen_0734bebe-7674-4f0c-acdf-d52f06719f1e.html",
+          "published": "2026-12-13",
+          "tags": [
+            "Cina",
+            "Ue"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Il faccia a faccia tra Ue e Cina avviene in casa americana: un'occasione per chiedere con quale agenda l'Europa si siede al tavolo, tra dazi, dipendenze industriali e guerra in Ucraina.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Condono, sbloccata la trattativa: il Mic dà parere favorevole",
+          "summary": "Secondo fonti di governo, i tecnici dei ministeri hanno trovato una mediazione sul condono edilizio e il ministero della Cultura guidato da Giuli ha dato parere favorevole. Alle soprintendenze vanno 12 mesi «effettivi» per il parere, che decorrono dalla trasmissione della richiesta del Comune; per i casi con verifiche su vincoli o sismica i Comuni hanno 24 mesi prima del silenzio-assenso.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/accordo-raggiunto-sul-condono-ce-parere-favorevole-giuli_5632d5c8-bdb3-4002-aad5-e30a530cb0b3.html",
+          "published": "2026-12-13",
+          "also": [
+            {
+              "source": "ANSA Economia",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/come-cambia-lemendamento-sul-condono_a4f1eb0a-9adc-47c0-8d89-aeb6650e1c0f.html"
+            }
+          ],
+          "tags": [
+            "Manovra",
+            "Condono"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un condono con silenzio-assenso sposta i controlli sul territorio sui Comuni e sulle soprintendenze. Domanda per un post: chi paga il costo per chi ha sempre rispettato le regole?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Campo largo, oggi il vertice Conte-Schlein dopo la rottura sull'Ucraina",
+          "summary": "Dopo la rottura del tavolo sul programma, Schlein ha cercato Conte («vediamoci e troviamo una soluzione») e i due si vedranno oggi. Conte ipotizza primarie prima della sentenza della Consulta sulla legge elettorale, forse senza esplicitare alcuni dettagli del programma, e a La7 ha detto che continuare a mandare armi significherebbe «andare in guerra».",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html",
+          "published": "2026-12-13",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/schlein-a-conte-vediamoci-e-troviamo-soluzione.-domani-lincontro_681fee1d-2fbe-4e13-8f3a-27f63887e751.html"
+            }
+          ],
+          "tags": [
+            "Campo largo",
+            "Ucraina"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Una coalizione che rinvia i punti su cui divide gli elettori chiede di essere votata a scatola chiusa. Spunto per un post sulla chiarezza sui programmi, in particolare sull'Ucraina.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Meloni a Miami per il G20: «Postura coerente» su Kiev, nessun bilaterale con Trump confermato",
+          "summary": "Meloni parte per il G20 con l'obiettivo di coordinarsi con i partner Ue sull'Ucraina. Non è confermato un bilaterale con Trump, solo con la premier giapponese Takaichi. A Roma la premier ha ribadito che la linea italiana «è coerente e non cambierà» e che l'Italia sta con Kiev finché sarà necessario.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/meloni-in-volo-per-miami-domani-il-g20-e-la-cena-dei-leader-a-mar_44bb63cb-2f0a-4574-be9a-3c5d84d92a67.html",
+          "published": "2026-12-14",
+          "tags": [
+            "Governo",
+            "Ucraina"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Tra il rapporto con Trump e il sostegno a Kiev, la maggioranza ha già dovuto mettere la questione «in un cassetto». Si può chiedere se la linea annunciata a Roma reggerà all'incontro con Washington.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Bce verso un nuovo rialzo dei tassi la prossima settimana",
+          "summary": "Secondo l'analisi di Fitch riportata dall'ANSA, un rialzo dei tassi Bce alla riunione della prossima settimana sembra ormai cosa fatta, in un contesto di stretta delle banche centrali: la Fed di Warsh promette altri due rialzi nel 2027 e la Bank of England potrebbe passare dal 4 al 4,25%. A febbraio si insedia il nuovo presidente Bce Pablo Hernandez de Cos.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html",
+          "published": "2026-12-13",
+          "tags": [
+            "Tassi",
+            "Bce"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Tassi più alti pesano su mutui e sul debito pubblico italiano. Per un contenuto: quanto spazio ha una manovra che continua a cercare risorse con i condoni?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Chiude Atreju: 180mila presenze, FdI guarda al voto del 2027",
+          "summary": "L'ultimo Atreju prima delle elezioni si chiude con 180mila presenze in dieci giorni e 730 relatori. Il capogruppo Bignami invita a farsi trovare pronti; Donzelli dice che la legislatura si chiuderà nel 2027 e che la data del voto dipenderà anche dai tempi della Corte costituzionale sulla legge elettorale.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/chiude-atreju-180mila-presenze-e-la-spinta-per-il-2027-andiamo-a-vincere_b4437cec-2d95-4ca1-8913-7b9a49d88419.html",
+          "published": "2026-12-13",
+          "tags": [
+            "Atreju",
+            "Elezioni"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "La campagna elettorale è di fatto aperta, con il centrodestra compatto e il centrosinistra diviso. Spazio per ragionare su cosa possa offrire un centro riformista agli elettori che non si riconoscono nei due poli.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Urbania, l'allerta della Digos non arrivò alla scuola: il 15enne era monitorato da mesi",
+          "summary": "Il 15enne che venerdì ha accoltellato un compagno di 14 anni, di origini nigeriane, e una professoressa all'istituto Della Rovere era seguito dalla Digos per la frequentazione di siti suprematisti e xenofobi; era stato inviato un rapporto alla Procura dei minori, ma la scuola non ne sapeva nulla. Quella mattina gli era stata sequestrata una pistola softair. Il quotidiano ricorda almeno nove accoltellamenti nelle scuole nel 2026.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/urbania_15enne_accoltella_scuola_faro_strage_alert_digos_caduto_vuoto-9947385.html",
+          "published": "2026-12-13",
+          "tags": [
+            "Scuola",
+            "Sicurezza"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Il caso solleva un problema di comunicazione tra forze dell'ordine, procure e scuole: chi deve sapere, e quando? Spunto per un contenuto sulla prevenzione della radicalizzazione online dei giovani.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Bollette, Marche quarte in Italia: +423 euro a famiglia nel 2026",
+          "summary": "Secondo l'Ufficio studi della Cgia, nel 2026 la spesa per luce e gas di una famiglia marchigiana cresce in media di 423 euro, contro i 367 della media nazionale; peggio solo Emilia-Romagna, Veneto e Lombardia. In regione l'aggravio complessivo è di 278 milioni, con la spesa che sale da 1,24 a 1,52 miliardi.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_bollette_stangata_famiglie_ricari_alti_classifica_nazionale_supera_spesa_media-9949039.html",
+          "published": "2026-12-13",
+          "tags": [
+            "Energia",
+            "Famiglie"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Il caro energia è un tema da portare sul territorio: quali misure regionali e nazionali possono alleggerire il conto per famiglie e imprese marchigiane?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Atreju, Putzu (FdI): «Grazie ad Acquaroli per il lavoro per le Marche»",
+          "summary": "Dal palco di Atreju a Roma il capogruppo di Fratelli d'Italia in Consiglio regionale, Andrea Putzu, ha rivendicato i successi del governo Meloni e ringraziato il presidente Acquaroli «per il grande lavoro» per le Marche, promettendo di continuare con la stessa passione.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/sito/notizie/marche/notizie/2026/12/13/putzu-ad-atreju-grazie-al-presidente-acquaroli-per-il-grande-lavoro-per-le-marche_b2962e10-be31-4068-93c6-4b111b2f6b25.html",
+          "published": "2026-12-13",
+          "tags": [
+            "Regione",
+            "FdI"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Più che i ringraziamenti, contano i risultati: sanità, trasporti, entroterra. Un contenuto può mettere a confronto gli annunci con i dati.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Senigallia, via libera del Consiglio dei ministri al nuovo PAI",
+          "summary": "Il Consiglio dei ministri ha approvato il nuovo Piano di assetto idrogeologico del distretto dell'Appennino centrale, per rischio alluvioni e frane. L'assessore di Senigallia Campagnolo parla di «svolta fondamentale»: il piano si applicherà per intero e non solo nella parte sulle misure di salvaguardia. Si attende la pubblicazione dei decreti.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/13/senigallia-via-libera-del-consiglio-dei-ministri-al-nuovo-pai-lassessore-campagnolo-svolta-fondamentale-per-senigallia/230065/",
+          "published": "2026-12-13",
+          "tags": [
+            "Dissesto",
+            "Senigallia"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Dopo l'alluvione del 2022 la certezza delle regole è decisiva per cittadini e imprese. Domanda: come si coniuga un nuovo PAI con i tempi dei lavori di messa in sicurezza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Jesi, il Tar respinge il ricorso Edison sull'impianto rifiuti in area Zipa",
+          "summary": "Il Tar delle Marche ha respinto il ricorso di Edison Next Recology contro il diniego del nullaosta per l'impianto di trattamento rifiuti nella Zipa di Jesi. Il presidente della Provincia di Ancona Carnevali esprime «orgoglio e soddisfazione»; esultano anche l'Assemblea permanente Stop Edison e FdI.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/sito/notizie/marche/notizie/2026/12/12/tar-respinge-ricorso-edison-per-impianto-a-jesi-carnevali-orgoglio-e-soddisfazione_2a36e312-b3a9-4f4d-b470-3bfa84e3a814.html",
+          "published": "2026-12-12",
+          "tags": [
+            "Rifiuti",
+            "Jesi"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Una vittoria dei no non chiude il problema: dove e come si chiude il ciclo dei rifiuti nelle Marche? Spunto per distinguere tra opposizione agli impianti e un piano regionale credibile.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, bilancio 2027: 3,7 milioni di costi in più, voto il 22 dicembre",
+          "summary": "Il sindaco Biancani presenta il bilancio di previsione 2027: costi in aumento per 3,7 milioni (1,3 per l'energia e 2,2 per il personale) e, in tre anni, 10,5 milioni di risorse in meno. Confermate le risorse per sociale, scuole, cultura, turismo e sport. Il voto in Consiglio comunale è fissato per il 22 dicembre.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/bilancio-di-previsione-del-comune-di-pesaro-manutenzioni-servizi-e-investimenti/",
+          "published": "2026-12-13",
+          "tags": [
+            "Comuni",
+            "Bilancio"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "I Comuni si trovano a pagare energia e contratti con meno trasferimenti statali: un tema di finanza locale da raccontare in modo semplice.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, Strade Sicure: Futuro Nazionale attacca la giunta sull'Esercito",
+          "summary": "La referente di Futuro Nazionale Pia Perricci contesta la richiesta del Comune di impiegare l'Esercito con Strade Sicure: Pesaro si definisce sicura ma indica zone critiche come Parco Miralfiore, stazione e piazzale Matteotti. Perricci chiede più Polizia locale e chiarezza sulle telecamere, ricordando che il pronto intervento termina alle 1:30.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/sicurezza-perricci-pesaro-si-definisce-sicura-ma-richiede-limpiego-dellesercito-un-paradosso/",
+          "published": "2026-12-13",
+          "tags": [
+            "Sicurezza",
+            "Pesaro"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Esercito o più agenti di quartiere: quale risposta è più efficace? Un confronto di merito su personale, telecamere e prevenzione.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sassoferrato, l'ex pretura diventa PoliBa26: biblioteca, studio e coworking",
+          "summary": "Inaugurato a Sassoferrato il centro polifunzionale «Bartolo da Sassoferrato», ricavato nell'ex pretura: biblioteca con oltre 15mila volumi, sale studio, spazi di coworking e sala convegni. Dal prossimo anno ospiterà anche l'Università degli Adulti e il Centro per le famiglie. L'amministrazione parla di un luogo per dare ai giovani motivi per restare.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/jesi/attualita-sassoferrato-poliba26-ex-pretura-rinasce/",
+          "published": "2026-12-12",
+          "tags": [
+            "Giovani",
+            "Entroterra"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Spazi di studio e coworking nell'entroterra sono una risposta concreta allo spopolamento giovanile. Domanda: bastano le sale studio senza lavoro e servizi?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
