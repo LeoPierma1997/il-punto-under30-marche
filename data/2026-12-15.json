@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-15",
+  "label": "Martedì 15 dicembre 2026",
+  "intro": "Al G20 di Miami Putin parla in video e nega l'invasione, mentre Mosca conferma tre tregue tra Natale e Epifania e l'Ue chiude sul 22° pacchetto di sanzioni. In Italia il governo trova l'intesa sul condono e Conte e Schlein non rompono ma restano lontani su Kiev; nelle Marche l'opposizione chiede conto delle nomine dopo l'inchiesta sulla ricostruzione e Rest Edile va verso il commissariamento.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "G20 a Miami: Putin in video dice che «non è un'invasione», gli europei restano in sala e replicano",
+          "summary": "Putin torna dopo sette anni al tavolo del G20, invitato da Trump e collegato in video, e afferma che in Ucraina «non è stata un'invasione», dicendosi pronto a un tavolo con Usa e Ue. I leader europei non lasciano la sala e rispondono: Meloni parla di «un'invasione che continuiamo a condannare», von der Leyen ricorda che la guerra l'ha scelta Mosca. Zelensky non è tra gli invitati e Lavrov resta fuori dalla foto di gruppo.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/putin-al-g20-in-ucraina-non-e-uninvasione.-gli-europei-fanno-muro_de6e9805-39d7-4118-b7fb-084532b77b37.html",
+          "published": "2026-12-14",
+          "tags": [
+            "G20",
+            "Ucraina"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Il contrasto tra la narrazione di Putin e la risposta compatta degli europei è un buon spunto per un contenuto sul peso dell'Europa ai tavoli che contano. Calenda ha indicato il sostegno a Kiev come uno dei valori non negoziabili di Azione: si può chiedere se l'Europa saprà sedersi al negoziato come soggetto e non come spettatore.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Ue, accordo politico sul 22° pacchetto di sanzioni alla Russia: misure estese a tre anni",
+          "summary": "I ministri degli Esteri Ue hanno raggiunto l'intesa politica sul 22° pacchetto, che tocca energia, banche e criptovalute e prevede il divieto di visto per i combattenti russi e per gli atleti. Kallas sottolinea che le sanzioni economiche passano da una durata di sei mesi a tre anni. Restano divisioni sulla stretta ai visti turistici per i russi: l'Italia è favorevole a restrizioni più severe ma contraria a un divieto generalizzato.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/14/kallas-porta-a-casa-il-22esimo-pacchetto-di-sanzioni-mosca-cerca-di-dividerci-ma-leuropa-resta-unita-al-fianco-di-kiev/",
+          "published": "2026-12-14",
+          "tags": [
+            "Sanzioni",
+            "Ue"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Sanzioni triennali significano meno rinnovi a rischio veto e più certezza per le imprese: un tema concreto su cui contrapporre la coerenza europea alle ambiguità di chi flirta con Mosca. Resta aperta la domanda su quanto l'Italia voglia spingersi sui visti.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Mosca conferma tre tregue tra Natale e l'Epifania in Ucraina",
+          "summary": "Il ministero della Difesa russo precisa le date: dalle 00:01 del 24 dicembre alle 00:01 del 26, dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio (ora di Mosca). In quei periodi sarebbero sospesi artiglieria, missili, raid aerei e droni su tutto il territorio ucraino. La tregua era stata annunciata da Trump dopo una telefonata con Putin; Kiev ha dato il proprio sostegno alla proposta.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/14/ministero-della-difesa-russo-conferma-tregue-di-natale-e-capodanno-in-ucraina",
+          "published": "2026-12-14",
+          "tags": [
+            "Ucraina",
+            "Tregua"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Una tregua festiva di pochi giorni non è la pace: la domanda per un contenuto social è che cosa serva perché una pausa diventi un cessate il fuoco stabile e con quali garanzie di sicurezza per Kiev.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Trump spinge l'Arabia Saudita a riconoscere Israele, senza legare la mossa all'accordo nucleare",
+          "summary": "Trump dice di sperare che Riad aderisca agli Accordi di Abramo, ma non minaccia di fermare l'intesa nucleare trentennale firmata a luglio, che doveva entrare in vigore lunedì. Né Washington né Riad hanno annunciato il completamento della procedura. L'Arabia Saudita esclude la normalizzazione senza una prospettiva di Stato palestinese, posizione che non cambia con il nuovo premier israeliano Eisenkot, contrario a quello Stato.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/14/trump-spinge-riad-a-riconoscere-israele-ma-non-minaccia-lo-stop-allaccordo-nucleare",
+          "published": "2026-12-14",
+          "tags": [
+            "Medio Oriente",
+            "Usa"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Il dossier mostra quanto la diplomazia mediorientale sia oggi gestita direttamente da Washington. Per un contenuto europeo: quale ruolo può ritagliarsi l'Ue sulla prospettiva dei due Stati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Crisi di governo in Belgio: De Wever si dimette e il bilancio Ue 2028-2034 si complica",
+          "summary": "Il premier belga Bart De Wever ha rassegnato le dimissioni al re sabato per il mancato accordo sulla legge di bilancio; sul tavolo un rimpasto o nuove elezioni. Il quadro finanziario pluriennale Ue 2028-2034 richiede l'unanimità e un governo pienamente operativo, e il vertice di dicembre era già stato cancellato da Costa dopo la crisi in Spagna: l'intesa slitta al 2027.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/14/e-crisi-di-governo-in-belgio-e-questo-complica-la-gia-complessa-partita-del-bilancio-pluriennale-ue/",
+          "published": "2026-12-14",
+          "tags": [
+            "Bilancio Ue",
+            "Belgio"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Due crisi di governo in pochi giorni bloccano il bilancio europeo: un buon pretesto per parlare del vincolo dell'unanimità. Il tema è se l'Ue possa permettersi di restare ostaggio di calendari politici nazionali.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Conte e Schlein, quattro ore e mezzo di vertice: nessuna rottura ma manca l'intesa su Kiev e primarie",
+          "summary": "Il faccia a faccia alla Camera, negli uffici del M5s, si chiude con la volontà di andare avanti insieme e un nuovo contatto telefonico. Conte ha chiesto fino all'ultimo che siano le primarie a definire la posizione della coalizione sull'Ucraina; Schlein sostiene che ai gazebo si vada solo dopo un accordo complessivo sul programma, al quale hanno partecipato dai rossoverdi ai centristi.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/14/conte-e-schlein-non-rompono-ma-ancora-manca-lintesa_dd46973d-0644-4d0d-947a-0818fad54596.html",
+          "published": "2026-12-14",
+          "tags": [
+            "Campo largo",
+            "Ucraina"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Una coalizione che deve decidere ai gazebo se sostenere Kiev ha un problema di identità prima che di programma. Calenda ha rimproverato a Conte di mettere sullo stesso piano Putin e Zelensky: la domanda è quale politica estera possa garantire chi non riesce a sceglierla.",
+            "refs": [
+              {
+                "label": "Calenda su Conte e campo largo – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              },
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Manovra, accordo nel governo sul condono: più tempo a comuni e Soprintendenze",
+          "summary": "Il compromesso riguarda la sanatoria delle pratiche pendenti dei condoni del 1985, 1994 e 2003, con silenzio-assenso se i comuni non rispondono. Rispetto alla proposta iniziale i tempi salgono da 6 a 12 mesi per le istruttorie semplici e a 18-24 per quelle complesse, e le Soprintendenze avranno 12 mesi effettivi invece di 6. Il ministro Giuli temeva approvazioni automatiche su aree vincolate; il silenzio-assenso era già stato escluso per le zone a rischio idrogeologico.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/14/governo-compromesso-condono-legge-bilancio/",
+          "published": "2026-12-14",
+          "tags": [
+            "Condono",
+            "Manovra"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Il condono è uno dei temi su cui il governo ha faticato a trovare una linea: si può discutere se la risposta a pratiche ferme da decenni sia davvero il silenzio-assenso o una pubblica amministrazione che funzioni.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Mattarella: l'equilibrio tra i poteri è l'antidoto alla «tirannia della maggioranza»",
+          "summary": "In un colloquio con la rivista il Mulino, il capo dello Stato afferma che le istituzioni devono avere «coscienza dei limiti» e rispettare gli altri poteri, e che chi vive i controlli come un intralcio dovrebbe chiedersi come li giudicherebbe se la guida del Paese passasse ad altri. Mattarella lancia anche un allarme sulle diseguaglianze, con ricchezze «sempre più sfrontate» e povertà diffuse, definite da «ancien régime».",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/14/mattarella-lequilibrio-tra-i-poteri-e-antidoto-alla-tirannia-della-maggioranza_b96b884c-8b86-45db-8567-e0715a397ff4.html",
+          "published": "2026-12-14",
+          "tags": [
+            "Istituzioni",
+            "Diseguaglianze"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il richiamo sui contrappesi offre un tema per un contenuto liberale: la domanda è come si rafforza la governabilità senza indebolire controlli e garanzie.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Stellantis, stop produttivi in nove stabilimenti nordamericani nel primo trimestre 2027",
+          "summary": "Il gruppo prevede fermate in quattro impianti del Michigan, due in Ohio, a Windsor in Canada e nei siti messicani di Saltillo e Toluca; la più lunga, a Windsor, durerà otto settimane. Il titolo ha perso il 6% a 2,92 euro a Piazza Affari. Stellantis dice che la strategia FaSTLAne 2030 sta producendo progressi.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/stellantis-stop-produttivi-in-9-stabilimenti-nordamericani-nel-primo-trimestre-2027_7845c201-6df3-4eb2-957e-b194a69e840f.html",
+          "published": "2026-12-14",
+          "tags": [
+            "Industria",
+            "Stellantis"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Il rallentamento del Nord America riaccende la domanda sul futuro degli stabilimenti italiani. Calenda indica il rilancio dell'industria e dell'energia tra le condizioni di Azione: si può chiedere quale piano industriale abbia oggi il governo per l'auto.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 5 novembre 2026",
+                "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Bce, via libera a de Cos presidente: Boone e Brunnermeier nel board",
+          "summary": "Il Consiglio direttivo non ha sollevato obiezioni sui tre candidati proposti dal Consiglio Ue. Dopo il parere del Parlamento europeo, il Consiglio europeo li nominerà; Pablo Hernández de Cos inizierà il mandato l'8 febbraio 2027, subito dopo le dimissioni dell'attuale presidente.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-via-libera-a-de-cos-presidente-e-agli-altri-due-membri-del_2bc198e4-6ab8-40a2-baba-deaf2a41b714.html",
+          "published": "2026-12-14",
+          "tags": [
+            "Bce",
+            "Ue"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il passaggio di consegne ai vertici Bce è un'occasione per spiegare come le scelte sui tassi si riflettano su mutui e imprese italiane. Quale peso avrà l'Italia nel nuovo assetto?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Ricostruzione, Mangialardi (Pd): Acquaroli risponda sulla nomina di Pistarelli",
+          "summary": "Il consigliere regionale Maurizio Mangialardi annuncia per domani un'interrogazione a risposta immediata sulla nomina di Fabio Pistarelli a capo di Gabinetto, alla luce della «maxi inchiesta» sulla ricostruzione post-sisma. L'esponente dem cita un'intercettazione del dicembre 2025 attribuita al presidente e i 90mila euro di premi di risultato in cinque anni. Si tratta di accuse politiche dell'opposizione; la replica di Acquaroli non è riportata.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/14/mangialardi-su-pistarelli-acquaroli-risponda-di-nomine-e-responsabilita-politiche_6d127355-929f-4496-a7ea-c4a96e17c2bb.html",
+          "published": "2026-12-14",
+          "tags": [
+            "Regione",
+            "Ricostruzione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il nodo è la trasparenza delle nomine in un settore che gestisce miliardi pubblici. Per un contenuto: quali regole di controllo servono perché la ricostruzione non dipenda dalla fiducia personale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rest Edile di Tolentino, il Viminale verso il commissariamento: protesta dei subappaltatori",
+          "summary": "La Struttura antimafia del ministero dell'Interno non ha rinnovato l'iscrizione dell'impresa all'Anagrafe antimafia e ha notificato un preavviso di cancellazione, ritenendo però necessario che i cantieri proseguano e indicando l'intenzione di nominare commissari. Enrico Crucianelli, ex amministratore, è in carcere dal 22 ottobre per l'inchiesta della Dda sugli appalti della ricostruzione (accuse da accertare). Mercoledì protestano le ditte in subappalto, in attesa di pagamenti; i dipendenti sono 270.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/14/rest-edile-mercoledi-protesta-dei-subappaltatori-il-commissariamento-tutela-gli-stipendi-video/2137654/",
+          "published": "2026-12-14",
+          "tags": [
+            "Antimafia",
+            "Lavoro"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Tutelare i lavoratori e i cantieri senza lasciare spazio a infiltrazioni è la sfida: la domanda è come evitare che a pagare siano 270 famiglie e le piccole ditte della filiera.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Torrette, la Rsu denuncia lo «stallo» gestionale e indice un flash mob",
+          "summary": "La Rsu dell'Azienda ospedaliero-universitaria delle Marche elenca il mancato pagamento del salario accessorio 2025, la mancata certificazione dei fondi contrattuali 2025 e 2026 da parte del Collegio sindacale, i ritardi nelle assunzioni a tempo indeterminato e l'uso sistematico delle prestazioni aggiuntive per attività ordinarie. Per domani è convocato un flash mob.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/rsu-sindacati-ospedale-torrette-flash-mob.html",
+          "published": "2026-12-14",
+          "tags": [
+            "Sanità",
+            "Sindacati"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Personale precario e liste d'attesa coperte con prestazioni aggiuntive sono un problema strutturale. La domanda per i giovani professionisti sanitari: perché restare nelle Marche senza contratti stabili?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra regionale 2027-2029: al via l'esame in Commissione bilancio",
+          "summary": "La Commissione affari istituzionali-bilancio ha avviato l'esame del Defr 2027-2029, della legge di stabilità e del bilancio di previsione. L'assessora Francesca Pantaloni ha detto che sono garantite le spese obbligatorie e i principali interventi senza aumentare la pressione fiscale. Gli emendamenti vanno presentati entro mercoledì 16 alle 12; le successive sedute sono fissate il 17, il 23 e il 28 dicembre.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/14/manovra-di-bilancio-avviato-lesame-nella-prima-commissione/230927/",
+          "published": "2026-12-14",
+          "tags": [
+            "Bilancio",
+            "Regione"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Pressione fiscale invariata non dice dove vadano le risorse. Per un contenuto: quali priorità, giovani, sanità, aree interne, emergono dagli emendamenti?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sisma 2016, Nobili (Avs) interroga la Giunta su mutui e danni indiretti alle imprese",
+          "summary": "Il capogruppo di Avs Andrea Nobili chiede cosa sia stato fatto per dare seguito alle mozioni approvate all'unanimità su due temi: gli oneri della sospensione dei mutui sugli immobili inagibili, perché gli interessi continuano a maturare, e i contributi per il danno indiretto alle attività che non hanno riaperto. Secondo il Comitato Mutui sulle Macerie, 9 milioni stanziati dallo Stato tra 2021 e 2026 non sarebbero ancora arrivati alle banche.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/14/sisma-oneri-sui-mutui-e-ristoro-dei-danni-indiretti-alle-imprese-nobili-avs-cosa-ha-fatto-la-giunta-in-questi-anni/230931/",
+          "published": "2026-12-14",
+          "tags": [
+            "Sisma",
+            "Mutui"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "A dieci anni dal sisma restano problemi concreti per famiglie e imprese del cratere. La domanda: perché mozioni votate all'unanimità non producono atti?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Via libera del governo al nuovo Pai dell'Appennino centrale: per Senigallia si sblocca l'urbanistica",
+          "summary": "Il Consiglio dei ministri ha approvato in via definitiva il Piano di assetto idrogeologico che disciplina rischio alluvioni e frane. A Senigallia, finora vincolata alle sole misure di salvaguardia della «Parte A», il piano entrerà in vigore per intero dopo la pubblicazione dei decreti; l'assessora Campagnolo parla di certezze per cittadini e imprese.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/senigallia/attualita-nuovo-pai-via-libera-palazzo-chigi-svolta-sicurezza-urbanistica/",
+          "published": "2026-12-14",
+          "tags": [
+            "Territorio",
+            "Infrastrutture"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Tempi certi per i piani di rischio idrogeologico sono sicurezza prima che burocrazia. La domanda è se la messa in sicurezza viaggi alla stessa velocità dell'iter autorizzativo.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, Urbino e Fano firmano il protocollo per Capitale europea della Cultura 2033",
+          "summary": "A Palazzo Ducale le tre città hanno sottoscritto l'intesa per la candidatura unitaria. L'europarlamentare Matteo Ricci, che lanciò l'idea nel 2019, parla di un percorso ufficiale e punta ad allargare la squadra a tutte le Marche; la Provincia ha annunciato pieno sostegno.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/14/ricci-scelta-giusta-pesaro-urbino-e-fano-insieme.-portiamo-le-marche-in-europa_1cdd0526-e4b8-4c49-823e-be723f086a2d.html",
+          "published": "2026-12-14",
+          "tags": [
+            "Cultura",
+            "Europa"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Una candidatura europea condivisa tra costa ed entroterra è una buona notizia per il territorio. Quali progetti per i giovani possono renderla più di un'etichetta?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Appennino post-sisma: nel cratere record di contratti, il 45% under 35 nelle Marche",
+          "summary": "Dal convegno di Macerata del Commissario alla ricostruzione e di Unioncamere: nel 2025 i contratti avviati nel cratere sono stati 106.786, il valore più alto dal 2014; nelle Marche 67.999 e 33.278 nel primo semestre 2026, di cui il 45% under 35. Istruzione, sanità e servizi sociali pesano per il 16,6% degli avviamenti, uno su sei.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/14/welfare-e-servizi-per-lappennino-68mila-posti-di-lavoro-in-un-anno-risorse-contro-la-crisi-demografica/2137524/",
+          "published": "2026-12-14",
+          "tags": [
+            "Lavoro",
+            "Aree interne"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Il dato sugli under 35 nelle aree interne è un contrappunto allo spopolamento. La domanda: quanti di questi contratti sono stabili e dignitosi?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
