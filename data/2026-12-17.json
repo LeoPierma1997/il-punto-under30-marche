@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-17",
+  "label": "Giovedì 17 dicembre 2026",
+  "intro": "Zelensky accusa Trump di stare con Mosca mentre i 27 ribadiscono il sostegno a Kiev e stringono sui visti ai russi; in Italia Salvini spacca la maggioranza sulle armi, la manovra va alla Camera con la fiducia e l'ex Ilva va verso Arvedi. Nelle Marche si apre la commissione d'inchiesta sulla ricostruzione, mentre il Ministero boccia il banchinamento del Molo Clementino.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Zelensky: «Trump sta con Mosca». I 27 al vertice Ue ribadiscono il sostegno a Kiev, mentre Trump celebra lo scambio di prigionieri",
+          "summary": "Dopo il G20 di Miami Zelensky definisce «una sciocchezza» l'idea che Putin voglia la pace e lui no, e parla di segnali pericolosi da Washington. A Bruxelles i 27 approvano all'unanimità conclusioni su Kiev e Costa promette sostegno «per tutto il tempo necessario». Trump intanto rivendica lo scambio che ha riportato a casa 2.004 prigionieri in due giorni, con altri 1.400 attesi entro fine anno.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_05dd2a7e-05f9-42bf-95af-869a7acda19a.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_777e0105-aad9-4893-8a52-b638fa82e98b.html"
+            }
+          ],
+          "published": "2026-12-17",
+          "tags": [
+            "Ucraina",
+            "Ue"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Lo scambio di prigionieri è una buona notizia, ma resta la domanda su chi sieda davvero al tavolo: può l'Europa, che finanzia Kiev e la difende, accettare un negoziato in cui è spettatrice? Un contenuto sul peso politico che l'Ue deve conquistarsi.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Vertice Ue: stretta sui visti ai russi e stop all'ingresso dei combattenti",
+          "summary": "Nelle conclusioni del Consiglio europeo i 27 chiedono la rapida attuazione del divieto di visto per combattenti russi, attuali ed ex, e un'applicazione coerente delle linee guida della Commissione per ridurre in modo sostanziale i viaggi non essenziali. La Commissione presenterà a breve una proposta di modifica del Codice dei visti.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/vertice-ue-stretta-sui-visti-ai-russi-e-stop-allingresso-dei-combattenti_08482a61-431f-4761-ac2d-f2448ad5daa6.html",
+          "published": "2026-12-16",
+          "tags": [
+            "Russia",
+            "Visti"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Un tema concreto per parlare di sicurezza europea: i visti sono competenza nazionale, quindi serve una linea comune o restano buchi nel sistema? Si può partire da qui per spiegare perché servono regole Ue più forti e non solo dichiarazioni.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ue e India firmano il più grande accordo commerciale mai concluso da entrambe",
+          "summary": "A Bruxelles Ue e India firmano l'accordo di libero scambio dopo quasi vent'anni di negoziati, tra due mercati da circa due miliardi di persone. Per l'export europeo il 96,6% dei prodotti avrà dazi eliminati o ridotti. Per Costa vale circa 180 miliardi di euro l'anno di scambi.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/16/ue-india-firmano-la-piu-grande-intesa-commerciale-per-entrambe-von-der-leyen-la-madre-di-tutti-gli-accordi/",
+          "published": "2026-12-16",
+          "tags": [
+            "Commercio",
+            "India"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Mentre Washington usa i dazi come arma, l'Ue allarga i mercati: un contenuto sul libero scambio come opportunità per le imprese esportatrici, comprese quelle marchigiane. Resta la domanda su cosa serva alle PMI per sfruttare davvero l'accordo.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Israele uccide quattro caschi blu nepalesi in Siria: «raid accidentale», il governo Eisenkot ordina un'indagine",
+          "summary": "Un attacco israeliano contro una postazione Onu nel sud della Siria uccide quattro peacekeeper nepalesi. Damasco denuncia una violazione della sovranità; il premier israeliano Eisenkot esprime «profondo rammarico» e ordina un'inchiesta. Guterres riferisce che Israele ha riconosciuto che i colpi hanno colpito la postazione, senza intenzionalità, e l'Ue accoglie l'indagine.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/17/israele-uccide-quattro-peacekeeper-onu-nepalesi-in-siria-raid-accidentale",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/16/attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu"
+            }
+          ],
+          "published": "2026-12-17",
+          "tags": [
+            "Medio Oriente",
+            "Onu"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "La protezione dei caschi blu e il rispetto del diritto internazionale sono temi su cui si può chiedere coerenza a tutti, alleati compresi. Una riflessione su cosa valgano le regole se vengono applicate a geometria variabile.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Bilancio Ue 2028-2034: l'Eurocamera avverte i 27, «non accelereremo per i vostri ritardi»",
+          "summary": "Il relatore Mureșan (Ppe) dice in plenaria che il Consiglio non può fare pressione sul Parlamento per chiudere il negoziato sul quadro finanziario pluriennale. Il Consiglio europeo che avrebbe dovuto trattare il tema il 17 e 18 dicembre è stato rinviato a gennaio 2027 dopo il cambio di governo in Spagna. Si profila uno scontro istituzionale su tempi e contenuti.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/16/gli-europarlamentari-ai-27-leader-non-accelereremo-i-negoziati-sul-bilancio-ue-per-i-vostri-ritardi/",
+          "published": "2026-12-16",
+          "tags": [
+            "Bilancio Ue",
+            "Parlamento"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il bilancio Ue è il luogo dove si decide se l'Europa investe in difesa, competitività e giovani o resta ostaggio dei veti nazionali. Un contenuto sul perché gli Stati non possono chiedere più Europa a parole e ridurne le risorse nei fatti.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Salvini: «Basta armi all'Ucraina» fino a che c'è questo governo. Gelo degli alleati, Forza Italia: «No alle nostalgie gialloverdi»",
+          "summary": "Mentre Meloni, di ritorno dal G20, ribadisce che il decreto per prorogare al 2027 gli aiuti, anche militari, a Kiev «va presentato», il vicepremier Salvini annuncia che la Lega chiederà di non inviare più armi. Poi parla di «nessuno strappo». Dagli alleati di Forza Italia arriva un richiamo a non rimpiangere l'esperienza con il M5s.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
+          "published": "2026-12-16",
+          "tags": [
+            "Ucraina",
+            "Governo"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Il governo sostiene Kiev all'estero e si divide in casa: la maggioranza ha una politica estera o due? Un contenuto che affianca le ambiguità della Lega a quelle del campo largo sul sostegno all'Ucraina.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra alla Camera da domenica con la fiducia: voto finale il 22 dicembre, poi il Senato",
+          "summary": "La capigruppo fissa il calendario: commissione Bilancio chiude sabato, Aula domenica 20 con la questione di fiducia, voto di fiducia lunedì alle 19 e voto finale martedì 22 in serata, poi il testo passa al Senato. Le opposizioni giudicano insufficienti i 2,4 miliardi aggiuntivi per la sanità.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/la-manovra-in-aula-alla-camera-da-domenica-il-voto-finale-a-montecitorio-il-22-dicembre_7aacee87-2724-4fd1-bd03-a1765654d7ed.html",
+          "published": "2026-12-16",
+          "tags": [
+            "Manovra",
+            "Parlamento"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Ennesima manovra blindata dalla fiducia, con modifiche decise in commissione all'ultimo momento: quanto spazio resta al Parlamento? Un contenuto sul metodo, oltre che sui contenuti, della legge di bilancio.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ex Ilva, i commissari scelgono Arvedi: trattativa in esclusiva, domani il tavolo con i sindacati",
+          "summary": "I commissari straordinari scelgono il gruppo Arvedi di Cremona e avviano una trattativa in esclusiva, preferendolo a Jindal. Il ministro Urso parla di progetto industriale solido, valorizzazione economica dell'azienda e affidabilità del proponente. Il confronto con i sindacati è previsto per domani.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/urso-per-ex-ilva-trattativa-in-esclusiva-con-arvedi-progetto-solido_e533c933-3ad5-4a13-8f91-a8bcf799045b.html",
+          "published": "2026-12-16",
+          "tags": [
+            "Ex Ilva",
+            "Industria"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Dopo anni di commissariamenti, la domanda è se questa soluzione garantirà lavoro, ambiente e una vera politica industriale per l'acciaio. Un contenuto su cosa dovrebbe contenere un piano credibile, non solo il nome di chi compra.",
+            "refs": []
+          }
+        },
+        {
+          "title": "È legge l'ottavo decreto sicurezza: stretta su cortei e social ai minori, imputabilità presunta dai 14 anni",
+          "summary": "Con 106 sì e 62 no al Senato, dopo la fiducia, il decreto diventa legge. Introduce il reato di violenza organizzata nelle manifestazioni e limiti all'accesso dei minori ai social; dai 14 anni la capacità di intendere e volere sarà presunta «fino a prova contraria». Le opposizioni contestano la scelta del decreto per le norme penali.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/laula-del-senato-conferma-la-fiducia-sul-dl-sicurezza-con-106-si-ora_afff3acb-fa5b-4f91-801d-acf6b0c0e9f0.html",
+          "published": "2026-12-16",
+          "tags": [
+            "Sicurezza",
+            "Giovani"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Una norma che riguarda direttamente i giovani: come si bilanciano sicurezza, diritto di manifestare e prevenzione educativa? Il tema è anche di metodo, otto decreti sicurezza in una legislatura. Spunto per un contenuto che metta gli under 30 al centro.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra: dimezzata la maxi-deduzione per le assunzioni di mamme, ma salta il tetto Isee per il bonus a chi ha tre figli",
+          "summary": "Un emendamento del governo riduce dall'80 al 40% la deducibilità del costo del lavoro per le assunzioni a tempo indeterminato di madri, allineandola a quella per gli under 36, con un recupero di 279,6 milioni. Il bonus mamme sale a 100 euro dal 2027 e senza tetto Isee per chi ha tre figli, per circa 35mila lavoratrici in più. La commissione boccia il congedo parentale paritario delle opposizioni.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/emendamento-governo-alla-manovra-si-dimezza-maxi-deduzione-per-le-lavoratrici-madri_a8174202-9692-45bf-ac83-34498ad4844a.html",
+          "published": "2026-12-16",
+          "tags": [
+            "Lavoro",
+            "Famiglia"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Incentivi che si accorciano e bonus che si allargano: serve una strategia stabile per lavoro femminile e natalità o solo ritocchi per far quadrare i conti? Un contenuto su cosa aiuterebbe davvero giovani donne e famiglie.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Ricostruzione, via libera alla commissione d'inchiesta regionale: si decide il numero dei componenti il 22 dicembre",
+          "summary": "L'Ufficio di Presidenza dell'Assemblea legislativa dichiara ammissibile la commissione d'inchiesta sulla ricostruzione post-sisma chiesta da undici consiglieri di minoranza; sarà presieduta da un esponente della minoranza e si riunirà di nuovo il 22 dicembre. Le minoranze chiedono ora un voto in Aula. La maggioranza, sulla penetrazione della criminalità organizzata nei cantieri, propone una commissione al termine delle indagini preliminari.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/16/commissione-dinchiesta-ricostruzione-minoranza-annuncia-via-libera-maggioranza-si-dimostri-responsabile-e-approvi-la-proposta/232609/",
+          "also": [
+            {
+              "source": "Vivere Marche",
+              "url": "https://www.viveremarche.it/2026/12/16/inchiesta-ricostruzione-la-maggioranza-una-commissione-regionale-dinchiesta-al-termine-delle-indagini-preliminari/232808/"
+            }
+          ],
+          "published": "2026-12-16",
+          "tags": [
+            "Ricostruzione",
+            "Legalità"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Due commissioni d'inchiesta con tempi e mandati diversi: chi vuole davvero capire cosa è successo nei cantieri del sisma? Un contenuto sulla trasparenza nella ricostruzione, senza giudizi prima che le indagini siano concluse.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Inchiesta sisma, 25 subappaltatori della Rest Edile in presidio a Tolentino: pagamenti fermi da settembre",
+          "summary": "Circa 25 piccole imprese subappaltatrici della Crucianelli Rest Edile, che detiene oltre 800 appalti della ricostruzione, protestano per i mancati pagamenti dopo l'inchiesta in cui il fondatore Crucianelli è in carcere (accuse di frode fiscale, corruzione e turbativa d'asta, da accertare). Il legale delle imprese avverte: senza sblocco entro l'anno rischiano il collasso e i cantieri di non ripartire.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/16/inchiesta-sisma-subappaltatori-in-presidio-davanti-alla-rest-edile_d5d89ff7-b2cc-48d4-9a54-bd29b463a411.html",
+          "also": [
+            {
+              "source": "Cronache Maceratesi",
+              "url": "https://www.cronachemaceratesi.it/2026/12/16/imprese-con-linterdittiva-antimafia-al-via-il-censimento-dei-lavori-non-lasciare-soli-i-committenti/2138342/"
+            }
+          ],
+          "published": "2026-12-16",
+          "tags": [
+            "Sisma",
+            "Imprese"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Le imprese oneste rischiano di pagare per un'inchiesta che non le riguarda: come si tutelano lavoratori e committenti senza fermare i cantieri? Un contenuto sulla differenza tra legalità e blocco della ricostruzione.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Molo Clementino, il Ministero dice no al banchinamento: festa dei comitati, delusione di Ciccioli (FdI)",
+          "summary": "Secondo quanto risulta, il Ministero non avalla il banchinamento del Molo Clementino di Ancona per l'hub crocieristico. Comitato Porto-Città e opposizioni festeggiano dopo quasi sette anni di battaglia; l'europarlamentare Ciccioli (FdI) parla di decisione «miope» e spera sia «una bufala». Le fonti parlano di decisione «a quanto risulta», non ancora illustrata in un atto ufficiale.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/politica/banchinamento-molo-clementino-porto-brindisi-vittoria-bonelli-rubini.html",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/politica/banchinamento-molo-clementino-no-ministero-ciccioli-cna-delusione.html"
+            }
+          ],
+          "published": "2026-12-16",
+          "tags": [
+            "Porto di Ancona",
+            "Infrastrutture"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Sviluppo del porto e tutela della città: il caso Ancona mostra come senza una scelta condivisa le opere restino ferme per anni. Un contenuto sul metodo per decidere le grandi infrastrutture.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Co.Re.Com Marche, le minoranze chiedono le dimissioni del presidente Petrini",
+          "summary": "Tutti i gruppi di minoranza presentano una mozione per le dimissioni di Alan Petrini dalla presidenza del Comitato regionale per le comunicazioni, eletto il 29 settembre: è vicesindaco di Montegiorgio, già candidato della Lega alle regionali 2025 e fino a pochi giorni prima segretario provinciale del partito. Per le opposizioni manca l'indipendenza richiesta dalla legge istitutiva; già a ottobre l'Ordine dei giornalisti aveva espresso perplessità.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/16/co-re-com-marche-le-minoranze-chiedono-le-dimissioni-del-presidente-alan-petrini/232585/",
+          "published": "2026-12-16",
+          "tags": [
+            "Istituzioni",
+            "Garanzie"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Chi vigila sul pluralismo dell'informazione dovrebbe essere, e apparire, indipendente dalla politica. Un contenuto sulle nomine negli organismi di garanzia e sulla distanza tra partiti e istituzioni di controllo.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Partono gli ambulatori per i bisogni non differibili: accesso senza prenotazione, dalle 8 alle 20",
+          "summary": "La Regione presenta ad Ancona gli ambulatori per le cure non urgenti ma non rinviabili, nelle Case della comunità (lunedì-venerdì) e vicino ai pronto soccorso (tutti i giorni). Accesso diretto, o tramite 116117 o medico, per chi cammina autonomamente; esclusi i bambini fino a 3 anni.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/16/ambulatori-ad-hoc-per-cure-meno-gravi-laccesso-e-senza-prenotazione_382dd0ae-13f5-45f9-bb07-6b6122700e79.html",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/salute/ambulatori-bisogni-non-differibili-marche.html"
+            }
+          ],
+          "published": "2026-12-16",
+          "tags": [
+            "Sanità",
+            "Territorio"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Alleggerire i pronto soccorso è un obiettivo condiviso: la domanda è se medici e personale bastino per far funzionare davvero queste strutture, specie nell'entroterra. Un contenuto da verificare nei prossimi mesi, con i dati sulle attese.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pedemontana: apre il tratto tra Castelraimondo Nord e Sud, taglio del nastro con Acquaroli",
+          "summary": "Giovedì 17 dicembre alle 11:30 apre al traffico il terzo stralcio della Pedemontana delle Marche, circa 4 km tra Castelraimondo Nord e Sud. Presenti presidente della Regione, assessore alle Infrastrutture e Anas. I primi due tratti (Fabriano-Matelica Nord e Matelica Nord-Castelraimondo Nord) erano stati aperti nel 2021 e nel 2024.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/macerata/pedemontana-apre-al-traffico-il-tratto-tra-castelraimondo-nord-e-sud/",
+          "published": "2026-12-16",
+          "tags": [
+            "Infrastrutture",
+            "Entroterra"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Un altro pezzo di strada per l'entroterra, ma con tempi lunghi: dal primo stralcio nel 2021 ne sono passati cinque. Un contenuto su quanto contino i collegamenti per tenere i giovani nelle aree interne.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rinnovabili, Seri (Lista Ricci): «Alle Marche serve una vera strategia energetica»",
+          "summary": "In Consiglio regionale, sulla legge per le aree idonee alle rinnovabili, il consigliere Seri giudica condivisibile la scelta di privilegiare aree industriali, coperture e cave dismesse, ma lamenta l'assenza di programmazione, obiettivi intermedi, strumenti finanziari e coordinamento regionale, e chiede sostegno ai Comuni.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/16/rinnovabili-seri-alle-marche-serve-una-vera-strategia-energetica/232858/",
+          "published": "2026-12-16",
+          "tags": [
+            "Energia",
+            "Regione"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Individuare le aree è il primo passo, ma senza una strategia le rinnovabili restano un elenco di siti. Un contenuto su cosa servirebbe per portare benefici a imprese e comunità.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesca e acquacoltura, dalla Regione 3,67 milioni di indennizzi contro il caro carburante",
+          "summary": "La Regione concede e liquida i primi indennizzi, 3,67 milioni, su una dotazione di 6,07 milioni per compensare i maggiori costi legati alla crisi energetica del conflitto in Medio Oriente. Sono arrivate 503 domande, 32 delle quali sospese.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/16/pesca-e-acquacoltura-dalla-regione-36-milioni-contro-il-caro-carburante/232868/",
+          "published": "2026-12-16",
+          "tags": [
+            "Pesca",
+            "Energia"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Gli indennizzi tamponano l'emergenza, ma il problema è strutturale: come ridurre la dipendenza dai costi dell'energia? Un contenuto sul sostegno alla pesca che guardi oltre il ristoro una tantum.",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
