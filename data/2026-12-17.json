@@ -345,5 +345,7 @@
         }
       ]
     }
-  ]
+  ],
+  "audio": "audio/2026-12-17.mp3",
+  "audio_engine": "microsoft"
 }
