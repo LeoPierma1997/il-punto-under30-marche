@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-18",
+  "label": "Venerdì 18 dicembre 2026",
+  "intro": "Il nuovo premier israeliano Eisenkot ferma i raid su Libano e Siria e va da Trump martedì; la Bce alza i tassi al 2,75%. In Italia la manovra si riscrive in commissione con lo sconto Irpef per gli under 30 e l'ex Ilva va verso Arvedi. Nelle Marche il Pd presenta il piano per salvare i cantieri del sisma dopo l'inchiesta sugli appalti, mentre la Regione si scontra con Trenitalia sul Frecciargento per Roma.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Israele, Eisenkot ferma i raid su Libano e Siria e vola da Trump martedì; Meloni chiede «gesti concreti»",
+          "summary": "Il nuovo premier israeliano Gadi Eisenkot sospende i lanci sui confini settentrionali dopo l'errore dell'Idf che in Siria ha colpito una postazione Onu, con quattro soldati morti. Apre anche sul contrasto ai coloni violenti e martedì sarà in Florida da Trump. Meloni, nel congratularsi, gli ha chiesto passi concreti contro l'estremismo in Cisgiordania e lo sblocco dei fondi dell'Anp.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/meloni-sente-eisenkot-israele-contrasti-coloni-estremisti-e-sblocchi-fondi-dellanp_9af9de6c-e51e-4a03-99fe-61300f14b880.html"
+            }
+          ],
+          "published": "2026-12-18",
+          "tags": [
+            "Medio Oriente",
+            "Diplomazia"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Cambio di linea a Gerusalemme e Europa che prova a pesare: quanto conta davvero la voce dell'Ue nel nuovo corso, se non parla con una sola voce? Un contenuto sul ruolo europeo nei negoziati.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Chip Nvidia in Cina, Lutnick al Senato: «Alice Huang sarà incriminata molto presto»",
+          "summary": "Sentito per oltre tre ore dalla commissione bancaria del Senato Usa, il segretario al Commercio Howard Lutnick difende la propria linea sulla sicurezza nazionale e dice di aspettarsi l'incriminazione di Alice Huang e di un collaboratore, Kang Wei. Il caso riguarda l'arrivo dei chip di IA di Nvidia in Cina. Si tratta di attese espresse dal ministro, non di accuse già formalizzate.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/17/usa-il-segretario-al-commercio-lutnick-dice-che-alice-huang-sara-incriminata-per-il-caso-d",
+          "published": "2026-12-17",
+          "tags": [
+            "Usa-Cina",
+            "Tecnologia"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Chi controlla i chip controlla l'IA: la sicurezza tecnologica è ormai politica estera. Domanda utile per un contenuto: l'Europa ha una strategia sua o resta spettatrice tra Washington e Pechino?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Venezuela, la Cpi rende noti i mandati d'arresto per due ex vertici dell'intelligence militare di Maduro",
+          "summary": "La Corte penale internazionale ha pubblicato i mandati, emessi il 20 ottobre 2025, contro Iván Hernández Dala e Alexander Granko Arteaga, ex dirigenti della controintelligence militare. Sono accusati di detenzioni illegali, torture, stupri e persecuzione politica contro oppositori tra il 2017 e il 2020. Per Granko Arteaga si contestano almeno 44 detenuti illegali e 13 stupri. Sono contestazioni, non responsabilità accertate.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/17/torture-e-stupri-contro-gli-oppositori-di-maduro-la-cpi-ordina-larresto-di-due-militari",
+          "published": "2026-12-17",
+          "tags": [
+            "Diritti",
+            "Venezuela"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "La giustizia internazionale arriva tardi ma arriva: perché difendere la Cpi è una questione di stato di diritto, non di schieramento? Un contenuto sulla credibilità delle istituzioni multilaterali.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Dazi Usa, il Messico rivendica un trattamento di favore e tratta su auto, acciaio e alluminio",
+          "summary": "La presidente Sheinbaum sostiene che il dazio medio pagato dal Messico, grazie al trattato di libero scambio, è il più basso al mondo (2,7% secondo il ministro Ebrard). Restano aperti due negoziati con Washington, sulla Sezione 232 e sulla Sezione 301 (dove l'11 dicembre l'Ustr ha contestato la sovracapacità industriale), insieme alla revisione dell'Usmca.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/dazi-usa-sheinbaum-rivendica-un-trattamento-preferenziale-per-il-messico_33eae21b-915a-4650-b97c-6763f10b2665.html",
+          "published": "2026-12-18",
+          "tags": [
+            "Dazi",
+            "Commercio"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Chi ha accordi solidi con Washington paga meno: cosa insegna all'Ue e alle nostre imprese esportatrici marchigiane? Un contenuto sul valore degli accordi commerciali.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Tunisia, a 16 anni dalla rivoluzione dei gelsomini la gente torna in piazza contro la svolta autoritaria di Saied",
+          "summary": "Nell'anniversario dell'inizio della rivolta del 17 dicembre 2010 le proteste riprendono: dalle richieste di lavoro e dignità sociale si è passati nel tempo alla contestazione della deriva autoritaria del presidente Saied. Secondo il reportage di Euronews, tra i manifestanti «il muro della paura cede».",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/17/tunisia-16-anni-dopo-la-rivoluzione-dei-gelsomini-la-gente-torna-in-piazza-e-il-muro-della",
+          "published": "2026-12-17",
+          "tags": [
+            "Tunisia",
+            "Mediterraneo"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Giovani senza lavoro e senza libertà, a poche ore di mare dalle Marche: la stabilità del Mediterraneo passa anche da qui. Un contenuto su migrazioni e politica estera europea verso il Nord Africa.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, verso lo sconto Irpef del 30% per gli under 30 al primo contratto stabile",
+          "summary": "Un emendamento di FdI riformulato prevede che per i neoassunti under 30 con contratto a tempo indeterminato, per la prima volta nel 2026-2027, il 70% del reddito da lavoro dipendente privato (fino a 40mila euro) concorra alla base imponibile. Lo sconto varrebbe sui redditi del 2027. Intanto il governo continua a riscrivere la manovra e le opposizioni denunciano tempi compressi per il Parlamento.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-verso-lesenzione-dellirpef-del-30-per-gli-under-30-al-primo-posto_2d477acf-d087-4989-b8d5-34400db58f0e.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html"
+            }
+          ],
+          "published": "2026-12-17",
+          "tags": [
+            "Manovra",
+            "Giovani"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Uno sconto che vale solo per chi è assunto per la prima volta nel 2026-27: e gli under 30 già al lavoro o con contratti precari? Un contenuto per chiedere misure strutturali sui salari dei giovani, non bonus a tempo.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ex Ilva, contratto con Arvedi entro il 29 gennaio e closing a luglio; piano da 3 miliardi",
+          "summary": "Il ministro Urso indica il 29 gennaio per formalizzare il contratto con Arvedi, con cessione definitiva degli asset entro luglio. Ai sindacati è stato presentato un piano da 3 miliardi di investimenti (200 milioni per la continuità produttiva), con i due forni elettrici previsti entro il 2032 e il 2036. Il governo lavora a ulteriori tutele per l'indotto e conferma la cassa integrazione in deroga; un tavolo al ministero del Lavoro è ipotizzato il 22 dicembre.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-per-urso-contratto-con-arvedi-da-definire-entro-il-29-gennaio_8240baee-edda-4ff9-bfcb-6ff39757302f.html",
+          "also": [
+            {
+              "source": "ANSA Economia",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-ipotesi-tavolo-al-ministero-del-lavoro-il-22-dicembre_582ff337-4b6f-43ec-97a7-26021d9a64c5.html"
+            }
+          ],
+          "published": "2026-12-17",
+          "tags": [
+            "Ex Ilva",
+            "Industria"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Tempi lunghi per i forni elettrici e lavoratori nel mezzo: quale politica industriale serve al Paese oltre all'ennesimo salvataggio? Un contenuto su acciaio, energia e lavoro.",
+            "refs": []
+          }
+        },
+        {
+          "title": "La Bce alza i tassi al 2,75%, Lagarde: «Inflazione più alta e più a lungo»",
+          "summary": "Terzo rialzo in sei mesi per la Banca centrale europea, che porta i tassi al 2,75% senza impegnarsi sulle prossime mosse. Lagarde parla di più crescita spinta dall'IA ma anche di inflazione più alta e più duratura. È la penultima conferenza stampa prima dell'addio del 7 febbraio; le consegne vanno a Pablo Hernández de Cos.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Bce",
+            "Tassi"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Tassi in salita: chi ha un mutuo o un'impresa paga di più. Come si protegge il potere d'acquisto dei giovani mentre il costo del denaro cresce? Un contenuto sull'impatto concreto delle decisioni Bce.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Stellantis smentisce l'aumento di capitale, Urso convoca il tavolo automotive il 22 gennaio",
+          "summary": "Il gruppo nega di valutare operazioni sul capitale e definisce normale amministrazione la discussione sui pagamenti ai fornitori. Il titolo chiude a +1,98% a 2,63 euro, ma Renault lo supera per capitalizzazione (7,89 contro 7,65 miliardi). Le opposizioni chiedono che i vertici tornino in Parlamento, i sindacati più tutele per stabilimenti e occupazione.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-chiude-brillante-in-piazza-affari-198.-urso-convoca-il-tavolo-auto_ad0d6811-8e5e-4b36-85fa-0a6b62429606.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Automotive",
+            "Lavoro"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Il tavolo arriva solo il 22 gennaio: basta il confronto per tutelare filiera e posti di lavoro? Un contenuto sulla politica industriale dell'auto in Italia e in Europa.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Antimafia, il Pd boccia la bozza Colosimo sulle stragi del '92 e prepara una relazione alternativa",
+          "summary": "Il Pd giudica «irricevibile» la bozza della presidente Chiara Colosimo, incentrata sul filone mafia-appalti come «concausa» delle stragi, e lavora a un testo da condividere con le altre opposizioni; anche il M5s prepara un documento. Il prossimo Ufficio di presidenza è fissato per il 15 gennaio.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/antimafia-il-pd-lavora-a-una-bozza-la-condivideremo-con-le-opposizioni_b0e1fa50-401d-4adb-b587-31e3207b41d0.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Antimafia",
+            "Parlamento"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Due relazioni su una delle pagine più delicate della storia repubblicana: come si evita che la verità diventi terreno di scontro di parte? Un contenuto sul metodo, senza entrare nel merito delle ricostruzioni.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Scandalo appalti sisma, il Pd presenta il piano: commissario per la RestEdile e pagamenti più rapidi",
+          "summary": "Dopo l'inchiesta di Dda e Guardia di finanza sul presunto sistema di mazzette e appalti pilotati nella ricostruzione, il Pd Marche propone un commissario per la RestEdile (che ha ancora circa 400 cantieri privati), pagamenti ogni 10% dei lavori eseguiti, un anno di proroga per le scadenze di fine anno e le Sae all'Erap. Le accuse sono ancora da accertare.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/scandalo_appalti_pd_piano_ricostruzione_cantieri_salvare_imprese_tutelare-9958039.html",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/17/inchiesta-sisma-pd-azioni-urgenti-per-evitare-blocco-ricostruzione_b7fb979d-b193-4a36-aea0-227a77136fa8.html"
+            }
+          ],
+          "published": "2026-12-18",
+          "tags": [
+            "Ricostruzione",
+            "Legalità"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Come si separano legalità e continuità dei cantieri, senza lasciare famiglie e imprese sane in mezzo al guado? Un contenuto sulla ricostruzione che metta al centro tempi certi e trasparenza, senza giudizi prima delle indagini.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Treni, la Regione Marche contro Trenitalia: il Frecciargento Roma-Ravenna allunga di 70 minuti",
+          "summary": "Trenitalia ha anticipato la partenza da Termini dalle 17,25 alle 16,15, allungando il viaggio verso Ravenna di 70 minuti: per Pesaro 4 ore e 16 minuti invece di 3 e 42. L'assessore Baldelli denuncia una decisione unilaterale, chiede il ripristino dell'orario e annuncia che la Regione rivedrà l'intera offerta.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_trenitalia_risponde_regione_alza_tiro_rivediamo_offerta-9955831.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Trasporti",
+            "Infrastrutture"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Pendolari e studenti marchigiani pagano ogni minuto di ritardo: i collegamenti con la Capitale sono un diritto o una concessione? Un contenuto sulla mobilità come leva di sviluppo per la regione.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Bilancio regionale 2027-2029, Acquaroli: «Nessun aumento delle tasse», invariate Irpef e Irap",
+          "summary": "Il bilancio di previsione conferma l'addizionale Irpef a quattro scaglioni (1,23%, 1,53%, 1,70%, 1,73%) e l'Irap ordinaria al 4,73%. La Regione prevede quasi 3,9 miliardi di entrate tributarie nel 2027, di cui 3,38 destinati alla sanità. Per Acquaroli lo stop agli aumenti equivale a «un bonus per i cittadini». Il quotidiano risale al 16 dicembre.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/acquaroli_marche_manovra_invariate_irpef_irap_nessun_aumento_delle_tasse_abbiamo_fatto_un_miracolo-9953577.html",
+          "published": "2026-12-16",
+          "tags": [
+            "Bilancio",
+            "Fisco"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Aliquote invariate, ma l'Irap marchigiana resta quasi un punto sopra la base nazionale: serve un piano per alleggerire il peso su imprese e giovani lavoratori? Un contenuto sul confronto tra pressione fiscale e competitività.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Comuni montani, intesa tra le Regioni: nelle Marche escono solo Acqualagna e Peglio",
+          "summary": "Tra i tre scenari sul tavolo le Regioni scelgono quello intermedio per l'elenco dei Comuni montani: nelle Marche, sui 78 inclusi nel primo elenco, perderebbero i benefici solo Acqualagna e Peglio (nello scenario più severo sarebbero stati 16). Le Marche, con l'assessore Consoli, hanno votato contro i criteri di esclusione. È un'indicazione in attesa del nuovo Dpcm.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_comuni_montani_intesa_salvi_quattordici_due_restano_fuori_acqualagna_peglio-9958040.html",
+          "published": "2026-12-18",
+          "tags": [
+            "Montagna",
+            "Comuni"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "I criteri decidono chi resta in montagna e chi no: come si evita che lo spopolamento dell'entroterra diventi un parametro per escludere invece che per aiutare? Un contenuto sulle aree interne.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Efficientamento energetico, dalla Regione un bando da 13 milioni per le imprese",
+          "summary": "Il bando Fesr finanzia il 30% degli interventi su edifici, impianti e processi, compreso il fotovoltaico su capannoni e parcheggi; il resto è coperto da un prestito a tasso zero in sette anni. Per l'assessore Bugaro serve a ridurre i costi e la dipendenza energetica. Arriva due giorni dopo il via libera alla legge sulle aree idonee per le rinnovabili.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_caro_bolletta_svolta_green_bando_13_milioni_aziende-9958038.html",
+          "also": [
+            {
+              "source": "Vivere Marche",
+              "url": "https://www.viveremarche.it/2026/12/17/pubblicato-il-bando-da-13-milioni-per-il-finanziamento-di-interventi-di-efficientamento-energetico-nelle-imprese-marchigiane/233460/"
+            }
+          ],
+          "published": "2026-12-18",
+          "tags": [
+            "Energia",
+            "Imprese"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Meno bolletta per le imprese vuol dire più investimenti e occupazione: i tempi e la semplicità del bando saranno all'altezza? Un contenuto su energia e competitività delle PMI marchigiane.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Liste d'attesa, a Torrette parte l'ambulatorio di radiologia clinica: il radiologo filtra Tac e risonanze",
+          "summary": "Il Cup intercetta alcune prescrizioni complesse (risonanze, Tac e ecografie con contrasto) e invia il paziente a una consulenza radiologica, per valutare la reale necessità dell'esame: per la Regione è «qualificazione della domanda», non contenimento. A novembre le prestazioni sono state 173.155, +13,4% rispetto a un anno prima.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_sanita_liste_attesa_nuovo_assist_radiologo_filtra_esami-9955818.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Sanità",
+            "Liste d'attesa"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Più prestazioni, ma i cittadini sentiranno la differenza? Domanda per un contenuto: quali indicatori (tempi reali, non solo numeri di esami) dovrebbero misurare il successo del piano?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Regione e sindacati firmano il protocollo: affitti, Reddito di libertà e osservatorio sulle crisi aziendali",
+          "summary": "Frutto della concertazione sul bilancio 2027-2029, il protocollo con Cgil, Cisl e Uil prevede un milione per gli affitti delle famiglie fragili, 380mila euro per il Reddito di libertà delle donne vittime di violenza, la conferma del multileva e un Osservatorio sulle crisi aziendali (tavolo entro gennaio, accordo entro il 30 giugno). La Cgil chiede continuità di finanziamento già nell'assestamento.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/17/misure-contro-fragilita-e-sostegno-a-lavoro-protocollo-regione-sindacati_5a82659c-51a7-481e-9970-0fddc8514625.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Welfare",
+            "Sindacati"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Un milione per gli affitti basta per un'emergenza abitativa che tocca anche i giovani che vogliono restare nelle Marche? Un contenuto su casa e lavoro per gli under 30.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Università di Macerata: immatricolazioni a +6,1%, confermata la no tax area fino a 26mila euro di Isee",
+          "summary": "Al 5 dicembre le immatricolazioni sono 1.692, con il nuovo corso di Scienze motorie a circa 200 iscritti. Il bilancio 2027 conferma la no tax area, recepisce l'adeguamento del 9% della contribuzione e prevede un disavanzo di circa 5,9 milioni, con ricorso alle riserve per 18,3 milioni nel triennio.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/17/ateneo-macerata-immatricolazioni-su-del-6-e-no-tax-area-confermata_f96966b1-55c4-4337-86d3-1dcbe0dc50a7.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Università",
+            "Giovani"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Più iscritti ma conti in rosso e tasse in aumento: come si finanzia il diritto allo studio senza scaricare il costo sugli studenti? Un contenuto su università e giovani nelle Marche.",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
