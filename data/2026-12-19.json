@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-19",
+  "label": "Sabato 19 dicembre 2026",
+  "intro": "Bruxelles redistribuisce 12,7 miliardi del Safe e apre tutti i cluster negoziali con Ucraina e Moldova, mentre Trump lega la presenza militare a Seul ai conti commerciali. In Italia la manovra perde il blitz sul condono e incassa Quota 64; nelle Marche si discute di due commissioni d'inchiesta sul sisma e di Whirlpool a Fabriano.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Ue, 12,7 miliardi di fondi Safe avanzati redistribuiti a dieci Stati: 3,2 vanno alla cooperazione con l'Ucraina",
+          "summary": "La Commissione riassegna provvisoriamente i fondi rimasti del programma Safe a Cipro, Danimarca, Grecia, Irlanda, Lituania, Repubblica Ceca, Romania, Slovacchia, Slovenia e Ungheria, su richiesta dei governi. I prestiti garantiti salgono a 141 miliardi per 21 Stati su 27 e circa un quarto della cifra sosterrà la cooperazione di difesa con Kiev. Il commissario Kubilius ha escluso che la Turchia possa accedere ai prestiti.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/18/lue-redistribuisce-127-miliardi-di-euro-avanzati-dal-programma-safe-per-la-difesa/",
+          "published": "2026-12-18",
+          "tags": [
+            "Difesa Ue",
+            "Safe"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Ogni euro Safe è un passo verso una difesa comune, ma i prestiti restano nazionali. Domanda per un contenuto: senza acquisti davvero congiunti, l'Europa costruisce una difesa o solo 27 eserciti più equipaggiati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Trump a Seul: «Ritireremo le truppe se non salderete il deficit con gli Usa»",
+          "summary": "Nell'incontro a Mar-a-Lago con il presidente sudcoreano, Trump ha parlato di un deficit commerciale Usa di 90 miliardi di dollari con la Corea del Sud e ha lamentato che gli Stati Uniti si fanno carico delle spese militari di Seul. «Speriamo di trovare una soluzione, altrimenti dovremmo andarcene», ha detto, legando la presenza militare ai conti commerciali.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_36c76ef9-6f85-42e9-bbc6-dc24e473d5d3.html",
+          "published": "2026-12-18",
+          "tags": [
+            "Usa-Corea",
+            "Alleanze"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Se la protezione militare diventa merce di scambio commerciale, anche gli alleati europei devono chiedersi quanto possono contare sull'ombrello Usa. Spunto: autonomia strategica come necessità, non come slogan.",
+            "refs": []
+          }
+        },
+        {
+          "title": "L'Ue firma con gli Usa il partenariato sui controlli alle frontiere, condizione per restare nel Visa Waiver",
+          "summary": "A margine del G7 dei ministri dell'Interno a Parigi il commissario Brunner firma l'Enhanced Border Security Partnership: un quadro per scambiare informazioni su viaggiatori a rischio, con garanzie sulla protezione dei dati. Non ci sarà scambio diretto Bruxelles-Washington: i dati verranno dalle banche dati nazionali e serviranno poi accordi bilaterali dei singoli Stati con gli Usa.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/18/lue-firma-laccordo-con-washington-sui-controlli-alle-frontiere/",
+          "published": "2026-12-18",
+          "tags": [
+            "Frontiere",
+            "Ue-Usa"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Sicurezza e privacy vanno tenute insieme: la domanda utile è chi controlla, con quali garanzie e con quale reciprocità. Un contenuto sui diritti dei cittadini europei nello scambio dati con Washington.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Auto e «Made in Europe»: nessuna intesa tra i 27, slitta il Coreper e il dossier arriva appeso al Consiglio",
+          "summary": "La presidenza irlandese rinvia la ripresa dei lavori sulla revisione degli standard di CO2 per auto e furgoni e sui criteri «Made in Europe» dell'Industrial Accelerator Act. Sul secondo dossier lo scoglio è l'ambito geografico: molti Paesi chiedono di includere Giappone e Corea del Sud, e Dublino propone di estenderlo ai componenti fino al 2030. Sulle emissioni alcuni Stati chiedono più flessibilità.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/18/il-pacchetto-automotive-e-il-made-in-europe-restano-appesi-prima-di-arrivare-al-consiglio/",
+          "published": "2026-12-18",
+          "tags": [
+            "Automotive",
+            "Industria Ue"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "L'industria dell'auto ha bisogno di regole certe, non di rinvii: chi investe oggi deve sapere cosa varrà nel 2035. Spunto: protezionismo europeo o apertura ai partner affidabili?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Allargamento Ue: Ucraina e Moldova aprono tutti i sei cluster negoziali, avanza l'Albania",
+          "summary": "Con le conferenze intergovernative del 18 dicembre l'Ue apre i cluster 4 (agenda verde e connettività) e 5 (risorse, agricoltura e coesione) per Kiev e Chișinău: ora i sei gruppi tematici sono tutti avviati per entrambi i Paesi. Per Tirana arriva la chiusura provvisoria del capitolo sulle reti transeuropee. È un risultato di fine semestre della presidenza irlandese.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/18/la-presidenza-irlandese-dellue-prosegue-a-passo-spedito-sullallargamento/",
+          "published": "2026-12-18",
+          "tags": [
+            "Allargamento",
+            "Ucraina"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Aprire i negoziati è un segnale politico, ma l'adesione richiede riforme e un'Ue capace di decidere. Un contenuto: allargarsi sì, ma con quale riforma dei trattati?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, salta il blitz sul terzo condono: la maggioranza ritira l'emendamento, opposizioni in protesta",
+          "summary": "In commissione Bilancio alla Camera circola una riformulazione dell'emendamento di Fratelli d'Italia che avrebbe riaperto i termini del condono edilizio del 2003, in particolare per gli abusi in Campania. Dopo ore di scontro, con i lavori bloccati e le opposizioni sulle barricate, maggioranza e governo ritirano il testo. Passa invece l'emendamento dei relatori con lo smaltimento delle vecchie pratiche con il silenzio-assenso.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_6fea1700-c81f-43e8-932e-61a125f4e8db.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+            }
+          ],
+          "published": "2026-12-18",
+          "tags": [
+            "Manovra",
+            "Condono"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Un condono tentato all'ultimo minuto dentro la legge di bilancio: il tema è il metodo, oltre al merito. Domanda per un contenuto: perché le sanatorie tornano sempre quando mancano le risorse per le riforme?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra, via libera in commissione a Quota 64 sperimentale dal 1° maggio 2027",
+          "summary": "La commissione Bilancio della Camera approva l'emendamento del governo: uscita anticipata in via sperimentale per il 2027 con decorrenza non prima del 1° maggio. Servono 39 anni di contributi per gli uomini e 38 per le donne, maturati entro il 31 dicembre 2026, con domande entro il 30 aprile 2027. Il resto dei voti prosegue speditamente.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_c88f35ea-94b7-4771-9367-640c49a32a67.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Pensioni",
+            "Manovra"
+          ],
+          "icon": "hourglass",
+          "spunto": {
+            "text": "Per un under 30 la domanda è chi pagherà queste uscite anticipate: ogni finestra di pensionamento è debito sul futuro. Spunto: equità tra generazioni nel sistema previdenziale.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Centrosinistra, Pd e M5s trattano a oltranza su Kiev: Avs vede fallita la sua mediazione",
+          "summary": "Dopo il naufragio della proposta di Avs, Conte e Schlein si sono sentiti più volte per una formula sul sostegno all'Ucraina; nel «canestro» delle intese mancanti ci sono anche patrimoniale e cannabis. Avs avverte che senza accordo di programma non ci saranno primarie di coalizione. Schlein: «Lo sforzo unitario non è uno slogan».",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/pd-e-m5s-trattano-a-oltranza-su-kiev-schlein-richiama-ad-uno-sforzo-unitario_92a962ca-301d-4f67-b88c-e3ceaf730023.html",
+          "published": "2026-12-18",
+          "tags": [
+            "Opposizioni",
+            "Ucraina"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Calenda definisce «una farsa» il vertice Conte-Schlein e sostiene che l'alternativa al governo vada costruita dal centro, contro il «bipopulismo». Un contenuto sulla chiarezza: sull'Ucraina non servono formule generiche.",
+            "refs": [
+              {
+                "label": "Calenda – ANSA via Il Nordest, 15 dicembre 2026",
+                "url": "https://www.ilnordest.it/italia-ed-esteri/calenda-incontro-conte-schlein-farsa-alternativa-va-costruita-dal-centro-y4e0f94v"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Bankitalia: Pil 2026 a +0,9% e inflazione rivista al rialzo, «incertezza elevata»",
+          "summary": "La Banca d'Italia conferma le stime di crescita di ottobre (+0,9% nel 2026, +0,7% nel 2027, +0,9% nel 2028, +0,8% nel 2029, a parità di giornate lavorative) ma, come la Bce, ritocca al rialzo l'inflazione per il caro energia. I rischi vengono dalla guerra in Medio Oriente e da una possibile correzione dei mercati legata all'IA. Nello scenario avverso il Pil calerebbe dell'1,3% nel 2027.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html",
+          "published": "2026-12-18",
+          "tags": [
+            "Economia",
+            "Inflazione"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Crescita sotto l'1% e inflazione che risale: per i giovani significa stipendi che pesano meno. Spunto: la manovra sposta risorse su produttività e lavoro o distribuisce a pioggia?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Naufragio a Lampedusa, 15 vittime: Meloni «fermare gli scafisti», le opposizioni accusano le politiche del governo",
+          "summary": "Dopo la tragedia nel giorno internazionale dei migranti, Meloni rivendica un calo degli sbarchi dell'80% dal 2023 e promette contrasto ai trafficanti. Il centrosinistra replica che le vittime aumentano: Schlein chiede una missione europea di soccorso, mentre il M5s cita dati di organizzazioni di soccorso che per il 2026 contano 1.180 tra morti e dispersi.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_d319679b-02e8-430f-84bf-4f3b7e90a4c5.html",
+          "published": "2026-12-18",
+          "tags": [
+            "Migranti",
+            "Governo"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Né propaganda né slogan: la gestione dei flussi è una questione europea. Domanda per un contenuto: perché ancora non esistono canali legali e una politica comune di ricerca e soccorso?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Scandalo appalti sisma, due richieste di commissione d'inchiesta: minoranza e maggioranza si dividono sui tempi",
+          "summary": "Sull'inchiesta «Ricostruzione» di Dda e Guardia di finanza, che a ottobre ha portato in carcere otto persone tra cui l'ex capo di gabinetto di Acquaroli, Fabio Pistarelli (accusato di corruzione), il Consiglio regionale ha due proposte: quella di 11 consiglieri di minoranza, già avallata dall'Ufficio di presidenza che il 22 dicembre fissa i componenti, e quella annunciata dai capigruppo di maggioranza, che chiedono di attendere le indagini preliminari. Le opposizioni: «Non si perda tempo».",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/commissione_inchiesta_regione_appalti_ricostruzione_mazzette_vogliono_tutti_maggioranza_dopo_indagini_preliminari-9955827.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Ricostruzione",
+            "Inchiesta"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Le responsabilità penali spettano ai giudici, quelle politiche alla Regione: i tempi della commissione sono già un test di trasparenza. Un contenuto sui controlli nella ricostruzione.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Whirlpool chiude Technology a Fabriano: accordo in Regione per circa 40 lavoratori, incentivi di 24 mensilità",
+          "summary": "Firmata l'intesa tra sindacati e azienda sulla chiusura della sede: ricollocamento volontario per tre persone a Mercallo (Varese) e per due con posizione negli Usa da remoto, per gli altri cassa integrazione per cessazione (se rifinanziata nel 2027) e incentivi all'uscita di 24 mensilità. I sindacati parlano di abbandono definitivo di Fabriano, Fiom di perdita di un centro di competenze; l'assessore regionale lo definisce una perdita importante.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/sito/notizie/marche/notizie/2026/12/18/chiude-la-whirlpool-technology-a-fabriano-firmata-intesa-con-sindacati_ad75e3b5-db43-47df-840c-1844786a6042.html",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/economia/whirlpool-fabriano-chiude-licenziamenti-cassa-integrazione.html"
+            }
+          ],
+          "published": "2026-12-18",
+          "tags": [
+            "Lavoro",
+            "Fabriano"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Si perdono ingegneri e tecnici specializzati: i talenti che le Marche dovrebbero trattenere. Spunto: come evitare che il know-how e i giovani laureati lascino la regione?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pronto soccorso sotto pressione: partono gli ambulatori nelle Case di comunità per i codici meno gravi",
+          "summary": "Dodici Case della comunità collegate ai pronto soccorso più affollati offrono ambulatori aperti dalle 8 alle 20 tutti i giorni, con un medico di medicina generale e un infermiere; altri 18 sono aperti nei giorni feriali. Restano fuori Camerino e, per ora, Galantara (dal 1° marzo). Obiettivo, secondo l'assessore Calcinaro, alleggerire i reparti di emergenza per febbre, influenza, piccole ferite.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_sanita_pronto_soccorso_ko_aprono_ambulatori-9955824.html",
+          "published": "2026-12-17",
+          "tags": [
+            "Sanità",
+            "Case comunità"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Le Case di comunità funzionano solo se hanno personale e orari reali. Domanda per un contenuto: bastano gli ambulatori a ridurre le attese, o serve un investimento strutturale sui medici di base?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cittadinanza sospesa a Filottrano, il sindaco Paolorossi: «Torni quando avrà il livello B1». Polemica politica",
+          "summary": "Il sindaco di Filottrano ha sospeso il giuramento di una donna di origine marocchina di poco più di sessant'anni, che non riusciva a leggere la formula in italiano, chiedendole di tornare con il livello B1; annuncia un esposto al ministero. Pd e lista di sinistra di Ancona parlano di mossa propagandistica e di cittadinanza trasformata in concessione, mentre dalla Lega arriva sostegno.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/filottrano-paolorossi-cittadinanza-sospesa-lingua-italiana.html",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/18/pd-ancona-scelta-sindaco-su-cittadinanza-e-una-mossa-propagandistica_e4a62da2-c560-4302-b7c6-5581d9152412.html"
+            }
+          ],
+          "published": "2026-12-18",
+          "tags": [
+            "Cittadinanza",
+            "Filottrano"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Conoscere la lingua favorisce l'integrazione, ma i requisiti li stabilisce la legge, non il singolo sindaco. Spunto: regole certe e uguali per tutti.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Automotive, 300 milioni di mini contratti di sviluppo gestiti dalle Camere di commercio: nelle Marche 3-3,5mila imprese del settore",
+          "summary": "Il Mimit mette a disposizione 300 milioni di contributi a fondo perduto, con finanziamenti agevolati fino al 75% delle spese, per la transizione tecnologica ed ecologica delle aziende dell'automotive; la gestione è affidata al sistema camerale con Unioncamere. Nelle Marche il comparto vale tra 3.000 e 3.500 imprese e 13-14mila addetti. Per il presidente della Camera di commercio Sabatini il settore vive il passaggio più delicato degli ultimi decenni.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/automotive_ecco_le_risorse_sviluppo_formazione_marche_camera_commercio-9960045.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Automotive",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "La subfornitura marchigiana dipende da scelte prese a Bruxelles e Roma sui motori. Domanda per un contenuto: gli incentivi bastano a riconvertire le imprese e a formare i giovani tecnici di cui hanno bisogno?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rest Edile, subappaltatori furiosi dopo l'incontro: pagato solo il 20% delle fatture",
+          "summary": "A Tolentino i titolari delle ditte in subappalto, accompagnati dall'avvocato Narciso Ricotta, escono senza risposte da un'ora e mezza con l'amministratore: finora è stato versato il 20% delle fatture scadute a fine ottobre, con crediti fino a 100-350mila euro a testa. Rischiano di non versare i contributi e di perdere il Durc, mentre la società attende la decisione sull'interdittiva antimafia.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/18/subappaltatori-rest-edile-escono-furiosi-pagato-solo-il-20-cosi-non-si-avanti-video/2139258/",
+          "published": "2026-12-18",
+          "tags": [
+            "Ricostruzione",
+            "Subappalti"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Le piccole imprese pagano gli effetti di un'inchiesta che non hanno causato. Spunto: tutela di artigiani e lavoratori nei cantieri della ricostruzione, con pagamenti certi e controlli.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Turismo, Dmo marchigiane: operatori chiedono rappresentanza vera e niente «poltronifici»",
+          "summary": "Con la scadenza del 26 febbraio 2027 per il riconoscimento regionale delle Destination Management Organization crescono i dubbi. Le associazioni Confcom chiedono più peso alle imprese oltre alla sola associazione prevista dalle linee guida; B&B Marche teme che i costi di funzionamento sottraggano risorse a promozione e servizi e chiede di evitare sovrapposizioni con Atim.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_turismo_dmo_dubbi_operatori_rischio_poltronifici_no_contributi_pioggia-9960053.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Turismo",
+            "Dmo"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Il turismo marchigiano cresce se la governance è snella. Domanda per un contenuto: le Dmo semplificano la promozione o aggiungono un altro livello burocratico?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Provinciali, domenica il voto a Macerata: quattro liste, esito scontato e sfida interna a Fratelli d'Italia",
+          "summary": "Domenica 20 dicembre votano sindaci e consiglieri comunali per il Consiglio provinciale, con spoglio lunedì dalle 9. Le liste sono quattro: tre di centrodestra (due di partito e una vicina al presidente Gentilucci) e una di centrosinistra. La partita è interna: FdI corre da sola puntando sul capogruppo di Macerata Castiglioni, in una fase di divisioni.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/18/elezioni-provinciali-domenica-il-voto-castiglioni-va-a-pesca-a-civitanova/2138700/",
+          "published": "2026-12-18",
+          "tags": [
+            "Provinciali",
+            "Macerata"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Un voto di secondo grado che i cittadini non vedono: spunto sul deficit di partecipazione e sul ruolo reale delle Province.",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
