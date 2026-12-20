@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-20",
+  "label": "Domenica 20 dicembre 2026",
+  "intro": "La manovra arriva in Aula dopo il sì della commissione Bilancio, con lo sconto Irpef del 30% per gli under 30 neoassunti. Sul fronte internazionale pesano il via libera Usa a vendite di armi a Israele e le accuse a Mosca per l'esplosione in Serbia; nelle Marche si accende lo scontro politico sull'inchiesta sulla ricostruzione post sisma.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Usa, via libera a vendite di armi per 7,75 miliardi: quasi 7 vanno a Israele, i democratici protestano",
+          "summary": "Il Dipartimento di Stato ha notificato al Congresso 13 proposte di vendita che riguardano quattro Paesi, per 7,75 miliardi di dollari complessivi. I pacchetti per Israele si avvicinano a 7 miliardi e comprendono 40.000 bombe pesanti da circa 900 chilogrammi e 20.000 testate perforanti. La decisione arriva nonostante le obiezioni di parlamentari democratici, soprattutto sulla fornitura delle bombe pesanti.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/19/amministrazione-trump-approva-armi-per-israele-da-7-miliardi-critiche-dai-democratici",
+          "published": "2026-12-19",
+          "tags": [
+            "Medio Oriente",
+            "Armi"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Washington continua a rifornire Israele malgrado il dissenso interno al Congresso: che peso ha l'Europa quando non parla con una voce sola? Una domanda utile per un contenuto sul bisogno di una politica estera comune.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Nyt: per l'intelligence Usa dietro l'esplosione nella fabbrica serba di Prva Iskra c'è il Gru russo",
+          "summary": "Secondo il New York Times, che cita funzionari americani, i servizi Usa ritengono responsabile dell'esplosione nello stabilimento di tritolo di Prva Iskra il servizio militare russo Gru. L'incidente ha causato almeno 14 morti e oltre 1.700 feriti. Se il sabotaggio fosse dimostrato, colpirebbe un Paese considerato vicino al Cremlino. Si tratta di una ricostruzione attribuita a fonti anonime, non ancora confermata ufficialmente.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_8f3a65d5-3037-485e-9330-f54f6b915bf4.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Russia",
+            "Sabotaggi"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Se la ricostruzione fosse confermata, la guerra ibrida di Mosca non risparmia nemmeno i partner: un punto per spiegare perché la sicurezza europea non può dipendere da equilibri ambigui. Da trattare con cautela finché mancano conferme ufficiali.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Tel Aviv, scontri alle proteste dei sostenitori di Netanyahu: 45 arresti e 43 agenti feriti",
+          "summary": "Le proteste antigovernative dei sostenitori dell'ex premier Benjamin Netanyahu a Tel Aviv hanno provocato 45 arresti e almeno 43 poliziotti feriti, 13 dei quali ricoverati. L'autostrada Ayalon, bloccata dai manifestanti di destra, è stata riaperta dopo sei ore. Il bilancio è riferito dal Times of Israel citando la polizia.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Israele",
+            "Piazza"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Le tensioni di piazza in Israele mostrano quanto la polarizzazione possa mettere sotto pressione le istituzioni. Spunto di riflessione: come si difende il confronto democratico quando la protesta diventa scontro con la polizia?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, Díaz-Canel avverte gli Usa: «Sarà l'inferno se ci attaccano», ma esclude lo scontro militare",
+          "summary": "Davanti al Parlamento il presidente cubano Miguel Díaz-Canel ha detto di non volere un confronto militare con gli Stati Uniti, avvertendo che un attacco all'isola sarebbe un «inferno sulla Terra». Le parole arrivano dopo quelle di Donald Trump, secondo cui a Cuba potrebbe accadere «qualcosa di molto drammatico e positivo» nei prossimi tempi.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/presidente-cuba-avverte-gli-usa-sara-linferno-se-ci-attaccano_c5e04922-e2db-4517-aa36-d26082c64c78.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Cuba",
+            "Usa"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Tra minacce americane e propaganda dell'Avana, a pagare sono i cittadini cubani. Per un contenuto: la diplomazia europea può avere un ruolo o resta spettatrice nel proprio vicinato atlantico?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ue, nel 2025 le domande d'asilo calano del 26%: l'Italia è seconda con 129mila richieste",
+          "summary": "Secondo Eurostat nel 2025 sono state presentate 672mila prime domande di protezione internazionale nell'Ue, il 26% in meno del 2024. Guida la Spagna con 141mila, poi Italia (129mila), Francia (116mila) e Germania (113mila). Crescono invece i permessi di soggiorno validi, 27,8 milioni (+5%), e i rimpatri di irregolari.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/18/lue-attrae-meno-richiedenti-asilo-nel-2025-domande-in-calo-del-26-per-cento/",
+          "published": "2026-12-18",
+          "tags": [
+            "Migrazioni",
+            "Eurostat"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "I numeri mostrano che la pressione migratoria cambia, ma resta concentrata su pochi Paesi: un argomento per chiedere una vera gestione europea e canali regolari di ingresso, invece di soluzioni nazionali scoordinate.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, via libera della commissione Bilancio: testo in Aula domenica alle 16",
+          "summary": "Dopo una notte di votazioni la commissione Bilancio della Camera ha dato mandato ai relatori e il testo approda in Aula domenica. Tra le modifiche, l'exit tax: soglia a 2 milioni di plusvalenze latenti con aliquota del 26% per i trasferimenti verso Paesi della black list fiscale, e requisito di residenza fiscale in Italia da 6 a 8 anni su dieci.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_95d96b4e-62d3-40b8-acc2-b8df7f80eab0.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Manovra",
+            "Fisco"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una manovra approvata in commissione dopo una notte di votazioni e portata in Aula in poche ore: per un contenuto, il tema del metodo e del ruolo del Parlamento nelle scelte di bilancio.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra, sconto Irpef del 30% per gli under 30 assunti a tempo indeterminato",
+          "summary": "La commissione Bilancio ha approvato l'emendamento riformulato: nel 2027 i redditi da lavoro dipendente privato fino a 40mila euro concorrono al reddito complessivo solo per il 70%. Vale per chi è assunto per la prima volta a tempo indeterminato nel 2026 o nel 2027 prima dei 30 anni, e resta valido anche cambiando lavoro con un nuovo contratto stabile.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_18ae8fda-5ed2-48e7-912a-db3d34e352b2.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Giovani",
+            "Irpef"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Una misura che parla direttamente ai coetanei: ma basterà uno sconto fiscale, limitato a due anni di assunzioni, a contrastare precarietà e salari bassi? Domanda da rilanciare nei contenuti social.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Idroelettrico in manovra, Salvini: «Sono convinto che la norma si possa cambiare»",
+          "summary": "Il ministro delle Infrastrutture ha commentato la norma sulle concessioni idroelettriche contenuta nella manovra e il ricorso alla Corte costituzionale annunciato da alcune Regioni del Nord, dicendo che «hanno fatto bene». Ha ricordato che «c'è Calenda che ha rivendicato la norma» e che una parte della maggioranza l'ha portata avanti.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_35d45279-06ca-41dd-940e-7b84c67fccc8.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Energia",
+            "Idroelettrico"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Salvini sostiene che sia stato Calenda a rivendicare la norma sulle concessioni idroelettriche, su cui alcune Regioni del Nord vanno alla Consulta. Spunto: come conciliare concorrenza nelle concessioni, bollette e tutela dei territori montani?",
+            "refs": [
+              {
+                "label": "Salvini cita Calenda sull'idroelettrico – ANSA, 19 dicembre 2026",
+                "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_35d45279-06ca-41dd-940e-7b84c67fccc8.html"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Ponte sullo Stretto, Ciucci: «Costo invariato a 13,5 miliardi»; Bonelli denuncia 635 milioni in più",
+          "summary": "L'amministratore delegato della Stretto di Messina assicura che il costo resta di 13,5 miliardi e che in manovra non ci sono fondi aggiuntivi: i fondi non usati nel 2026 sono stati rimodulati dal 2027, con 880 milioni previsti l'anno prossimo. Angelo Bonelli sostiene che il governo tolga 622 milioni al 2027 e ne restituisca 1.257 nel 2033-2035, cioè 635 milioni in più. Il Mit parla di mero riallineamento.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ciucci-il-costo-del-ponte-sullo-stretto-non-cambia-e-sempre-135_7d7a7fee-f0f3-4d30-95ad-409e7d783535.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Infrastrutture",
+            "Ponte"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Cifre contestate e cantieri che slittano: la domanda per un contenuto è se il Ponte sia davvero la priorità, o se lo siano le infrastrutture che servono a pendolari e imprese ogni giorno.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ex Ilva, tredicesime a rischio per i lavoratori dell'appalto: sindacati in allarme",
+          "summary": "Fim-Cisl, Fiom-Cgil, Uilm e Usb di Taranto denunciano il mancato pagamento della tredicesima ai dipendenti delle imprese dell'indotto, dopo l'annuncio di Aigi, e chiedono il rispetto degli impegni presi in Prefettura il 3 dicembre. Il ministro Urso ha assicurato che i commissari sono già al lavoro per pagare.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/tredicesime-a-rischio-per-i-lavoratori-in-appalto-dellex-ilva-sindacati-in-allarme_85996376-ad51-47b5-9015-f4eb76fc13f4.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Ex Ilva",
+            "Lavoro"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Il caso dell'indotto ex Ilva ricorda quanto sia fragile la tutela dei lavoratori nelle crisi industriali. Spunto: serve una politica industriale con regole e tempi certi, non rattoppi a ogni scadenza.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta sisma, Fratelli d'Italia in piazza con l'«Operazione verità»: «Acquaroli non è indagato»",
+          "summary": "Fratelli d'Italia Marche ha avviato gazebo e volantinaggi ad Ancona, Macerata, Civitanova, Fano, Fermo e San Benedetto del Tronto per «fare chiarezza» sull'inchiesta sulla ricostruzione post sisma. La coordinatrice regionale Elena Leonardi sottolinea che il presidente Francesco Acquaroli, gli assessori e i consiglieri regionali non risultano indagati.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/19/inchiesta-sisma-fratelli-ditalia-nelle-piazze-con-operazione-verita_cd3036f6-971c-469d-9d83-7d8180ede1b9.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Ricostruzione",
+            "Inchiesta"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Nel dibattito politico sull'inchiesta conta distinguere tra responsabilità penali, che spettano ai giudici, e responsabilità politiche nel controllo degli appalti. Una domanda per un contenuto sulla trasparenza nella ricostruzione.",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Vivere Marche",
+              "url": "https://www.viveremarche.it/2026/12/19/ricostruzione-fratelli-ditalia-marche-nelle-piazze-con-loperazione-verit/235284/"
+            }
+          ]
+        },
+        {
+          "title": "Crucianelli, Luconi (FdI): «Commissariamento non è una scelta politica», decide la struttura antimafia",
+          "summary": "La sottosegretaria alla presidenza della giunta Silvia Luconi spiega che la Regione attende la decisione della Struttura di missione antimafia del Viminale sulla Crucianelli Rest Edile, che ha tempo fino al 27 dicembre per le controdeduzioni. Se si andrà al commissario prefettizio, un organo pubblico gestirà i circa 400 cantieri ancora da completare. Luconi esclude inoltre il passaggio delle Sae ai Comuni.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/19/commissariamento-della-crucianelli-non-e-una-scelta-politica-le-sae-non-passeranno-ai-comuni-video/2139139/",
+          "published": "2026-12-19",
+          "tags": [
+            "Sisma",
+            "Antimafia"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Con circa 400 cantieri da ultimare, la priorità per i terremotati è che i lavori non si fermino. Domanda: come garantire legalità e continuità dei cantieri senza far pagare il prezzo ai cittadini?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pronto soccorso di Torrette sotto pressione: dal 22 dicembre un bollettino quotidiano",
+          "summary": "L'Azienda ospedaliero universitaria delle Marche pubblicherà dal 22 dicembre una scheda quotidiana su accessi, tempi di attesa, ricoveri e sovraffollamento. Nei primi dieci mesi del 2026 gli accessi sono stati 55.852, più di tutto il 2023 e di tutto il 2024, con punte di 200 pazienti al giorno. È in attivazione una Admission Room con 14 posti letto a regime.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/cronaca/pronto-soccorso-bollettino-quotidiano-ancona.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Sanità",
+            "Torrette"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "La trasparenza sui dati è un passo utile, ma non risolve da sola il sovraffollamento. Spunto: quali investimenti sulla medicina territoriale servono per non scaricare tutto sui pronto soccorso?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Misa, partono a Ostra Vetere i lavori da 10 milioni per la cassa di espansione da 446mila metri cubi",
+          "summary": "Il Genio civile Marche Nord ha consegnato i lavori per la cassa di espansione in località Pancaldo, che potrà contenere fino a 446mila metri cubi d'acqua e ridurre il rischio alluvioni a Pianello e a valle. L'investimento è di 10 milioni su 29,5 ettari. Il presidente Acquaroli parla di passo importante per la sicurezza dell'intera valle.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/fiume-misa-lavori-vasca-alluvione.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Alluvione",
+            "Infrastrutture"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Dopo l'alluvione del Misa, le opere di prevenzione contano più degli annunci. Domanda per un contenuto: quanti anni servono dall'emergenza al cantiere, e come si accelerano i tempi senza ridurre i controlli?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Biogas, sequestrati gli impianti di Osimo e Polverigi: Mastrovincenzo (Pd) chiede di fermare l'ampliamento",
+          "summary": "Dopo il sequestro di due impianti di biogas a Osimo e Polverigi, il consigliere regionale Pd Antonio Mastrovincenzo ricorda di aver presentato tre interrogazioni, una nel 2024 e due nel 2026, e chiede di fermare il progetto di ampliamento. Il 22 dicembre è prevista l'ottava Conferenza dei servizi sull'impianto.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/19/mastrovincenzo-pd-progetto-ampliamento-di-impianto-biogas-a-osimo-va-fermato_9bb9289d-d53a-4cd2-a681-67a76f426af9.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Ambiente",
+            "Biogas"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Energia rinnovabile e tutela del territorio non dovrebbero essere in conflitto, ma servono controlli seri e autorizzazioni trasparenti. Spunto: chi vigila sugli impianti dopo che sono stati approvati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Popsophia lascia Civitanova: «La Regione non ci finanzia»",
+          "summary": "Gli organizzatori del festival di filosofia pop dicono di non tornare a Civitanova per il mancato contributo regionale, nonostante l'anno del quindicesimo anniversario con sold out e migliaia di spettatori. Secondo i loro report quasi l'80% dei posti prenotati arriva da località diverse dalla città ospitante e oltre il 40% da fuori regione.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/19/popsophia-non-torniamo-a-civitanova-la-regione-non-ci-finanzia_c0daba99-1bfe-4364-8e87-c83e28d4a1a9.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Cultura",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Un festival che attira pubblico da fuori regione lascia la città: quali criteri usa la Regione per finanziare la cultura? Spunto su trasparenza dei bandi e ricadute turistiche.",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Cronache Maceratesi",
+              "url": "https://www.cronachemaceratesi.it/2026/12/19/addio-a-popsophia-centioni-nessuna-responsabilita-dei-teatri-non-conosciamo-i-motivi-dello-stop/2139588/"
+            }
+          ]
+        },
+        {
+          "title": "Civitanova, rebus Foglia: la sinistra frena Costamagna e Azione rischia l'isolamento",
+          "summary": "Nella coalizione alternativa a Pd e a Foglia a Civitanova, il delegato di Azione Luca Sollini ribadisce che Foglia non può essere il candidato sindaco, ma dice che il partito non vuole chiudere al Pd e cerca un'alleanza ampia. Dalla sinistra, Giovanni Palmini (Sinistra italiana) smentisce Costamagna e non chiude a Progetto Civitanova.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/19/rebus-foglia-la-sinistra-frena-costamagna-azione-rischia-lisolamento/2139570/",
+          "published": "2026-12-19",
+          "tags": [
+            "Civitanova",
+            "Azione"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Su Civitanova Azione tiene il punto sul candidato ma cerca un'alleanza ampia. Spunto: come costruire una coalizione sui contenuti e non sui veti, mantenendo un profilo riformista?",
+            "refs": [
+              {
+                "label": "Sollini (Azione), assemblea al Miramare – Cronache Maceratesi, 19 dicembre 2026",
+                "url": "https://www.cronachemaceratesi.it/2026/12/19/rebus-foglia-la-sinistra-frena-costamagna-azione-rischia-lisolamento/2139570/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Unimc, deficit previsto di 5,9 milioni nel 2027: sedi chiuse fino al 6 gennaio per risparmiare",
+          "summary": "L'Università di Macerata chiude le sedi da lunedì al 6 gennaio per contenere consumi e costi. Il budget prevede per il 2027 un risultato negativo di circa 5,9 milioni e un ricorso alle riserve di circa 18,3 milioni nel triennio. Il rettore John McCourt spera che il disavanzo sia inferiore.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/19/unimc-punta-a-ridurre-i-costi-chiusure-aggiuntive-delle-sedi-durante-le-festivita-natalizie/2139519/",
+          "published": "2026-12-19",
+          "tags": [
+            "Università",
+            "Bilancio"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "I conti degli atenei toccano direttamente studenti e ricercatori. Domanda: come si finanzia il diritto allo studio e la qualità della didattica mentre i bilanci universitari si stringono?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}

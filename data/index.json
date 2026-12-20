@@ -1,6 +1,10 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "label": "Domenica 20 dicembre 2026"
+    },
+    {
       "date": "2026-12-19",
       "label": "Sabato 19 dicembre 2026"
     },
