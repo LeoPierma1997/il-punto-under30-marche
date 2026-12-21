@@ -339,5 +339,7 @@
         }
       ]
     }
-  ]
+  ],
+  "audio": "audio/2026-12-21.mp3",
+  "audio_engine": "microsoft"
 }
