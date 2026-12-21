@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-21",
+  "label": "Lunedì 21 dicembre 2026",
+  "intro": "La manovra va in Aula con la fiducia dopo il pasticcio delle correzioni dell'ultimo minuto, mentre l'idroelettrico divide governo e regioni. Sul fronte estero pesano le tensioni in Libano e a Tel Aviv e la tregua natalizia tra Russia e Ucraina; nelle Marche restano al centro l'inchiesta sul sisma e le infrastrutture dell'entroterra.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Libano, in 200mila con Hezbollah a Beirut contro il disarmo: poi la sparatoria",
+          "summary": "Il raduno di Hezbollah nel centro di Beirut contro il piano di disarmo del gruppo, promosso sotto forte pressione degli Stati Uniti, è stato il più imponente dopo quasi tre settimane di proteste. Il leader Naim Qassem ha promesso di andare avanti senza limiti. All'uscita dalla piazza ci sono state sparatorie e scontri con giovani di un quartiere sunnita: almeno un morto e diversi feriti.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/20/libano-in-200mila-protestano-con-hezbollah-a-beirut-contro-il-disarmo-poi-una-sparatoria-2",
+          "published": "2026-12-20",
+          "tags": [
+            "Libano",
+            "Medio Oriente"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Uno Stato che non ha il monopolio della forza non è sovrano. Una domanda per un contenuto: come può l'Europa sostenere il governo libanese nel disarmo delle milizie senza lasciarlo solo?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_48f8ea00-014d-4f7d-a02e-82b573dcbd12.html"
+            }
+          ]
+        },
+        {
+          "title": "Israele, nuove violenze a Tel Aviv: la destra in piazza contro il governo Eisenkot",
+          "summary": "Sabato sera a Tel Aviv decine di migliaia di manifestanti vicini all'opposizione di Benjamin Netanyahu hanno bloccato autostrada e binari, con scontri che hanno ferito decine di agenti e portato a decine di fermi. Il ministro della Sicurezza Yair Golan accusa l'opposizione di voler trascinare il Paese in una «intifada interna»; il premier Gadi Eisenkot dice che il governo non cederà alla violenza.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Israele",
+            "Opposizione"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Il confine tra diritto a manifestare e violenza è il test di ogni democrazia. Si può difendere l'alleanza con Israele e allo stesso tempo chiedere il rispetto delle regole democratiche da parte di tutti?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/20/tel-aviv-proteste-della-destra-contro-il-governo-eisenkot-almeno-29-agenti-di-polizia-feri"
+            }
+          ]
+        },
+        {
+          "title": "Trump minaccia il ritiro delle truppe Usa dalla Corea del Sud su commercio e costi della difesa",
+          "summary": "Accanto al presidente sudcoreano Lee Jae-myung, a Mar-a-Lago, Trump ha detto che gli Usa potrebbero ritirare i militari se non si trova un accordo sul commercio, citando un disavanzo di 90 miliardi di dollari. Ha aggiunto che le due parti lavorano a un'intesa per farli restare. Il contingente reale è di circa 28.500 soldati, non i 45mila citati dal presidente.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/19/trump-minaccia-il-ritiro-delle-truppe-usa-dalla-corea-del-sud-su-commercio-e-costi-difesa",
+          "published": "2026-12-19",
+          "tags": [
+            "Usa",
+            "Difesa"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Se Washington lega la sicurezza degli alleati agli squilibri commerciali, l'Europa deve chiedersi quanto può contare su un ombrello americano condizionato. Una domanda per rilanciare il tema della difesa comune.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Yemen, gli Houthi: raid sauditi su Sanaa, almeno dieci morti",
+          "summary": "Secondo il ministero della Sanità degli Houthi, un attacco saudita contro una stazione di servizio a nord di Sanaa ha ucciso dieci persone e ne ha ferite 33. La coalizione a guida saudita parla invece di raid sul porto di Ras Isa, contro beni del gruppo. Gli Houthi, alleati dell'Iran, hanno dichiarato a luglio un blocco navale contro l'Arabia Saudita e intensificato gli attacchi.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/20/yemen-gli-houthi-raid-sauditi-su-sanaa-almeno-dieci-morti",
+          "published": "2026-12-20",
+          "tags": [
+            "Yemen",
+            "Golfo"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "L'escalation nel Mar Rosso e nel Golfo tocca da vicino l'economia italiana: energia e traffici marittimi. Una domanda per un contenuto: quale ruolo può avere l'Ue nella sicurezza delle rotte?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Il Papa accoglie la tregua di Natale tra Russia e Ucraina: «Apra a un cessate il fuoco definitivo»",
+          "summary": "Dopo l'Angelus, Papa Leone ha salutato con speranza l'annuncio di una cessazione delle ostilità accettata da Mosca e Kiev per le festività natalizie e il nuovo anno. Ha auspicato che gli impegni siano rispettati e che la tregua apra a un cessate il fuoco duraturo e a una pace giusta.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_8d07a69a-ad2e-4676-9cef-88414d3fbda4.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Ucraina",
+            "Tregua"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Una tregua temporanea non è la pace. Una domanda per un contenuto: quali garanzie di sicurezza servono perché una pausa per le feste non diventi solo il tempo per riarmarsi?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra in Aula, il governo pone la fiducia dopo il rinvio in commissione per le correzioni",
+          "summary": "Il testo approvato in commissione Bilancio è tornato in commissione per sette correzioni, tra cui norme prive di copertura da stralciare. Le opposizioni parlano di «pasticcio abnorme». Il ministro Ciriani ha posto la fiducia: voto finale previsto martedì sera, poi il passaggio blindato al Senato. È l'ultima legge di bilancio del governo Meloni.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Manovra",
+            "Parlamento"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una legge di bilancio corretta all'ultimo minuto e blindata dalla fiducia lascia poco spazio al Parlamento. Una domanda per un contenuto: quanto pesa su un giovane una manovra scritta in fretta e senza copertura certa?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/20/governo-legge-bilancio-meno-soldi-regioni/"
+            }
+          ]
+        },
+        {
+          "title": "Idroelettrico in manovra: il governo «incartato», sette regioni verso la Consulta",
+          "summary": "L'articolo 78 stanzia 800 milioni per i bacini idroelettrici ma impone ai concessionari di vendere parte dell'energia a prezzo calmierato tramite il Gse. Dopo le proteste delle regioni la quota è stata ridotta e la durata portata a 7 anni, ma Lombardia, Veneto, Piemonte e altre hanno annunciato ricorso alla Corte costituzionale. Le modifiche più incisive della Lega sono state ritirate dopo l'intervento di Meloni; il governatore Fontana critica il partito.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/20/governo-incartato-idroelettrico/",
+          "published": "2026-12-20",
+          "tags": [
+            "Energia",
+            "Regioni"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Prezzi imposti per legge sull'energia e conflitto con le regioni: una domanda per un contenuto sul rischio di interventi dirigisti che scoraggiano investimenti e manutenzione, mentre la Commissione Ue vigila sugli aiuti di Stato.",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/20/governo-legge-bilancio-meno-soldi-regioni/"
+            }
+          ]
+        },
+        {
+          "title": "Manovra, 183 milioni in tre anni ai parlamentari di maggioranza: torna la «legge mancia»",
+          "summary": "Il centrodestra riunisce in un nuovo fondo al Mef oltre 183 milioni (91 per il 2027 e 91 per il 2028) da indirizzare tramite ordini del giorno, anche a micro-interventi sul territorio. FdI dice che si punterà su misure per i giovani; Avs parla di «marchette pre-elettorali». Il quotidiano nota che la nuova legge elettorale spinge a cercare le preferenze a livello locale.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/arrivano-180-milioni-per-i-parlamentari-anche-per-micro-interventi_17194870-baf0-4e5c-905c-62beb292e8c4.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Manovra",
+            "Spesa"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Fondi a pioggia decisi dai parlamentari o investimenti con criteri trasparenti? Una domanda per un contenuto sulla qualità della spesa pubblica e sul rapporto tra preferenze e clientele.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Migranti, l'Italia accelera sull'hub per i rimpatri in Ruanda: missione del Viminale a inizio anno",
+          "summary": "Dopo l'apertura del ministro Piantedosi a inizio dicembre, il Viminale prepara una missione tecnica a Kigali per valutare un centro per migranti da espellere, forse già nel 2027. I «return hub» sono previsti dal regolamento Ue di ottobre ma restano iniziative dei singoli Stati, senza fondi europei dedicati. Il governo segue l'intesa del 16 novembre tra Germania, Austria, Danimarca, Olanda e altri Paesi con il Ruanda.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-litalia-accelera-sullhub-in-ruanda-missione-del-viminale_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Migranti",
+            "Ue"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Le politiche migratorie funzionano solo se europee e rispettose dei diritti. Una domanda per un contenuto: gli hub in Paesi terzi sono una soluzione o rischiano di essere un costoso spostamento del problema?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Farm Bill Usa, rischio per Parmigiano e altre Dop: Coldiretti attacca la Commissione, Lollobrigida chiede all'Ue di intervenire",
+          "summary": "Il Senato americano ha approvato il Farm Bill, ora in attesa della firma di Trump, che potrebbe rendere «nomi comuni» denominazioni come Parmigiano Reggiano e Grana Padano. Coldiretti accusa Bruxelles di silenzio; il ministro Lollobrigida ricorda la lettera al commissario Hansen e promette campagne di informazione negli Stati Uniti.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/20/coldiretti-gli-usa-legalizzano-i-tarocchi-del-made-in-italy-von-der_a783d4aa-e114-4a42-b5ac-9c2d5ac3c5b8.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Made in Italy",
+            "Commercio"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "La tutela delle indicazioni geografiche è una partita commerciale europea, non nazionale. Una domanda per un contenuto: come si difende il made in Italy se l'Ue negozia con gli Usa senza una linea comune?",
+            "refs": []
+          },
+          "also": [
+            {
+              "source": "ANSA Economia",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_783d76c2-39ee-4f91-9465-4a5e67aba7a6.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Inchiesta sisma, i subappaltatori di Rest Edile: pagato solo il 20% delle fatture",
+          "summary": "In un incontro a Tolentino, l'amministratore della Rest Edile, azienda di Enrico Crucianelli (in carcere nell'inchiesta Dda-Gdf su presunte infiltrazioni mafiose nella ricostruzione, accuse da accertare), ha confermato ai subappaltatori il pagamento del solo 20% delle fatture estive. Il legale delle imprese segnala l'incertezza sulla nomina dei commissari prefettizi e il «silenzio delle istituzioni»; FdI Macerata chiede chiarezza sul doppio ruolo del legale, anche segretario Pd di Tolentino.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/19/inchiesta-sisma-protesta-subappaltatori-pagato-solo-20-delle-fatture_da35fab6-49cf-41b7-bdeb-7af07d8fef99.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Ricostruzione",
+            "Inchiesta"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Le imprese sane rischiano di pagare per un sistema opaco. Una domanda per un contenuto: come si proteggono lavoratori e artigiani onesti quando un appaltatore viene commissariato?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Comuni montani, intesa tra le Regioni: nelle Marche escono Acqualagna e Peglio",
+          "summary": "Delle tre ipotesi sul tavolo per il secondo elenco dei Comuni montani, le Regioni hanno scelto quella intermedia: dei 78 Comuni marchigiani del primo elenco ne resterebbero 76, con l'uscita di Acqualagna e Peglio, non di sedici come nell'ipotesi più rigida. È per ora un'indicazione in attesa del nuovo Dpcm. Le Marche, con l'assessore Consoli, avevano votato contro criteri solo di esclusione.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_comuni_montani_intesa_salvi_quattordici_due_restano_fuori_acqualagna_peglio-9958040.html",
+          "published": "2026-12-18",
+          "tags": [
+            "Montagna",
+            "Comuni"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Chi vive nell'entroterra chiede servizi e incentivi, non elenchi. Una domanda per un contenuto: con quali criteri si aiutano davvero i giovani a restare nei borghi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pedemontana, aperto il terzo stralcio: il quarto della Fabriano-Muccia verso l'apertura nel 2027",
+          "summary": "Dopo l'apertura di giovedì del tratto tra Castelraimondo Nord e Sud (circa 4 km, 78 milioni), resta il quarto stralcio di circa 9,1 km tra Castelraimondo Sud e Muccia, da circa 160 milioni, praticamente concluso. L'apertura è attesa nei primi mesi del 2027, per precauzione entro la prima metà. La Fabriano-Muccia vale 467 milioni, oltre un terzo del miliardo e 100 milioni dell'intera opera.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/pedemontana_sprint_pronto_ultimo_lotto_fabriano_muccia-9961719.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Infrastrutture",
+            "Pedemontana"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Le infrastrutture dell'entroterra contano se collegano lavoro e servizi. Una domanda per un contenuto: quali interventi servono ora per non lasciare la nuova strada isolata dal resto dei territori?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Automotive, 300 milioni di mini contratti di sviluppo gestiti dalle Camere di commercio: cosa cambia per le Marche",
+          "summary": "Il Mimit mette a disposizione 300 milioni di contributi a fondo perduto, con finanziamenti agevolati fino al 75% delle spese, per la transizione tecnologica e la riconversione delle imprese dell'automotive. La gestione sarà affidata al sistema camerale con Unioncamere. Nelle Marche il settore conta tra 3.000 e 3.500 imprese e 13-14mila addetti, in una fase difficile.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/automotive_ecco_le_risorse_sviluppo_formazione_marche_camera_commercio-9960045.html",
+          "published": "2026-12-19",
+          "tags": [
+            "Automotive",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "L'indotto marchigiano affronta la transizione senza grandi marchi. Una domanda per un contenuto: bastano incentivi una tantum o serve una strategia industriale europea su competenze e tecnologie?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Moncaro, incassati oltre 5 milioni dalle aste: restano invendute le cantine di Camerano e Acquaviva",
+          "summary": "Con la quarta tornata di aste dei beni della cooperativa Terre Cortesi Moncaro, il commissario liquidatore ha incassato oltre 5 milioni e mantenuto l'attività produttiva. Esauriti i tentativi previsti, la procedura è in una fase di stallo tecnico: servirà il via libera del Mimit per nuove aste con ribassi o altre modalità di vendita.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/moncaro_invendute_cantine_camerano_acquaviva_incassati_oltre_5_milioni-9961716.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Moncaro",
+            "Lavoro"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Dietro la crisi di una cooperativa ci sono viticoltori e lavoratori del territorio. Una domanda per un contenuto: cosa si può fare perché la liquidazione non disperda un patrimonio produttivo marchigiano?",
+            "refs": []
+          }
+        },
+        {
+          "title": "San Severino, il Pd lancia l'allarme: oltre tremila cittadini rischiano di restare senza medico di famiglia",
+          "summary": "Il Pd di San Severino Marche denuncia che il pensionamento a fine anno del dottor Aldo Bisello, senza risposta alla richiesta di proroga, si aggiunge a quello della dottoressa Patrizia Caciorgna, lasciando senza assistenza adeguata oltre tremila pazienti. Chiede a Regione e Comune di intervenire subito, soprattutto per anziani e malati cronici.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/20/rischio-per-tremila-cittadini-di-rimanere-senza-medico-di-famiglia-il-pd-di-san-severino-lancia-lallarme/2139872/",
+          "published": "2026-12-20",
+          "tags": [
+            "Sanità",
+            "Territorio"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "La carenza di medici di famiglia colpisce soprattutto le aree interne. Una domanda per un contenuto: come rendere la medicina territoriale attrattiva per i giovani medici?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Provincia di Macerata, al voto per il Consiglio provinciale l'80,62% degli aventi diritto",
+          "summary": "Hanno votato 570 tra sindaci e consiglieri comunali su 707 per rinnovare il Consiglio provinciale, che affiancherà il presidente Alessandro Gentilucci fino al 2030. Lo scrutinio comincia lunedì alle 9 per assegnare i 12 seggi tra quattro liste; l'insediamento è atteso nei primi dieci giorni di gennaio.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/20/consiglio-provinciale-affluenza-all8062-domani-mattina-lo-scrutinio/2139971/",
+          "published": "2026-12-20",
+          "tags": [
+            "Province",
+            "Elezioni"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Si vota per un ente che i cittadini non scelgono direttamente. Una domanda per un contenuto: ha senso un'elezione di secondo livello per enti che gestiscono scuole e strade?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra, FdI: il 2% dell'imposta di soggiorno agli albergatori è «un segnale per le imprese»",
+          "summary": "Il deputato marchigiano di FdI Antonio Baldelli commenta il via libera della commissione Bilancio a una norma che riconosce agli albergatori il 2% dell'imposta di soggiorno riscossa per conto dei Comuni, come compenso per gli adempimenti. Secondo Baldelli la misura risponde alle richieste delle categorie, anche nelle Marche.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/20/baldelli-fdi-2-tassa-soggiorno-ad-albergatori-e-segnale-per-imprese_07104ca8-3d88-49e8-bb26-222b2082db7b.html",
+          "published": "2026-12-20",
+          "tags": [
+            "Turismo",
+            "Fisco"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il compenso agli albergatori sposta risorse dai Comuni alle imprese. Una domanda per un contenuto: chi paga il costo di una misura che riduce gli incassi degli enti locali?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
