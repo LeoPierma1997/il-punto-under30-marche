@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-22",
+  "label": "Martedì 22 dicembre 2026",
+  "intro": "La Camera vota la fiducia sulla manovra tra ritocchi dell'ultima ora e tagli a regioni e infrastrutture, mentre il campo largo chiude il programma. All'estero pesano l'ultimatum Usa all'Europa sull'Ucraina e il Match Act; nelle Marche, provinciali e ferrovia adriatica.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Kushner all'Europa: prima un accordo con Mosca, poi forse garanzie Usa a Kiev",
+          "summary": "Secondo Politico, ripreso dall'ANSA, l'inviato di Trump Jared Kushner avrebbe posto un ultimatum all'Europa: definire con la Russia un nuovo quadro di sicurezza per il continente. Solo dopo gli Stati Uniti valuterebbero garanzie a Kiev nel dopoguerra.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_2a04590b-7e79-448f-8bf3-837f00af53a5.html",
+          "published": "2026-12-21",
+          "tags": [
+            "Ucraina",
+            "Sicurezza"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Garanzie di sicurezza condizionate a un'intesa con Mosca spostano su Bruxelles l'onere di una trattativa che l'Europa non ha ancora un vero strumento comune per condurre. Domanda per un contenuto: può l'Europa sedersi al tavolo con la Russia senza una difesa e una politica estera comuni?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Match Act, Von der Leyen e Costa: «Deploriamo la scelta Usa, c'è una finestra per un accordo»",
+          "summary": "Il Congresso statunitense ha adottato il Match Act, che introduce controlli sulle esportazioni con effetti extraterritoriali anche verso gli alleati più stretti. I vertici Ue lo deplorano e chiedono a Washington di usare il tempo prima dell'entrata in vigore per trovare un'intesa.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/vertici-ue-deploriamo-ladozione-degli-usa-del-match-act_93b080fa-25ac-47ad-8729-edbbbcbd42e3.html",
+          "published": "2026-12-21",
+          "tags": [
+            "Usa-Ue",
+            "Commercio"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Con dazi e norme extraterritoriali Usa l'Europa è presa tra Washington e Pechino. Spunto: perché mercato unico, unione dei capitali e accordi commerciali nuovi sono la risposta più concreta alla vulnerabilità europea?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Eisenkot negli Usa da Trump: «Il più grande amico di Israele»",
+          "summary": "Il premier israeliano Gadi Eisenkot è in partenza per la sua prima visita negli Stati Uniti da capo del governo. In una nota dice che incontrerà Trump per parlare di sicurezza nazionale, relazioni e azione congiunta per gli interessi comuni.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_9e0b9347-5a13-4076-b8df-c27895ca8b62.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Israele",
+            "Usa"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Il viaggio arriva dopo giorni di tensione interna a Israele. Domanda: quale ruolo può ritagliarsi l'Europa, oggi poco ascoltata, nel dopoguerra mediorientale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Salta l'intesa dei Ventisette su CO2 delle auto e «Made in Europe»: i dossier alla presidenza lituana",
+          "summary": "Il Coreper ha constatato che non ci sono le condizioni per un accordo sulla revisione degli standard di CO2 per auto e furgoni né sui criteri «Made in Europe» dell'Industrial Accelerator Act. La presidenza irlandese chiude il semestre senza compromesso: dal 1° gennaio i dossier passano alla Lituania.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/21/salta-lintesa-tra-i-ventisette-su-automotive-e-made-in-europe-i-dossier-passano-alla-presidenza-lituana/",
+          "published": "2026-12-21",
+          "tags": [
+            "Ue",
+            "Automotive"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Per l'industria dell'auto, anche marchigiana, l'incertezza normativa è un costo. Spunto: servono regole chiare e tempi certi per la transizione, non rinvii semestre dopo semestre.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Libia, il Parlamento di Tobruk nomina Saddam Haftar comandante supremo al posto del padre",
+          "summary": "La Camera dei rappresentanti libica ha approvato la nomina di Saddam Haftar a comandante supremo delle forze armate dell'est, in successione al padre Khalifa, che secondo indiscrezioni sarebbe malato. Saddam ha incontrato a Roma il 3 dicembre i ministri Tajani, Crosetto e Piantedosi.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/the-lybia-observer-saddam-haftar-nominato-comandante-supremo-al-posto-del_903ed92d-4f42-4a4a-8e1f-b47a085fe400.html",
+          "published": "2026-12-21",
+          "tags": [
+            "Libia",
+            "Mediterraneo"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "La successione dinastica ai vertici militari dell'est libico riguarda direttamente migrazioni ed energia italiane. Domanda: con chi dialoga l'Italia, e con quale strategia europea per la Libia?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Il campo largo chiude il programma comune: «Sintesi per l'Italia»",
+          "summary": "Le forze della coalizione progressista annunciano in una nota comune di aver concluso il programma, con lavoro, salari, sanità, scuola, fisco, energia e migrazioni tra i temi. Sull'Ucraina la nota indica sostegno e impegno per una pace negoziata.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Opposizioni",
+            "Programma"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Calenda ha già detto no a un'alleanza con la coalizione di Gualtieri e al programma del Pd ha opposto scetticismo. Spunto: un programma firmato da culture diverse regge davanti alle scelte difficili su energia, pensioni e Ucraina?",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 11 novembre 2026",
+                "url": "https://www.ilfoglio.it/politics/2026/11/11/news/calenda-takes-a-dig-at-gualtieris-extremely-broad-coalition-no-alliances-he-tells-us--413331"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Manovra, la Camera vota la fiducia: 216 sì. Dietrofront sul conto monointestato per lo stipendio",
+          "summary": "La Camera ha dato la fiducia alla legge di bilancio con 216 sì, 134 no e 4 astenuti; il voto finale è atteso nella serata di oggi, poi il testo passa al Senato. Intanto la maggioranza prepara una correzione all'obbligo di accredito dello stipendio su conto monointestato, nato da una proposta di Azione per l'autonomia economica delle donne e criticato da Lega e Forza Italia. Nel testo restano il taglio Irpef esteso fino a 55mila euro per il 2027 e la sperimentazione di Quota 64.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/la-manovra-incassa-la-fiducia-dietrofront-sui-conti-cointestati-per-le-donne_501f9958-d2f2-4d5d-8060-48243afb86d5.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/dallirpef-a-quota-64-le-norme-rimaste-e-quelle-cambiate_dba3223c-98d9-47bf-9de1-bcaf2400daeb.html"
+            },
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_f64fc55e-b7bc-46b0-8542-eef7578f409c.html"
+            }
+          ],
+          "published": "2026-12-21",
+          "tags": [
+            "Manovra",
+            "Fisco"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "La norma sul conto monointestato, promossa da Azione, è tra i ritocchi dell'ultima ora. Spunto: l'autonomia economica delle donne si difende con regole mirate e non con cambi dell'ultimo minuto: quale metodo per una manovra seria?",
+            "refs": [
+              {
+                "label": "Azione ha promosso l'obbligo di conto monointestato – ANSA, 21 dicembre 2026",
+                "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/la-manovra-incassa-la-fiducia-dietrofront-sui-conti-cointestati-per-le-donne_501f9958-d2f2-4d5d-8060-48243afb86d5.html"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Lampedusa, Mattarella: «Non si archivi con noncuranza». Roma lavora con la Libia",
+          "summary": "Negli auguri alle alte cariche Mattarella ha detto che la strage di Lampedusa non può essere trattata come una normalità e deve interpellare le coscienze. Intanto Tajani, Crosetto e Piantedosi hanno incontrato il sottosegretario libico alla Difesa per rafforzare cooperazione e supporto alle motovedette. Frontex dice di aver segnalato all'Italia gli avvistamenti: i soccorsi sono competenza nazionale.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-la-strage-di-lampedusa-interpelli-le-coscienze-di-tutti_3341ec5d-e6ea-4b9a-902b-a4965733f12a.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/roma-si-muove-lavora-con-la-libia-e-potenzia-i-controlli-di-tripoli_10d8b5a9-aa08-42ea-862f-eaa662209533.html"
+            },
+            {
+              "source": "Eunews",
+              "url": "https://www.eunews.it/2026/12/21/frontex-avvisto-i-migranti-poi-affogati-a-lampedusa-e-avviso-litalia-ma-i-soccorsi-sono-competenza-nazionale/"
+            }
+          ],
+          "published": "2026-12-21",
+          "tags": [
+            "Migranti",
+            "Lampedusa"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Al naufragio del 18 dicembre (almeno 19 morti) si risponde con accordi bilaterali. Domanda: perché manca ancora una politica europea condivisa su soccorso, ricollocamenti e canali legali?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Legge elettorale, primo rinvio alla Consulta dal tribunale di Torino",
+          "summary": "Il tribunale di Torino ha ammesso un ricorso contro lo Stabilicum su quattro punti: parità di genere, indicazione del candidato premier sulle liste, raccolta firme e premio di maggioranza. Il premio assegna 70 deputati e 35 senatori in più alla coalizione che supera il 42%.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/21/corte-costituzionale-stabilicum/",
+          "published": "2026-12-21",
+          "tags": [
+            "Legge elettorale",
+            "Consulta"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "A pochi mesi dal voto la Consulta potrebbe riscrivere le regole. Spunto: una legge elettorale con premio di maggioranza così ampio garantisce la rappresentanza dei cittadini?",
+            "refs": []
+          }
+        },
+        {
+          "title": "La manovra taglia le risorse alle regioni e il nodo idroelettrico divide il governo",
+          "summary": "Il Post ricostruisce come la legge di bilancio riduca i trasferimenti alle regioni. L'articolo 78 stanzia 800 milioni per gli impianti idroelettrici ma obbliga i concessionari a vendere gran parte dell'energia a prezzo ARERA per vent'anni, con meno compensazioni per i territori. Le regioni del Nord hanno chiesto di modificarlo il 2 dicembre.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/20/governo-legge-bilancio-meno-soldi-regioni/",
+          "published": "2026-12-20",
+          "tags": [
+            "Regioni",
+            "Energia"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Meno risorse ai territori e prezzi regolati sull'energia: spunto sul rapporto tra Stato e regioni e sul costo delle bollette per giovani e imprese.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Provinciali, il centrosinistra vince ad Ancona: 7 seggi su 12",
+          "summary": "Alle elezioni di secondo livello per il Consiglio provinciale di Ancona la lista di centrosinistra Unione Democratica ha ottenuto sette seggi contro cinque di La nostra Provincia. Hanno votato 510 tra sindaci e consiglieri (77% degli aventi diritto). A Macerata, invece, la maggioranza è di centrodestra.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/21/consiglio-provinciale-di-ancona-vittoria-del-centrosinistra_4cd09ce5-3498-4e92-bb5d-1f2f61794f17.html",
+          "published": "2026-12-21",
+          "tags": [
+            "Province",
+            "Elezioni"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Le province contano su viabilità, scuole ed edilizia scolastica ma i cittadini non le votano direttamente. Domanda: quale riforma delle province per un ente trasparente e capace di spendere?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ferrovia adriatica, Curti (Pd): «Tagliati 267,8 milioni» in manovra",
+          "summary": "Il deputato Pd Augusto Curti sostiene che un emendamento approvato in commissione toglie 267,8 milioni al potenziamento della ferrovia adriatica, riduce di 496 milioni il fondo per la mobilità sostenibile e aggiunge 635 milioni al Ponte sullo Stretto. L'articolo, riservato agli abbonati, segnala anche l'assenza della nuova linea dal piano industriale FS.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/alta_velocita_ma_dove_tagliati_267_8_milioni-9965357.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Ferrovie",
+            "Infrastrutture"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Priorità di spesa a confronto: Ponte sullo Stretto e dorsale adriatica. Domanda: quali opere servono davvero alla competitività delle Marche?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Frecciargento, tornano i vecchi orari: dal 1° febbraio 2027 partenza da Termini alle 17.10",
+          "summary": "Secondo il deputato FdI Antonio Baldelli, dal 1° febbraio 2027 il Frecciargento Roma-Marche avrà partenza da Termini alle 17.10 e una nuova fermata a Tiburtina, dopo che l'orario previsto anticipava di oltre un'ora e allungava i tempi fino a 70 minuti. Baldelli rivendica il risultato con Regione e interrogazione parlamentare.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/21/baldelli-fdi-frecciargento-vince-il-buon-senso-ripristinati-tempi-di-percorrenza-e-fascia-oraria/236543/",
+          "published": "2026-12-21",
+          "tags": [
+            "Trasporti",
+            "Pendolari"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Orari e collegamenti pesano su lavoratori e studenti. Spunto: servizi ferroviari decisi con i territori e non rattoppati dopo le proteste.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Regione Marche, 1,5 milioni per i primi minibond delle imprese",
+          "summary": "Con «Marche Minibond» la Regione stanzia 1,5 milioni per coprire i costi di emissione di obbligazioni da parte delle imprese, con contributi a fondo perduto fino a 80mila euro. Il contributo copre il 50% o il 70% delle spese ammissibili, a seconda del regime di aiuto.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/21/da-regione-marche-15-milioni-euro-per-sostenere-minibond-imprese-e-crescita_6685a53a-3ef1-4551-873d-c611765b3764.html",
+          "published": "2026-12-21",
+          "tags": [
+            "Imprese",
+            "Finanza"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Un canale alternativo al credito bancario per le Pmi. Domanda: bastano 1,5 milioni, e come si aiutano le imprese più piccole?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Automotive, fino a 3.500 imprese marchigiane potrebbero accedere ai Mini Contratti di sviluppo",
+          "summary": "Secondo Unioncamere, tra 3.000 e 3.500 imprese delle Marche (13-14mila addetti) possono beneficiare dei Mini Contratti di sviluppo del Mimit: 300 milioni a livello nazionale, agevolazioni fino al 75% per investimenti da 5 a 20 milioni.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/21/automotive-nelle-marche-fino-a-3-500-imprese-potenzialmente-interessate-ai-nuovi-incentivi-per-linnovazione/236376/",
+          "published": "2026-12-21",
+          "tags": [
+            "Automotive",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Dopo lo stallo europeo sulla CO2, gli incentivi nazionali sono utili solo se accompagnati da regole stabili.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fiume Misa, consegnato il cantiere della vasca di espansione a Ostra Vetere",
+          "summary": "Consegnati i lavori per la vasca di espansione di Pancaldo: 10 milioni, 29,5 ettari, 27 mesi di cantiere e capacità di trattenere fino a 446mila metri cubi d'acqua in una piena duecentennale. L'opera punta a ridurre il rischio dopo le alluvioni del 2014 e del settembre 2022.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/senigallia/attualita-fiume-misa-lavori-vasca-espansione-pancaldo-ostra-vetere-alluvione-2022-sicurezza-marche/",
+          "published": "2026-12-21",
+          "tags": [
+            "Alluvione",
+            "Sicurezza"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Dopo l'alluvione del 2022 la sicurezza idraulica è un test per la Regione. Domanda: tempi e manutenzione ordinaria sono all'altezza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Guardia di Finanza di Ancona: 16 milioni recuperati dall'evasione in un anno",
+          "summary": "Il comando provinciale ha illustrato il bilancio annuale: oltre 500 controlli, più di 16 milioni recuperati, 51 evasori totali e 67 lavoratori irregolari scoperti, sequestri eseguiti per 57 milioni.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/21/finanza-di-ancona-in-un-anno-recupero-di-16-milioni-di-euro-evasi_05c8a9ad-ebc5-4472-87a7-3cf66b44c85c.html",
+          "published": "2026-12-21",
+          "tags": [
+            "Fisco",
+            "Legalità"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Il contrasto all'evasione è anche questione di equità tra generazioni. Spunto: come far emergere il sommerso senza condoni?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Tassa di soggiorno, agli albergatori il 2% dell'imposta riscossa",
+          "summary": "Secondo il deputato FdI Antonio Baldelli, la manovra riconosce agli albergatori il 2% dell'imposta di soggiorno riscossa per conto dei Comuni, dopo il via libera della Commissione Bilancio della Camera.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-turismo-baldelli-fdi-albergatori-tassa-soggiorno/",
+          "published": "2026-12-21",
+          "tags": [
+            "Turismo",
+            "Fisco"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una norma che sposta risorse dai Comuni agli operatori. Domanda: quali effetti sui bilanci comunali, già penalizzati dai tagli?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
