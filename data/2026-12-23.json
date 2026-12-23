@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-23",
+  "label": "Mercoledì 23 dicembre 2026",
+  "intro": "La Camera approva la manovra (210 sì) e il campo largo litiga sull'Ucraina, mentre si ragiona su un voto anticipato in primavera. All'estero tensione tra Iran, Iraq e Kuwait e tregue natalizie in Ucraina; nelle Marche Castelli è confermato commissario al sisma fino al 2029 e a Tolentino nasce il comitato dei terremotati.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Drone su un'auto in Iraq, quattro morti; l'Iran colpisce una base in Kuwait",
+          "summary": "Un attacco con drone a un'auto in Iraq ha ucciso almeno quattro persone, tre delle quali iraniane secondo il console di Teheran a Bassora. Il gruppo armato Kataib Hezbollah lo attribuisce a Usa e Israele; Baghdad parla di violazione della sovranità. Poche ore dopo i Guardiani della rivoluzione hanno dichiarato di aver colpito il sistema Patriot della base kuwaitiana di Ali Al Salem, in risposta a un raid americano nella zona di Jask.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/22/attacco-con-drone-ad-auto-in-iraq-uccide-almeno-4-di-cui-tre-iraniani-iran-colpisce-base-i",
+          "published": "2026-12-22",
+          "tags": [
+            "Medio Oriente",
+            "Iran"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Il conflitto con l'Iran si allarga a Paesi terzi e a basi dove sono presenti forze occidentali. Domanda: che ruolo può avere l'Europa per evitare l'escalation, senza limitarsi a seguire Washington?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ucraina, tre tregue natalizie da 48 ore tra il 24 dicembre e l'8 gennaio",
+          "summary": "Mosca e Kiev si sono accordate, con la mediazione Usa, per sospendere le ostilità per tre periodi di 48 ore. Von der Leyen parla di speranza per l'avvio della pace, ricordando che la Russia continua a colpire le infrastrutture. Intanto la Commissione ha erogato quasi 10 miliardi di euro del prestito da 90 miliardi; il sostegno Ue complessivo è stimato in 266 miliardi dall'inizio della guerra.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/22/in-ucraina-un-cessate-il-fuoco-per-le-feste-natalizie-von-der-leyen-accende-la-speranza-per-lavvio-della-pace/",
+          "published": "2026-12-22",
+          "tags": [
+            "Ucraina",
+            "UE"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Una tregua breve non è la pace: conta che l'Europa sia al tavolo e non solo la cassa. Domanda: quali garanzie di sicurezza deve pretendere l'Ue prima di qualunque accordo?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Trump: se Hamas non si disarma, sosterremo un intervento di Israele",
+          "summary": "Dopo il primo incontro a Mar-a-Lago con il premier israeliano Gadi Eisenkot, Trump ha detto che appoggerebbe un'azione di Israele contro Hamas se il gruppo non si disarmerà entro tre mesi, ma che la decisione spetta a Eisenkot. Sull'Iran ha escluso un «piano immediato». Eisenkot vuole coordinare ogni iniziativa con Washington, a differenza del predecessore Netanyahu.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_bdc04baa-8a25-4bcd-b7e4-06eabcfbf551.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Medio Oriente",
+            "Usa"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Un ultimatum di tre mesi rimette in gioco la tenuta della tregua a Gaza. Domanda: l'Europa ha una proposta propria per il dopoguerra e il disarmo, o resta spettatrice?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Dazi cinesi sui latticini europei: la Commissione porta Pechino al WTO",
+          "summary": "Bruxelles ha chiesto consultazioni all'Organizzazione mondiale del commercio contro i dazi compensativi definitivi (tra 7,4 e 11,7%, per cinque anni) introdotti dalla Cina il 13 febbraio 2026 su formaggi e panna. Il commissario Hansen parla di misure infondate e ritorsive. Ora si apre una finestra di due mesi per cercare un'intesa.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/21/dazi-cinesi-sui-latticini-europei-la-commissione-europea-apre-una-disputa-al-wto/",
+          "published": "2026-12-21",
+          "tags": [
+            "Commercio",
+            "Agrifood"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "L'Ue difende i suoi produttori con le regole, non con i muri. Domanda: quanto pesa per l'export agroalimentare italiano, comprese le Marche, una guerra commerciale con la Cina?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Kallas chiede alla Cina di sostenere la sicurezza delle rotte nel Mar Nero",
+          "summary": "Nella telefonata con Wang Yi l'Alta rappresentante Ue ha sollecitato Pechino a concorrere a ripristinare la libertà di navigazione, minacciata dagli attacchi russi: secondo Kallas da ottobre sono state colpite oltre due dozzine di navi mercantili. Le parti hanno deciso di proseguire il dialogo, senza impegni concreti.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/22/kallas-cerca-il-sostegno-della-cina-per-garantire-la-sicurezza-delle-rotte-nel-mar-nero/",
+          "published": "2026-12-22",
+          "tags": [
+            "Mar Nero",
+            "Politica estera Ue"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "La sicurezza marittima tocca grano, energia e prezzi. Domanda: può l'Ue chiedere alla Cina di contare su Mosca senza riaprire il tema delle sue dipendenze commerciali?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, la Camera approva con 210 sì e 139 no: ora tocca al Senato",
+          "summary": "Dopo la fiducia del giorno precedente, la Camera ha dato il via libera finale alla legge di bilancio con 210 voti favorevoli e 139 contrari. Il testo passa ora al Senato per la lettura conclusiva.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_d0de886e-0a88-412b-b257-2c06a64f5ee2.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Manovra",
+            "Parlamento"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una manovra blindata dalla fiducia lascia poco spazio al confronto sul merito. Domanda: dove sono le misure per i giovani e per la crescita rispetto alle mance diffuse?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Voto anticipato in primavera: pesano election day e giudizio della Consulta",
+          "summary": "Nei palazzi si parla della data delle politiche: una finestra privilegiata è la seconda metà di aprile, con possibile accorpamento alle amministrative; circola anche il 30 maggio. Tutto dipende dai tempi della Corte costituzionale sulla legge elettorale, di cui si attende la pubblicazione dell'ordinanza di rinvio. Nel governo c'è timore di logoramento e dubbi sull'accorpamento.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/election-day-e-consulta-le-variabili-per-il-voto-anticipato-in-primavera_68ea1502-8577-4c04-9625-d3792d7d4237.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Elezioni",
+            "Legge elettorale"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Regole e date del voto restano incerte a pochi mesi dalle urne. Domanda: che legge elettorale serve per dare agli elettori moderati e riformisti una scelta reale?",
+            "refs": [
+              {
+                "label": "Calenda, intervista – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Campo largo, sul programma Ucraina +Europa minaccia di uscire",
+          "summary": "A poche ore dall'intesa sul programma, +Europa ha criticato la formula generica proposta da Pd e M5s sugli aiuti militari a Kiev, rinviata di fatto al confronto delle primarie: se vincesse Conte, ha avvertito, sarebbe fuori dalla coalizione. Si parla di primarie Conte-Schlein il 14 o il 28 febbraio.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Opposizioni",
+            "Ucraina"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Il nodo Ucraina resta irrisolto nel centrosinistra. Domanda: si può governare un Paese europeista con una coalizione divisa sul sostegno a Kiev? Calenda ha definito l'alleanza con Conte insostenibile per europeisti e progressisti.",
+            "refs": [
+              {
+                "label": "Calenda, intervista – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Il governo impugna la legge dell'Umbria sul fine vita",
+          "summary": "Il Consiglio dei ministri, su proposta di Calderoli, ha deciso di ricorrere alla Corte costituzionale contro la legge regionale umbra n. 14 del 29 ottobre 2026 sulla morte volontaria medicalmente assistita, per contrasto con gli articoli 2, 3, 32, 97 e 117 della Costituzione.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/cdm-il-governo-impugna-la-legge-dellumbria-sul-fine-vita_bee2b1e1-06a5-4115-9886-1381ab445e15.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Fine vita",
+            "Regioni"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Il conflitto tra Stato e Regioni sul fine vita nasce dall'assenza di una legge nazionale. Domanda: spetta al Parlamento colmare il vuoto invece di lasciarlo alla Consulta?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ex Ilva, il Cdm approva il piano di investimenti per il rilancio industriale di Taranto",
+          "summary": "Su proposta del ministro Urso il Consiglio dei ministri ha varato un piano per riconversione e diversificazione produttiva di Taranto e provincia, che unisce tutela dell'occupazione, decarbonizzazione e attrazione di nuovi investimenti. Il piano non si sovrappone alla procedura di trasferimento del compendio siderurgico e prevede la ricognizione di aree ex Ilva, portuali e demaniali per nuovi insediamenti.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Industria",
+            "Taranto"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Il futuro dell'ex Ilva si decide da anni tra annunci e rinvii. Domanda: quali tempi e quali risorse certe, e chi controlla che il piano non resti sulla carta?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Sisma, Castelli confermato commissario fino al 2029",
+          "summary": "Il Consiglio dei ministri ha prorogato fino al 31 dicembre 2029 l'incarico del senatore Guido Castelli come commissario alla ricostruzione, con il passaggio dallo stato di emergenza allo stato di ricostruzione previsto dal decreto 144 del 2026. Per il Corriere Adriatico è un segnale di fiducia dopo le polemiche seguite all'inchiesta sul sisma.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_ricostruzione_guido_castelli_confermato_commissario_meloni_tre_anni-9967382.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Ricostruzione",
+            "Sisma"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Tre anni di proroga danno continuità ma non bastano senza controlli. Domanda: quali garanzie di trasparenza su appalti e subappalti dopo l'inchiesta?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Inchiesta sisma, a Tolentino nasce il comitato «Di nuovo a casa»",
+          "summary": "Dopo lo stop ai cantieri seguito all'inchiesta e all'interdittiva antimafia alla Crucianelli Restedile, abitanti di Tolentino si sono riuniti in comitato, con una ventina di adesioni. Quasi 200 cantieri del centro storico affidati all'impresa e ai subappaltatori sono fermi. Tra le ipotesi, far subentrare altre imprese.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/22/inchiesta-sisma-nasce-il-comitato-di-nuovo-a-casa_00a0fdc4-448a-4f17-ba7d-2d89bac09047.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Sisma",
+            "Tolentino"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Dietro l'inchiesta ci sono famiglie ancora fuori casa. Domanda: come garantire legalità e tempi, evitando che a pagare siano i terremotati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cesetti presenta emendamenti sul ruolo del Capo di Gabinetto della Regione",
+          "summary": "Il consigliere Pd Fabrizio Cesetti proporrà in Legge di stabilità 2027 di eliminare la facoltà del Capo di Gabinetto di avvalersi di dirigenti e personale, di vietargli funzioni di indirizzo politico-amministrativo e di far nominare la figura dalla Giunta anziché dal presidente. L'iniziativa nasce dall'inchiesta che coinvolge l'ex Capo di Gabinetto Fabio Pistarelli, in carcere; le accuse non sono accertate.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/22/emendamenti-di-cesetti-sul-ruolo-del-capo-di-gabinetto-il-caso-pistarelli-dimostra-che-acquaroli-ha-perso-il-controllo-politico-istituzionale-della-regione-ora-si-cambi/237416/",
+          "published": "2026-12-22",
+          "tags": [
+            "Regione",
+            "Legalità"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "I poteri di una figura di staff incidono sull'amministrazione. Domanda: quali regole rendono più trasparente e verificabile il rapporto tra politica e dirigenza regionale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rsa, solo il 34,7% dei fondi regionali assegnato: 90 famiglie senza voucher",
+          "summary": "Dei 5,8 milioni disponibili nel 2026 per aiutare le famiglie con le rette di Rsa e case protette ne sono stati assegnati poco più di 2. Il bando con fondi europei (3,8 milioni) ha avuto solo 23 domande, da 12 Ambiti su 23, mentre l'altro si è esaurito. Il contributo è di 250 euro al mese, fino a 3mila l'anno.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_rette_rsa_fondi_regionali_milioni_inutilizzati_famiglie_senza_voucher-9967319.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Sanità",
+            "Welfare"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Fondi inutilizzati da una parte e famiglie escluse dall'altra segnalano un problema di accesso. Domanda: come semplificare i bandi e riallocare le risorse non spese?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Lavoro precario, le Marche in testa per intermittente e somministrazione",
+          "summary": "Secondo i dati Inps elaborati da Ires Cgil, nei primi nove mesi del 2026 le assunzioni sono state 171.603, stabili sul 2025. Solo il 9,9% è a tempo indeterminato, il 37% a termine e il 21,5% intermittente; il lavoro in somministrazione cresce dell'8,3%. La Cgil chiede di rinnovare la legge regionale sul lavoro, vecchia di oltre vent'anni.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/22/precari-marche-regione-del-lavoro-usa-e-getta-fontana-cgil-regione-rinnovi-subito-legge-sul-lavoro/237300/",
+          "published": "2026-12-22",
+          "tags": [
+            "Lavoro",
+            "Precarietà"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "I contratti instabili colpiscono soprattutto i giovani. Domanda: come puntare su salari e stabilità, senza irrigidire il mercato del lavoro?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Galleria di Trisungo, via libera alla variante ma manca la firma Anas: prorogata la Cigo",
+          "summary": "Ok definitivo alla variante per la galleria di Arquata del Tronto, ma il cantiere resta fermo perché Anas non ha firmato l'ordine di servizio. Sindacati e impresa Salc hanno concordato la proroga della cassa integrazione fino al 28 febbraio 2027 per 35 operai e 5 impiegati, che cesserà alla ripresa dei lavori.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/22/via-alla-variante-per-galleria-di-trisungo-ma-manca-firma-anas-prorogata_50ba2738-7d5b-4d2a-9147-aad1d641c0c4.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Infrastrutture",
+            "Lavoro"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Un atto burocratico blocca un'opera e paga chi lavora. Domanda: quali tempi certi per le firme che sbloccano i cantieri dell'entroterra?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Torrette, parte il bollettino giornaliero del Pronto soccorso: 168 accessi in un giorno",
+          "summary": "L'Azienda ospedaliero universitaria delle Marche ha avviato la pubblicazione quotidiana dei dati del pronto soccorso di Torrette, per trasparenza. Nel primo bollettino: 168 accessi, un codice rosso, 33 arancioni, 87 tra verdi e bianchi, 131 dimessi e 21 ricoverati.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/22/pronto-soccorso-di-torrette-in-un-giorno-168-accessi-tra-cui-cui-21-ricoverati_560889f2-e8b5-4ef1-ab75-d18e72998d37.html",
+          "published": "2026-12-22",
+          "tags": [
+            "Sanità",
+            "Pronto soccorso"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Dati pubblici ogni giorno sono un passo verso la trasparenza. Domanda: i numeri porteranno a interventi su personale e attese, o resteranno solo statistica?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Edilizia artigiana, rinnovato il contratto regionale: più salario e Bonus Energia da 500 euro",
+          "summary": "Rinnovato il contratto regionale dell'edilizia artigiana: adeguamenti dell'EVR e delle indennità di mensa, trasporto e trasferta, più un Bonus Energia da 500 euro. Attraverso la Cassa Edile e la scuola di formazione transitano oltre 1.500 imprese e 8.000 lavoratori. Soddisfatti Fillea Cgil, Filca Cisl e Feneal Uil.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ancona/attualita-economia-edilizia-artigiana-marche-accordo-salario-tutele-bonus-energia/",
+          "published": "2026-12-22",
+          "tags": [
+            "Lavoro",
+            "Edilizia"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Un rinnovo con aumenti concreti è una buona notizia per il comparto. Domanda: come sostenere salari e produttività insieme nel settore che guida la ricostruzione?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
