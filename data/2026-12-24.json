@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-24",
+  "label": "Giovedì 24 dicembre 2026",
+  "intro": "Nel Golfo si moltiplicano gli incidenti tra Hormuz e Riad, mentre Mosca bombarda Kyiv poco prima della tregua di Natale. In Italia Tajani chiama Azione a scegliere campo, parte il dibattito sulle primarie del centrosinistra e il Decreto Bollette diventa legge; nelle Marche il bilancio regionale approda in aula il 28 dicembre.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Hormuz, i Pasdaran: tre petroliere esplodono su mine. Usa e Regno Unito non commentano",
+          "summary": "I Guardiani della rivoluzione iraniani sostengono che tre petroliere siano esplose su mine nello Stretto di Hormuz mentre seguivano rotte \"false e illegali\", nonostante la copertura aerea americana. Dicono anche di aver abbattuto un altro drone Usa, il tredicesimo. Comando centrale Usa e centro britannico UKMTO non hanno commentato e non ci sono conferme indipendenti.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/23/irgc-tre-petroliere-esplodono-su-mine-nello-stretto-di-hormuz",
+          "published": "2026-12-23",
+          "tags": [
+            "Hormuz",
+            "Iran"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Se la rotta energetica più sensibile del mondo resta in bilico, a pagare sono anche le bollette italiane. Domanda: l'Europa ha una strategia comune per proteggere il commercio marittimo e ridurre la dipendenza dagli shock del Golfo?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Houthi rivendicano tre attacchi a Riad, mentre Washington approva un accordo da 12 miliardi per la difesa saudita",
+          "summary": "Gli Houthi dicono di aver colpito una centrale elettrica, una torre di distillazione e una raffineria di Riad; la coalizione a guida saudita parla solo dell'intercettazione di un missile. Intanto il Dipartimento di Stato Usa ha dato il via libera a una possibile vendita da 12 miliardi di dollari di satelliti d'allerta e sistemi di comunicazione sicuri all'Arabia Saudita: non c'è ancora un contratto definitivo.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/23/via-libera-da-usa-ad-accordo-con-riad-da-12-miliardi-per-sistema-anti-missili-riprendono-a",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html"
+            }
+          ],
+          "published": "2026-12-23",
+          "tags": [
+            "Golfo",
+            "Difesa"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Il conflitto regionale si allarga e si riarma, mentre l'Europa sta a guardare. Domanda: quale ruolo diplomatico e di sicurezza può rivendicare l'Unione nel Golfo, oltre a seguire le scelte di Washington?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Kyiv, attacco russo poche ore prima della tregua di Natale: almeno sei morti, colpita la Croce Rossa",
+          "summary": "Un bombardamento russo ha ucciso almeno sei persone e colpito la sede della Croce Rossa; a Zaporizhzhia tra le vittime ci sono una donna e le sue due figlie. Gli attacchi alla rete energetica lasciano oltre 330mila persone senza elettricità. L'attacco è avvenuto poco prima del primo di tre cessate il fuoco di 48 ore; il Cremlino avverte che ogni violazione avrà una risposta \"massiccia e immediata\", mentre i negoziati restano in stallo.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/video/2026/12/23/kyiv-attacco-russo-uccide-almeno-sei-persone-e-colpisce-sede-della-croce-rossa",
+          "published": "2026-12-23",
+          "tags": [
+            "Ucraina",
+            "Guerra"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Le tregue natalizie non cambiano il quadro: Mosca continua a colpire civili ed energia. Un contenuto può ricordare che la pace passa dal sostegno a Kyiv, non dalle formule ambigue.",
+            "refs": [
+              {
+                "label": "Richetti (Azione), intervista – Il Foglio, 22/12/2026",
+                "url": "https://www.ilfoglio.it/politica/2026/12/22/news/richetti-piu-europa-venga-con-noi-il-campo-largo-sullucraina-balbetta--417496"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Ungheria, la Ue versa oltre 9 miliardi dal Fondo di ripresa. Trattenuta la quota su un traguardo fiscale",
+          "summary": "La Commissione europea ha erogato a Budapest oltre 9 miliardi, a saldo dell'ultima richiesta di pagamento: il totale versato arriva quasi al 100% del massimale assegnato. Bruxelles ha riconosciuto 126 traguardi su 127 raggiunti; sul requisito fiscale, solo parzialmente rispettato, ha trattenuto la quota corrispondente. L'Ungheria ha due mesi per presentare osservazioni e la somma potrebbe essere versata in seguito.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/23/unione-europea-versa-allungheria-oltre-9-miliardi-dal-fondo-di-ripresa-dopo-obiettivi-ragg",
+          "published": "2026-12-23",
+          "tags": [
+            "Ue",
+            "Fondi"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il caso ungherese mostra il nodo del rapporto tra fondi europei e rispetto delle regole. Domanda: come garantire che i soldi comuni premino riforme vere e non solo il rispetto formale dei traguardi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Entry/Exit, Bruxelles richiama Italia, Francia e Grecia: \"Il tempo dei ritardi è finito\"",
+          "summary": "Il commissario alla Migrazione Magnus Brunner ha chiesto ai tre Paesi, in ritardo sull'attuazione del sistema europeo di ingressi/uscite alle frontiere esterne, un piano chiaro con tempi precisi e miglioramenti rapidi, per evitare code negli scali durante le vacanze. Il portavoce della Commissione ha spiegato che quasi tutti i valichi sono pronti per il periodo natalizio.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/22/lue-richiama-italia-francia-e-grecia-sullattuazione-del-sistema-entry-exit-brunner-il-tempo-dei-ritardi-e-finito/",
+          "published": "2026-12-22",
+          "tags": [
+            "Frontiere",
+            "Ue"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Un'Europa credibile sulle frontiere è anche un'Europa che applica le sue stesse regole. Domanda: l'Italia può chiedere più Ue sulla migrazione se poi è tra i Paesi in ritardo sull'attuazione?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Tajani: \"Azione deve dire se vuole entrare nel centrodestra\"",
+          "summary": "Il ministro degli Esteri, a Sky, ha risposto alle voci di avvicinamento di Azione al centrodestra: chi vuole entrare deve accettarne il programma, il centro della coalizione è Forza Italia. Ha aggiunto che Azione \"va con Gualtieri a Roma, con Calabresi a Milano\". Nella stessa intervista ha giudicato scritta male la norma in manovra sul divieto di conti correnti cointestati.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/tajani-azione-deve-dire-se-vuole-entrare-nel-centrodestra_e2cb7d47-7372-4f2c-b0d7-9054cf2dd604.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Azione",
+            "Alleanze"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Domanda per un contenuto: Azione può restare autonoma e riformista senza farsi tirare da nessun polo? Tema da trattare con cautela finché non c'è una risposta ufficiale del partito.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Primarie del centrosinistra, si apre la partita: Schlein \"pronta a vincere\", Conte punta sul candidato più competitivo",
+          "summary": "Chiuso il capitolo del programma, il campo largo affronta le primarie per scegliere il candidato premier. Si dicono pronti anche i centristi Ruffini (Più Uno) e Onorato (Progetto Civico), ma pesano le regole: turni, gazebo o voto online, contributo. Conte vuole il \"più competitivo per mandare a casa Meloni\"; il cantiere si apre dopo le feste.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Campo largo",
+            "Primarie"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Il leader del centrosinistra si sceglie ancora senza aver chiarito le divergenze di fondo. Per Calenda l'intesa sul programma è una resa a Conte: un punto da usare per rivendicare un centro europeista netto.",
+            "refs": [
+              {
+                "label": "Calenda a Montecitorio sull'accordo del campo largo – Agenzia Vista su Quotidiano.net, 22/12/2026",
+                "url": "https://www.quotidiano.net/video/in-vista/calenda-sullaccordo-del-campo-largo-cosa-auguro-loro-di-perdere-e-una-capitolazione-a-conte-jjq1oqkw"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Decreto Bollette è legge: tetto di 59,8 euro/MWh al gas per l'elettricità dal 1° gennaio",
+          "summary": "La Camera ha approvato in via definitiva il Decreto Bollette bis. Per 18 mesi dal 1° gennaio 2027 il prezzo del gas per produrre elettricità sarà limitato a 59,8 euro al megawattora (oggi al Psv 70,46). Beneficiano le tariffe variabili, non le fisse; la differenza è rimborsata ai produttori con un onere in bolletta, inferiore al calo del prezzo all'ingrosso. Resta da vedere quanto risparmieranno davvero famiglie e imprese.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/il-decreto-bollette-e-legge-price-cap-al-gas-per-la-produzione-elettrica_11c0b634-e0df-4ef5-92a2-08c519c74f6e.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Energia",
+            "Bollette"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Un tetto al prezzo non è una politica energetica. Domanda: quanto pesa davvero sulle bollette dei giovani e delle imprese, e quali investimenti strutturali (rinnovabili, nucleare, reti) mancano?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Milleproroghe, prorogati fino a fine 2027 i contratti a termine fino a 24 mesi con causale individuale",
+          "summary": "Una nuova bozza del Milleproroghe estende di un anno la possibilità, nel settore privato, di stipulare contratti a tempo determinato oltre i 12 e fino ai 24 mesi con una causale concordata tra datore e lavoratore. La scadenza passa al 31 dicembre 2027; resta la possibilità prevista dai contratti collettivi.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/contratti-a-termine-fino-a-24-mesi-con-causale-individuale-arriva-la-proroga_71fcdb14-ada7-40e3-965d-87b84703721a.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Lavoro",
+            "Contratti"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Un altro rinvio sulla flessibilità dei contratti a tempo: i giovani restano i primi a pagare la precarietà. Domanda: perché si prorogano le norme invece di scrivere una riforma stabile del lavoro?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Prima legge sui caregiver: contributo fino a 400 euro al mese, l'opposizione vota contro",
+          "summary": "Il Senato ha approvato con 86 sì e 53 no (tutta l'opposizione, Azione compresa) la prima legge che riconosce i caregiver familiari. Prevede fino a 400 euro mensili esentasse per chi convive con il familiare e lo assiste circa 13 ore al giorno, con Isee fino a 25mila euro. La ministra Locatelli parla di svolta con 330 milioni; per il M5S le risorse sono troppo scarse.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Welfare",
+            "Caregiver"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Un riconoscimento atteso da anni, ma con requisiti molto stretti. Azione ha votato contro: la domanda è come tutelare davvero chi assiste a casa senza ridurre tutto a un contributo selettivo.",
+            "refs": [
+              {
+                "label": "Voto contrario di Azione al Senato – ANSA, 23/12/2026",
+                "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Bilancio regionale 2027-2029, le opposizioni lo bocciano: \"Tagli su sanità, cultura e nidi\"",
+          "summary": "I gruppi di minoranza (Pd, M5S, Avs, Progetto Marche, Lista Ricci) definiscono la manovra insufficiente e chiusa al confronto. La capogruppo Pd Valeria Mancinelli denuncia il calo in termini reali delle risorse per la sanità e l'assenza di una regia regionale forte. Il testo arriva in aula il 28 dicembre.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/23/le-opposizioni-bocciano-il-bilancio-regionale-tagli-su-sanit-cultura-e-nidi/238056/",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/23/discussione-sul-bilancio-regionale-seduta-del-consiglio-il-28-dicembre_bc0426ce-84d3-4c4f-9c1e-3e49cf90900b.html"
+            }
+          ],
+          "published": "2026-12-23",
+          "tags": [
+            "Bilancio",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "I conti della Regione sono il banco di prova delle priorità: sanità, giovani, servizi. Domanda: dove mettere le risorse perché le Marche trattengano i ragazzi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Consiglio regionale il 28 dicembre: in aula anche due commissioni d'inchiesta sulla ricostruzione post-sisma",
+          "summary": "Lunedì 28 dicembre (con eventuale prosecuzione il 29) il Consiglio esamina Defr, legge di stabilità e bilancio. All'ordine del giorno, su proposta dell'Ufficio di Presidenza, due commissioni d'inchiesta: una sui rapporti tra struttura commissariale, Regione e appalti, l'altra sulla penetrazione della criminalità organizzata nei cantieri attenzionati dalla Procura di Ancona.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/23/discussione-sul-bilancio-regionale-seduta-del-consiglio-il-28-dicembre_bc0426ce-84d3-4c4f-9c1e-3e49cf90900b.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Sisma",
+            "Legalità"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "La trasparenza sulla ricostruzione è una questione di legalità e di fiducia. Domanda: le commissioni avranno poteri e tempi per produrre risultati, o resteranno un gesto politico?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Bando cultura della Regione, il Pd: su 105 proposte solo 14 finanziate con 452mila euro",
+          "summary": "Il Pd Marche attacca la graduatoria per premi, rassegne e festival: bando pubblicato il 30 luglio, graduatoria approvata il 4 dicembre, risorse 2026 assegnate a dicembre. Su oltre 100 richieste, 14 ottengono fondi (452.197,76 euro). La replica della Regione non è nelle fonti lette.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/23/pd-marche-il-bando-cultura-della-regione-uccide-un-intero-settore_91bd7179-419c-4452-aa38-3958e148aba2.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Cultura",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Eventi e festival tengono vivi i borghi e offrono lavoro ai giovani. Domanda: quali regole su tempi e criteri darebbero certezza agli operatori?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cipess, 71,4 milioni alla Pedemontana Nord delle Marche (Serra Sant'Abbondio-Pergola-Fossombrone)",
+          "summary": "La sottosegretaria al Mef Lucia Albano (FdI) annuncia che nel riparto Cipess del 22 dicembre, su 1,6 miliardi totali, 71,4 milioni vanno al tratto Serra Sant'Abbondio-Pergola-Fossombrone: circa un terzo dei 213,2 milioni per dieci nuove opere. Albano parla di sinergia tra governo e Regione Acquaroli.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/23/albano-oltre-70-milioni-per-la-pedemontana-del-nord-delle-marche_703931d6-31ac-4d09-9949-07b1c530a025.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Infrastrutture",
+            "Pedemontana"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Un'opera attesa per i collegamenti con l'entroterra. Domanda: cantieri, tempi e controlli saranno all'altezza dei fondi annunciati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sisma 2016, contributo aggiuntivo esteso alle pratiche \"plafonate\" non chiuse entro il 2026",
+          "summary": "La Cabina di coordinamento del 23 dicembre amplia l'ordinanza 273: dal 1° gennaio 2027 il contributo aggiuntivo potrà essere chiesto anche per le pratiche plafonate (istanze del 30 marzo-31 dicembre 2024) i cui lavori non finiscono entro il 31 dicembre 2026, entro l'importo prenotato e al netto delle spese già coperte dal Superbonus. Il commissario Castelli parla di risposta alle difficoltà dei cittadini.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/23/sisma-2016-ampliato-laccesso-al-contributo-aggiuntivo-per-le-pratiche-plafonate/238041/",
+          "published": "2026-12-23",
+          "tags": [
+            "Sisma",
+            "Ricostruzione"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Dopo dieci anni di ritardi, ogni scadenza che salta pesa su famiglie e imprese. Domanda: servono proroghe continue o una semplificazione che faccia finire i cantieri?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cna Fita: nuovi divieti ai Tir nel 2027, Marche a rischio paralisi con i cantieri sull'A14",
+          "summary": "La Cna Fita Marche teme la bozza di calendario 2027 del Mit con ulteriori limiti alla circolazione dei mezzi pesanti, anche in fasce a basso traffico. Dice che sull'A14 meridionale cantieri e code già creano ritardi e costi. Per Riccardo Battisti servono misure basate sui flussi reali, non divieti indiscriminati.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/23/cna-tir-e-nuovi-divieti-nei-trasporti-marche-a-rischio-paralisi-nel-2027/238114/",
+          "published": "2026-12-23",
+          "tags": [
+            "Trasporti",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Logistica e infrastrutture sono competitività. Domanda: come conciliare sicurezza stradale e autotrasporto senza penalizzare le imprese marchigiane?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sabelli, per la prima volta in provincia di Ascoli i lavoratori somministrati nella contrattazione integrativa",
+          "summary": "Alla Sabelli Spa è stato firmato un addendum al contratto integrativo 2026-2029 con Rsu e sindacati: i somministrati hanno un confronto dedicato su relazioni sindacali, formazione e sviluppo professionale. Per Nidil Cgil è un passo per riconoscere diritti a chi spesso è escluso dai tavoli aziendali.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/23/svolta-storica-a-sabelli-accordo-integrativo-per-lavoratori-somministrati_aa8c141d-6c4e-4220-8661-f015612345bc.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Lavoro",
+            "Contratti"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Chi lavora in somministrazione è spesso giovane. Domanda: la contrattazione di secondo livello può essere una strada per ridurre la precarietà senza ingessare le imprese?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cisl Marche e Fondazione Symbola: alleanza per ripopolare le aree interne a partire dal lavoro",
+          "summary": "La Cisl Marche entra come socio in Symbola e lancia un programma comune per le zone interne. Il segretario Marco Ferracuti chiede più welfare (scuole, sanità, trasporti) e un territorio economicamente appetibile per i giovani. Symbola indica come modello NexAppennino, piano complementare al Pnrr da 1,78 miliardi per i Comuni dei sismi 2009 e 2016.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/23/ripopolamento-aree-interne-alleanza-tra-cisl-marche-e-fondazione-symbola_2b354fc9-eca8-4594-970d-73e2b281f9c7.html",
+          "published": "2026-12-23",
+          "tags": [
+            "Aree interne",
+            "Giovani"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "L'entroterra si salva se i giovani trovano lavoro e servizi. Domanda: quali incentivi concreti (casa, connessioni, fisco) servono perché restino o tornino?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
