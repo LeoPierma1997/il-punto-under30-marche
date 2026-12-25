@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-25",
+  "label": "Venerdì 25 dicembre 2026",
+  "intro": "Dopo la telefonata di Trump a Putin e Zelensky resta aperta la tenuta della tregua di Natale, mentre Usa e Cina prorogano la tregua commerciale fino a luglio 2027. In Italia il governo prepara il decreto per prorogare le armi all'Ucraina e il centrosinistra discute di patrimoniale; nelle Marche, dopo la conferma di Castelli, si moltiplicano reazioni e polemiche sulla ricostruzione.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Trump: ho parlato con Putin e Zelensky, speriamo che la tregua regga",
+          "summary": "Alla vigilia di Natale Trump ha detto di aver sentito sia il presidente ucraino sia quello russo e di considerare \"un'ottima cosa\" il cessate il fuoco in corso. Ha aggiunto che ne sono previsti altri due e che la tregua potrebbe essere violata. L'annuncio arriva dopo l'attacco russo su Kyiv di poche ore prima dello stop.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_4d620401-7e5c-4ba4-aaf8-46ccdfc9332e.html",
+          "published": "2026-12-25",
+          "tags": [
+            "Ucraina",
+            "Tregua"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Una tregua di pochi giorni non è una pace, e la trattativa si gioca ancora tra Washington e Mosca. Domanda: quale ruolo concreto può avere l'Europa al tavolo, oltre a pagare e armare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Usa e Cina prorogano la tregua commerciale fino a luglio 2027",
+          "summary": "Washington e Pechino estendono l'intesa raggiunta a Busan nell'ottobre 2025, che sarebbe scaduta il 10 gennaio 2027, dopo l'incontro Trump-Xi al G20 in Florida. I dazi in vigore restano invariati e gli Usa si aspettano che la Cina continui a fornire terre rare. Le dispute sull'export di tecnologia, a partire dai chip, restano un rischio per l'accordo.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/24/usa-e-cina-prorogano-la-tregua-commerciale-fino-a-luglio-2027-nonostante-le-tensioni-sui-c",
+          "published": "2026-12-24",
+          "tags": [
+            "Dazi",
+            "Usa-Cina"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Le due superpotenze si accordano tra loro su dazi e materie prime critiche, l'Europa subisce gli effetti. Domanda: l'UE ha una strategia sulle terre rare e sui chip o resta spettatrice?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, Trump: \"Non deve avere armi che minaccino gli Usa\"",
+          "summary": "Da Mar-a-Lago Trump ha definito Cuba \"una nazione fallita\" e ha detto di non volere sull'isola armi o presenze militari che rappresentino una minaccia, anche minima. Ha spiegato che Rubio ha avuto molti contatti con L'Avana e, interrogato su un cambio di regime, ha risposto \"staremo a vedere\", citando il controllo americano della situazione in Venezuela.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/25/trump-cuba-non-deve-avere-armi-nulla-che-possa-minacciare_3b2db7ac-aa42-45a1-9532-e8a1710f9a9c.html",
+          "published": "2026-12-25",
+          "tags": [
+            "Cuba",
+            "Usa"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Dopo il Venezuela, Washington sembra indicare Cuba come prossimo dossier. Domanda: come si posiziona un'Europa che difende il diritto internazionale quando l'alleato più forte ragiona per sfere d'influenza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Araghchi a Euronews: \"Le sanzioni non ci costringeranno ad arrenderci\"",
+          "summary": "In un'intervista a Tashkent il ministro degli Esteri iraniano sostiene che gli Usa, persa la fiducia in una soluzione militare, siano tornati a sanzioni e pressione economica, una politica che definisce fallita in 47 anni. Per Araghchi l'Iran, con i suoi molti confini, non può essere messo sotto blocco. Sono dichiarazioni di una parte in causa.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/24/araghchi-a-euronews-pressioni-usa-e-sanzioni-non-ci-faranno-arrendere",
+          "published": "2026-12-24",
+          "tags": [
+            "Iran",
+            "Sanzioni"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Mentre a Hormuz si moltiplicano gli incidenti, Teheran rilancia la linea della resistenza. Domanda: esiste un canale europeo credibile con l'Iran, o l'UE si limita a seguire le scelte americane?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Yemen, violenti scontri a Taiz tra Houthi e coalizione saudita: bilanci di parte",
+          "summary": "Il governo yemenita parla di \"violenti scontri\" nel governatorato di Taiz e sostiene che almeno 325 combattenti Houthi siano stati uccisi e oltre 570 feriti. Secondo un funzionario locale, gli attacchi Houthi hanno ucciso un civile e ferito 16 persone, tra cui quattro bambini. La coalizione a guida saudita dice di aver colpito rifornimenti e concentramenti di truppe. Le cifre sono di parte e non verificate in modo indipendente.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_c9a5f591-a80d-4a90-93b1-6e8e4c96d2e9.html",
+          "published": "2026-12-25",
+          "tags": [
+            "Yemen",
+            "Golfo"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Il fronte yemenita si riaccende mentre il Golfo è già in tensione. Domanda: quanto pesa sull'Europa un conflitto regionale che minaccia rotte commerciali ed energia?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Cdm il 29 dicembre: atteso il decreto per prorogare al 2027 l'invio di armi all'Ucraina",
+          "summary": "Il Consiglio dei ministri è convocato per martedì 29 dicembre alle 11:30. All'ordine del giorno è atteso il decreto-legge cornice che proroga al 2027 l'autorizzazione all'invio di armi a Kyiv, in scadenza a fine anno.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html",
+          "published": "2026-12-24",
+          "tags": [
+            "Ucraina",
+            "Governo"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "La proroga degli aiuti militari mette alla prova anche l'opposizione, divisa sul tema. Domanda: chi vuole governare l'Italia può permettersi ambiguità sul sostegno a Kyiv?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Patrimoniale del Campo largo: come funzionerebbe e perché è controversa",
+          "summary": "La proposta prevede un \"contributo minimo integrativo\" sui patrimoni oltre 30 milioni: 1,5% tra 30 e 100 milioni, 2% oltre, con integrazione solo se non si è già pagato almeno altrettanto di imposte. Resta da chiarire cosa conti come patrimonio: escluso il capitale produttivo d'impresa e, secondo Misiani (Pd), le partecipazioni di controllo. Il Post segnala difficoltà applicative e rischio di fuga di capitali.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/23/patrimoniale-campo-largo-come-funziona/",
+          "published": "2026-12-23",
+          "tags": [
+            "Fisco",
+            "Campo largo"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Calenda ha definito l'intesa sul programma del centrosinistra una \"capitolazione a Conte\": un punto di partenza per chiedere quanto sia credibile una patrimoniale piena di esclusioni, mentre il vero problema resta il carico fiscale su chi lavora.",
+            "refs": [
+              {
+                "label": "Calenda a Montecitorio sull'accordo del centrosinistra – Agenzia Vista su Quotidiano.net, 22 dicembre 2026",
+                "url": "https://www.quotidiano.net/video/in-vista/calenda-sullaccordo-del-campo-largo-cosa-auguro-loro-di-perdere-e-una-capitolazione-a-conte-jjq1oqkw"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Stipendi dei magistrati: il Milleproroghe rinvia gli arretrati a fine 2027",
+          "summary": "Quasi un miliardo (circa 727 milioni di arretrati e 252 di aumenti) è già nella legge di bilancio, ma il pagamento slitta a dicembre 2027, dopo le elezioni politiche. Il Consiglio di Stato aveva fissato al 31 gennaio il termine per il decreto che Meloni non ha firmato. Il Post parla di motivazioni solo politiche nello scontro del governo con la magistratura.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/23/governo-rinvio-pagamento-arretrati-stipendi-magistrati-milleproroghe/",
+          "published": "2026-12-23",
+          "tags": [
+            "Giustizia",
+            "Conti pubblici"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Rinviare un debito riconosciuto da una sentenza sposta il costo sul prossimo governo. Domanda: è rispettoso dello stato di diritto condizionare l'esecuzione di una decisione del Consiglio di Stato al calendario elettorale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Stellantis, Urso incontra Cappellano: impegno a ricollocare i precari di Mirafiori",
+          "summary": "Il ministro delle Imprese ha chiesto a Stellantis una soluzione per i lavoratori temporanei di Mirafiori il cui contratto non è stato rinnovato; il gruppo si è impegnato a ricollocarli rapidamente con istituzioni e agenzie per il lavoro. Nuovo incontro prima del 22 gennaio, sul Piano Italia. Il Mimit chiede un accordo europeo a gennaio su neutralità tecnologica e perimetro del \"Made in Europe\".",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html",
+          "published": "2026-12-24",
+          "tags": [
+            "Automotive",
+            "Lavoro"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Il lavoro precario paga per primo le crisi dell'auto. Domanda: oltre agli incontri, quale politica industriale europea può dare ai giovani lavoratori del settore un futuro stabile?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Meloni in Bosnia dai militari italiani: \"La pace si difende anche con la forza\"",
+          "summary": "Nella visita al contingente italiano di Camp Butmir (missione Ue EUFOR Althea e comando Nato a Sarajevo), Meloni ha detto che la pace ha un costo e che allo Stato spetta garantire ai militari sostegno e risorse. Ha ricordato che l'Italia è protagonista della pace in Bosnia da oltre trent'anni.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
+          "published": "2026-12-24",
+          "tags": [
+            "Difesa",
+            "Governo"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Le missioni europee nei Balcani mostrano cosa significa sicurezza condivisa. Domanda: l'Italia è pronta a sostenere una difesa comune europea con la stessa convinzione con cui celebra i suoi militari all'estero?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Castelli confermato commissario al sisma: i sindaci applaudono, la sinistra attacca per l'inchiesta",
+          "summary": "Dopo la conferma di Castelli fino al 2029, i sindaci di 31 Comuni del cratere parlano di continuità e di cantieri che ripartono. Putzu (FdI) respinge le critiche: secondo lui né il commissario né i dipendenti della struttura risultano indagati nell'inchiesta su corruzione e infiltrazioni mafiose nei cantieri, accuse ancora da accertare. Rifondazione Comunista chiede invece una \"figura di garanzia\".",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/24/sindaci-di-31-comuni-del-cratere-conferma-castelli-garantisce-continuita_81e7e90d-54a1-43d7-b293-643683e3ad2a.html",
+          "also": [
+            {
+              "source": "ANSA Marche (Putzu, FdI)",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/24/putzu-fdi-conferma-di-castelli-e-scelta-di-competenza-e-continuita_554a253b-eb2b-4f47-856e-5b3b6693dfa2.html"
+            },
+            {
+              "source": "Vivere Marche (Rifondazione)",
+              "url": "https://www.viveremarche.it/2026/12/24/serviva-una-figura-di-garanzia-rifondazione-comunista-contro-la-conferma-di-castelli/238499/"
+            }
+          ],
+          "published": "2026-12-24",
+          "tags": [
+            "Ricostruzione",
+            "Sisma"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il commissario resta in carica mentre un'inchiesta indaga infiltrazioni nei cantieri. Domanda: la ricostruzione ha bisogno di più controlli, tracciabilità e meno subappalti, oltre che di continuità?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Muccia, Natale nelle Sae con l'inchiesta: \"Non abbiamo più fiducia in nessuno\"",
+          "summary": "Nelle casette di Muccia, dopo dieci anni dal terremoto, gli sfollati vivono con rabbia e rassegnazione le notizie sull'inchiesta sulla ricostruzione. Una residente di 89 anni dice di non credere più di rivedere la propria casa e si sente abbandonata. Sono testimonianze raccolte da Cronache Maceratesi, non accertamenti giudiziari.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/24/natale-nelle-sae-con-la-maxi-inchiesta-ho-89-anni-la-mia-casa-non-la-rivedro-si-sono-approfittati-di-noi-disgraziati-video/2140963/",
+          "published": "2026-12-24",
+          "tags": [
+            "Sisma",
+            "Sae"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Dieci anni dopo, c'è chi vive ancora nelle Sae e perde fiducia nelle istituzioni. Domanda: quali tempi certi e quali controlli indipendenti si possono garantire a chi aspetta?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro approva il bilancio 2027-2029: welfare e manutenzioni, ma l'opposizione denuncia più tasse",
+          "summary": "Il consiglio comunale ha votato il Dup e il bilancio di previsione 2027-2029. L'assessore Pozzi rivendica le agevolazioni mantenute: esenzione dall'addizionale Irpef per i redditi bassi, nidi gratuiti tra 0 e 8mila euro di reddito e aliquota Imu ridotta del 35% sui canoni concordati. L'opposizione parla invece di aumenti record di tasse e tariffe e di rette dei nidi più alte.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-futuro-nuovo-viale-trieste-welfare-scuole-opposizione-tasse-rette-nido/",
+          "published": "2026-12-24",
+          "tags": [
+            "Pesaro",
+            "Bilancio"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Tra maggioranza e opposizione i numeri raccontano storie opposte su tasse e nidi. Domanda: come si tutelano le famiglie giovani quando i Comuni hanno margini stretti?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Provincia di Pesaro e Urbino: Carbone, il più giovane sindaco, vicepresidente",
+          "summary": "Domenico Carbone, sindaco di San Costanzo e di Fratelli d'Italia, è stato nominato vicepresidente della Provincia e affiancherà il presidente Alberto Alessandri, sindaco di Cagli. In consiglio provinciale dal 2021, si presenta come il più giovane sindaco della provincia e promette di ascoltare tutti i Comuni, dalla costa all'entroterra.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-san-costanzo-domenico-carbone-vice-presidente-provincia/",
+          "published": "2026-12-24",
+          "tags": [
+            "Province",
+            "Giovani"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Un giovane amministratore sale ai vertici di un ente intermedio. Domanda: le Province, elette dai soli amministratori locali, hanno un peso reale per i territori o servono più trasparenza e competenze?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Jesi, il Sunia denuncia le case popolari di via Einaudi: infiltrazioni e niente acqua calda",
+          "summary": "Il Sunia di Ancona denuncia che, dopo i lavori sugli edifici di via Einaudi a Jesi, i problemi restano: infiltrazioni, muri che si sgretolano e famiglie senza acqua calda anche a Natale. Il sindacato prende atto dell'impegno del presidente dell'Erap, ma dice che finora non ci sono risultati concreti.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/video/sunia-denuncia-natale-case-popolari-via-einaudi-jesi-erap.html",
+          "published": "2026-12-24",
+          "tags": [
+            "Casa",
+            "Erap"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Intervenire sulle case popolari non basta se i lavori sono fatti male. Domanda: chi controlla la qualità degli appalti Erap e chi risponde ai nuclei che aspettano da mesi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Jesi, inaugurati 13 alloggi popolari nelle ex Carceri",
+          "summary": "L'Erap Marche ha inaugurato 13 alloggi di edilizia residenziale pubblica nell'edificio storico delle ex Carceri, nel programma \"Contratti di Quartiere II\" con il Comune di Jesi. Il bando per l'assegnazione arriverà dopo il decreto regionale che fissa la soglia di accesso.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/24/jesi-nuova-vita-per-le-ex-carceri-inaugurati-13-alloggi-popolari-nel-cuore-del-centro-storico/238409/",
+          "published": "2026-12-24",
+          "tags": [
+            "Casa",
+            "Jesi"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Recuperare edifici storici per l'abitare pubblico è una scelta sensata. Domanda: 13 alloggi bastano a rispondere al bisogno di case accessibili per giovani e famiglie nelle Marche?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Acqua, tariffe meno pesanti per hotel e ristoranti nelle Marche Nord",
+          "summary": "Confcommercio Marche Nord, Federalberghi, Fipe, Apa e Cna hanno ottenuto dall'Aato 1 Marche Nord, presieduto da Massimo Berloni, la revisione delle fasce di consumo annuo per la quota variabile, dal 1° gennaio 2028. Le fasce più ampie rendono più difficile finire in quelle penalizzanti per chi consuma di più.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-acqua-tariffe-ristoranti-alberghi-confcommercio-marche-nord-cna-aato/",
+          "published": "2026-12-24",
+          "tags": [
+            "Acqua",
+            "Imprese"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il confronto tra imprese e gestori dà risultati su costi del servizio idrico. Domanda: la stessa attenzione può valere per le famiglie e per gli investimenti sulla rete?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Monteprandone, approvato il bilancio 2027-2029: 22,2 milioni di spesa nel 2027",
+          "summary": "L'ultimo consiglio comunale del 2026 ha approvato il bilancio entro il 31 dicembre, per essere operativi da subito. Per il 2027 la spesa supera 22,2 milioni: 11,6 milioni di spese correnti e 10,2 di investimenti, con oltre 2,3 milioni a sociale e famiglia e 1,4 a istruzione. Il sindaco Sergio Loggi parla di \"bilancio in salute\".",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ascoli/attualita-monteprandone-approvato-bilancio-previsione/",
+          "published": "2026-12-24",
+          "tags": [
+            "Bilancio",
+            "Comuni"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Approvare il bilancio in tempo permette di spendere subito, anche su servizi e scuola. Domanda: quanti Comuni marchigiani riescono a programmare investimenti con la stessa tempestività?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
