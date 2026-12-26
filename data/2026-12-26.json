@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-26",
+  "label": "Sabato 26 dicembre 2026",
+  "intro": "Finita la tregua di Natale, la Russia torna a colpire Kiev e Israele fissa al 15 aprile la scadenza per smantellare Hamas. In Italia il Campo largo trova l'intesa sul programma ma resta diviso sull'Ucraina, mentre la manovra mostra misure per i giovani e molte mancette; nelle Marche continuano le polemiche sulla conferma di Castelli alla ricostruzione.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Raid russi su Kiev dopo la fine della tregua di Natale: 11 feriti e mezza città senz'acqua",
+          "summary": "Scaduta la tregua di 48 ore, tra accuse reciproche di violazioni, Kiev è stata colpita da un attacco missilistico: almeno 11 feriti e, secondo il sindaco Klitschko, rubinetti a secco sulla riva sinistra e in parte della riva destra per il danno alle infrastrutture. Le prime esplosioni sono state udite circa un'ora dopo la scadenza dello stop.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/raid-russi-su-kiev-mezza-citta-senzacqua-e-almeno-11-feriti_5847ee64-986e-4fd3-a912-844754583c89.html",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/conclusa-la-tregua-natalizia-tra-russia-e-ucraina_2d5c3a25-7e04-4b2c-b748-12a22dffd443.html"
+            }
+          ],
+          "published": "2026-12-26",
+          "tags": [
+            "Ucraina",
+            "Guerra"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Due giorni di tregua non hanno cambiato la sostanza: la Russia riprende a colpire le infrastrutture civili. Calenda ha detto di recente che dell'Ucraina si parla troppo poco e che a difendere la libertà sono soprattutto gli ucraini: un filo per ricordare che il sostegno a Kiev non può dipendere dal calendario delle tregue.",
+            "refs": [
+              {
+                "label": "Calenda a Il Foglio – Il Foglio, 12 dicembre 2026",
+                "url": "https://www.ilfoglio.it/politics/2026/12/12/news/la-ramanzina-di-calenda-ad-atreju-pure-i-suoi-elettori-non-vogliono-le-pen-e-una-maleducata-meloni-rifletta--416464"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Israele fissa al 15 aprile la scadenza per smantellare Hamas",
+          "summary": "Secondo Channel 13, il premier Gadi Eisenkot e il ministro della Difesa Avigdor Liberman hanno comunicato al Board of Peace di Trump (Tony Blair e Nickolay Mladenov) la data del 15 aprile per lo smantellamento di Hamas. Se gli obiettivi dell'accordo di cessate il fuoco non saranno raggiunti, l'esercito sarebbe pronto a riprendere i combattimenti a Gaza. Eisenkot ha incontrato Trump a Mar-a-Lago martedì.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+          "published": "2026-12-25",
+          "tags": [
+            "Gaza",
+            "Medio Oriente"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Una scadenza fissata unilateralmente rischia di trasformare il cessate il fuoco in un conto alla rovescia. Qual è il ruolo dell'Europa in questa fase, oltre a quello di spettatore dei negoziati tra Washington e Gerusalemme?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Helsinki: aereo militare russo sospettato di aver violato lo spazio aereo finlandese",
+          "summary": "Il ministero della Difesa finlandese ha reso noto che un velivolo delle forze armate russe è sospettato di aver violato lo spazio aereo sopra il Golfo di Finlandia, al largo di Porvoo, la sera del 25 dicembre. Il ministro Antti Häkkänen ha parlato di una presunta violazione presa \"molto sul serio\"; indaga la Guardia di frontiera.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/helsinki-aereo-militare-russo-sospettato-di-aver-violato-spazio-aereo-stasera_fa44b997-2f2f-4f07-974f-d1c7a4f81fa9.html",
+          "published": "2026-12-25",
+          "tags": [
+            "Sicurezza",
+            "Finlandia"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Il confine orientale della Nato e dell'Ue si presidia ogni giorno, non solo nei vertici. Quanto è pronta l'Europa a garantire la propria difesa senza dipendere dalle scelte di Washington?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Israele, il ministro della Difesa chiede un'indagine su Netanyahu per l'Iran",
+          "summary": "Secondo Ynet, il ministro della Difesa Avigdor Liberman ha scritto al procuratore generale chiedendo un'indagine sull'ex premier Benyamin Netanyahu, che avrebbe illegalmente preparato l'apparato di sicurezza a un attacco all'Iran. Nella lettera si parla di \"seria preoccupazione\" per abuso di potere; si tratta di accuse e di una richiesta, non di fatti accertati.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_4db3e3ca-0864-4881-910e-0480b67e3ffd.html",
+          "published": "2026-12-25",
+          "tags": [
+            "Israele",
+            "Iran"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Il controllo democratico sull'uso della forza è un test per ogni democrazia. Un tema utile per ragionare su quali regole servano, anche in Europa, per decisioni di guerra prese dall'esecutivo.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Giappone, via libera al bilancio della difesa record: 77,3 miliardi",
+          "summary": "Il governo Takaichi ha approvato la bozza di bilancio per l'anno fiscale che parte ad aprile con una spesa per la difesa record di 77,3 miliardi di euro, in crescita di quasi il 50% rispetto ai 9 mila miliardi di yen del 2026. È il primo anno della nuova strategia di sicurezza che prevede 66,3 mila miliardi di yen (383 miliardi di euro) in cinque anni, tra le tensioni con la Cina su Taiwan.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/25/giappone-via-libera-a-cifra-record-di-773-miliardi-per-la-difesa",
+          "published": "2026-12-25",
+          "tags": [
+            "Difesa",
+            "Asia"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Mentre Tokyo alza la spesa militare per le tensioni con Pechino, la sicurezza si sposta sempre più verso l'Indo-Pacifico. Quanto pesa la difesa europea comune se gli alleati si riarmano ciascuno per conto proprio?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Campo largo: accordo Schlein-Conte sul programma, ma restano divisi sull'Ucraina e le primarie decideranno",
+          "summary": "Il Post ricostruisce l'intesa raggiunta questa settimana da Pd e M5S sul programma per le politiche del 2027: i due leader non concordano sull'invio di armi all'Ucraina (lei favorevole, lui contrario) e la questione è rimandata alle primarie di coalizione. Le altre almeno cinque formazioni minori, finora marginalizzate, ora cercano spazio.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/25/campo-largo-partiti-leader-posizioni/",
+          "published": "2026-12-25",
+          "tags": [
+            "Campo largo",
+            "Elezioni 2027"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Calenda ha definito l'intesa \"una capitolazione a Conte\" e ha attaccato l'idea di fare primarie sull'Ucraina. Un contenuto possibile: su una questione di politica estera si può davvero chiedere agli elettori del Campo largo di scegliere tra due linee opposte?",
+            "refs": [
+              {
+                "label": "Calenda a Montecitorio – Agenzia Vista/Quotidiano.net, 22 dicembre 2026",
+                "url": "https://www.quotidiano.net/video/in-vista/calenda-sullaccordo-del-campo-largo-cosa-auguro-loro-di-perdere-e-una-capitolazione-a-conte-jjq1oqkw"
+              },
+              {
+                "label": "Calenda – Libero Quotidiano, 15 dicembre 2026",
+                "url": "https://www.liberoquotidiano.it/news/politica/calenda-primarie-su-kiev-squallore/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Legge di bilancio 2027: Irpef, pensioni, giovani e sanità, cosa c'è nel testo",
+          "summary": "Tra le misure: secondo scaglione Irpef alzato da 50 a 55 mila euro (beneficio massimo circa 500 euro, solo 2027), forfettari fino a 100 mila euro, quota 103/102 con domande entro il 30 aprile 2027. Per i giovani, tassazione al 70% sullo stipendio del primo contratto stabile sotto i 30 anni (fino a 40 mila euro lordi) e un fondo da 100 euro l'anno per i nati dal 2027. Sanità: 4 miliardi aggiuntivi al fondo e card da 300 euro per gli over 75 con pensione sotto 28 mila euro.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/22/legge-di-bilancio-2027-cosa-ce/",
+          "published": "2026-12-22",
+          "tags": [
+            "Manovra",
+            "Giovani"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Molte misure valgono solo per il 2027, l'anno del voto. Per un under 30 marchigiano contano di più l'agevolazione sul primo contratto stabile o interventi strutturali su lavoro e casa? Vale la pena verificare quanto sia temporaneo e quanto duraturo.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Le 800 mancette della manovra: richieste per 165,7 milioni di euro",
+          "summary": "Il Post censisce circa 800 micro-misure inserite nella legge di bilancio, di solito dai partiti di maggioranza per ottenere consenso sul territorio: richieste per 165,7 milioni su una manovra da 26 miliardi. Oltre la metà non supera i 50 mila euro; 189 riguardano comuni sotto i 5 mila abitanti. Tra gli esempi, 5 mila euro per un presepio a Forlì e 10 mila per un corso di buone maniere in una scuola di Cagliari.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/24/mance-legge-di-bilancio-2027/",
+          "published": "2026-12-24",
+          "tags": [
+            "Manovra",
+            "Spesa pubblica"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Piccole cifre, ma un metodo: i fondi si decidono per appartenenza territoriale e non per priorità nazionali. Che cosa si potrebbe finanziare con 165,7 milioni se fossero destinati a giovani, scuola o lavoro?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Parlamentari-sindaci: nella manovra circa 3 milioni per i comuni di cinque deputati",
+          "summary": "In Parlamento siedono 15 sindaci (13 deputati e 2 senatori), una doppia carica consentita nei comuni sotto i 15 mila abitanti. Per i comuni di cinque di loro sono stati chiesti circa 3 milioni di euro, in due casi dal sindaco stesso: 300 mila per Valdengo (Roberto Pella, FI) e 190 mila per Macugnaga (Stefano Candiani, Lega). Negli altri tre casi la richiesta è partita dal partito.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/25/parlamentari-sindaci-fondi-legge-bilancio-comuni/",
+          "published": "2026-12-25",
+          "tags": [
+            "Manovra",
+            "Conflitto di interessi"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Chi chiede fondi e chi poi li amministra è la stessa persona. È una questione di opportunità prima che di legalità: serve un limite alla doppia carica o basta la trasparenza sulle richieste?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Libri scolastici digitali: il governo rinvia di un anno lo sconto del 50%",
+          "summary": "Con il Milleproroghe il governo rinvia di un anno l'obbligo, previsto dall'anno scolastico 2027/2028, di vendere i libri scolastici in formato digitale alla metà del prezzo: si slitta al 2028/2029. Il Parlamento aveva chiesto correzioni, tra cui l'esclusione delle elementari, dove i libri sono già gratuiti, e confronti tecnici per le medie; per ora è stato deciso solo il rinvio.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/24/rinvio-obbligo-vendita-ebook-meta-prezzo/",
+          "published": "2026-12-24",
+          "tags": [
+            "Scuola",
+            "Milleproroghe"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Per le famiglie e gli studenti il costo dei libri pesa ogni settembre. Un rinvio di un anno rimanda anche il risparmio: quali alternative immediate (comodato, biblioteche scolastiche) sarebbero praticabili?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Ricostruzione, Castelli commissario fino al 2029: i sindaci applaudono, Pd e sinistra attaccano",
+          "summary": "Il governo ha prorogato Guido Castelli (FdI) commissario alla ricostruzione post sisma 2016 fino al 31 dicembre 2029. I sindaci di 31 comuni del cratere parlano di continuità e Cardilli (FdI) cita i numeri. L'ex parlamentare Pd Mario Morgoni definisce la lettera dei sindaci \"stucchevole e adulatoria\"; Rifondazione chiedeva una \"figura di garanzia\" per via dell'inchiesta su corruzione e infiltrazioni nei cantieri, dove le responsabilità restano da accertare.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/25/morgoni-posizione-sindaci-stucchevole-castelli-non-ha-accelerato-nulla_f789d536-7deb-4e8d-a865-46be01a9d5bb.html",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/24/sindaci-di-31-comuni-del-cratere-conferma-castelli-garantisce-continuita_81e7e90d-54a1-43d7-b293-643683e3ad2a.html"
+            },
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/politica/terremoto-castelli-cardilli.html"
+            },
+            {
+              "source": "Vivere Marche",
+              "url": "https://www.viveremarche.it/2026/12/24/serviva-una-figura-di-garanzia-rifondazione-comunista-contro-la-conferma-di-castelli/238499/"
+            }
+          ],
+          "published": "2026-12-25",
+          "tags": [
+            "Ricostruzione",
+            "Sisma"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "La ricostruzione si misura in case consegnate, non in lettere di sostegno o attacchi. Quali indicatori pubblici (cantieri chiusi, tempi medi, controlli) permetterebbero ai cittadini del cratere di giudicare il lavoro svolto?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Camerino, Natale nelle Sae mentre l'inchiesta rallenta i cantieri",
+          "summary": "A dieci anni dal sisma, nell'area Le Cortine di Camerino i terremotati passano un altro Natale nelle casette tra frustrazione e rassegnazione per la maxi inchiesta sulla ricostruzione. Un dottorando Unicam di 29 anni parla di cantieri con pochi operai e spera di rientrare in casa per i 30 anni; una residente di 71 anni attende di sapere se verrà commissariata una delle ditte che seguono i lavori.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/25/natale-nelle-sae-con-la-maxi-inchiesta-i-lavori-iniziano-poi-si-fermano-che-ci-fosse-qualcosa-era-evidente-a-tutti-foto-video/2141467/",
+          "published": "2026-12-25",
+          "tags": [
+            "Sisma",
+            "Giovani"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Per un giovane universitario, vivere ancora nelle Sae significa rimandare progetti e permanenza sul territorio. Quanto pesa l'attesa della ricostruzione sulla scelta dei giovani di restare nell'entroterra?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Osimo, pronto soccorso sotto pressione: 15 mila accessi in più dell'anno scorso",
+          "summary": "Tra sindromi influenzali e ripresa del Covid il pronto soccorso dell'ospedale di Osimo è stato per alcuni giorni intasato, con ambulanze in coda e barelle esaurite. Gli accessi sono oltre 15 mila in più rispetto al 2025; l'ampliamento del punto di primo intervento (circa 250 mila euro) ha alleviato il problema degli spazi, ma resta la carenza di medici, con l'auspicio che vengano confermati i contratti libero professionali fino all'apertura del nuovo ospedale all'Aspio di Camerano.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ancona/attualita-ospedale-accessi-pronto-soccorso-influenza/",
+          "published": "2026-12-25",
+          "tags": [
+            "Sanità",
+            "Pronto soccorso"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Gli spazi si ampliano in fretta, il personale no. Quali strumenti (stabilizzazioni, incentivi, medicina territoriale) servono per non affidare i pronto soccorso ai contratti a termine?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Infezioni respiratorie in aumento nelle Marche: intensità da bassa a media",
+          "summary": "Nella settimana 14-20 dicembre, secondo il rapporto RespiVirNet, nelle Marche si contano 228 casi di infezioni respiratorie acute, con un'incidenza di 14,68 casi ogni mille assistiti. La fascia più colpita è 0-4 anni (36,38 per mille); tra i 15 e i 24 anni l'incidenza è 18,03 per mille.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ancona/infezioni-respiratorie-marche-casi-covid-influenza/",
+          "published": "2026-12-24",
+          "tags": [
+            "Sanità",
+            "Influenza"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Con i casi in crescita nei giorni di festa, la prevenzione conta quanto i posti letto. Come si può rendere più semplice per i giovani accedere a vaccinazione e medici di base?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, il Comune chiude la convenzione con la Fondazione Pescheria: risparmio di 60 mila euro, polemica con il centrodestra",
+          "summary": "Il sindaco Andrea Biancani spiega che la Fondazione Pescheria non gestirà più gli spazi museali, Centro Arti Visive compreso, che restano aperti; il personale comunale tornerà all'assessorato alla Cultura con un risparmio di circa 60 mila euro l'anno. L'opposizione di centrodestra parla di \"carrozzone\" e, con Perricci, di \"modello fallito\", chiedendo se i costi si potessero razionalizzare prima.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/pescheria-pesaro-sindaco-risparmio-centrodestra-perricci-modello-fallito/",
+          "published": "2026-12-24",
+          "tags": [
+            "Pesaro",
+            "Cultura"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Fondazioni e società partecipate si giustificano se danno risultati misurabili. Un caso utile per chiedere trasparenza su costi, incarichi e risultati degli enti culturali comunali.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Civitanova, il prolungamento di via della Vela divide: a rischio quasi 3 mila metri quadrati di verde vicino al liceo",
+          "summary": "Con l'accordo sulle opere di urbanizzazione dell'area Cecchetti, al posto del sottopasso pedonale è previsto il prolungamento di via della Vela fino a via Mandela. Il docente e biologo David Fiacchini denuncia la perdita di circa 3 mila metri quadrati di verde, un centinaio di alberi e un prato di oltre 1.100 metri quadrati trasformato in parcheggio, accanto a un campus da circa 2 mila persone.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/25/prolungamento-di-via-della-vela-lallarme-di-un-docente-perderemo-tremila-metri-quadrati-di-verde/2141200/",
+          "published": "2026-12-25",
+          "tags": [
+            "Civitanova",
+            "Urbanistica"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Traffico, parcheggi e verde accanto alle scuole sono scelte che toccano direttamente gli studenti. Chi decide, e con quale coinvolgimento di scuola e cittadini, quando si sceglie una strada al posto di un'area verde?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ancona Capitale della Cultura 2028: l'ex assessore Marasca critica \"l'autoreferenzialità\" della giunta",
+          "summary": "Nella nuova rubrica di AnconaToday, lo scrittore Paolo Marasca, assessore alla Cultura, al Turismo e alle Politiche giovanili di Ancona dal 2013 al 2023, indica come limite l'autoreferenzialità e giudica difficile il percorso verso il 2028 \"con questa giunta\". Spera che l'evento stimoli i giovani ad aprire librerie, gallerie e club. È un'opinione di parte, a cui non è allegata una replica.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/rubrica-intervista-paolo-marasca-ancona-capitale-cultura-2028.html",
+          "published": "2026-12-25",
+          "tags": [
+            "Ancona",
+            "Cultura"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Un titolo come Capitale della Cultura è un'occasione per i giovani solo se coinvolge davvero collettivi, spazi e operatori emergenti. Come misurare, prima del 2028, quanto sarà aperto a chi ha meno di 30 anni?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Senigallia primeggia nel turismo marchigiano: oltre un milione di presenze da gennaio a settembre",
+          "summary": "I dati provvisori dell'Osservatorio regionale del Turismo, aggiornati al 15 dicembre, indicano a Senigallia 223.941 arrivi e 1.036.191 presenze da gennaio a settembre 2026, primato regionale per entrambi i dati. Le presenze superano già il totale 2025 (1.033.718) con un aumento del 4,84% sullo stesso periodo dell'anno scorso, e crescono i soggiorni fuori stagione.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/25/senigallia-turismo-senigallia-regina-delle-marche-oltre-un-milione-di-presenze-fino-a-settembre-crescono-i-soggiorni-fuori-stagione/238402/",
+          "published": "2026-12-25",
+          "tags": [
+            "Turismo",
+            "Economia"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Il turismo fuori stagione può creare lavoro meno precario e stagionale per i giovani. Quali competenze e servizi (trasporti, formazione) servono perché la crescita non resti legata all'estate?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
