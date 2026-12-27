@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-27",
+  "label": "Domenica 27 dicembre 2026",
+  "intro": "Si alza la tensione su Cuba, dove il Pentagono si prepara a un possibile blitz, mentre a Tel Aviv gli scontri alla piazza di Netanyahu contro il governo Eisenkot fanno oltre cento feriti. In Italia il Cdm di martedì dovrà rinnovare gli aiuti all'Ucraina con la Lega che frena; nelle Marche il Consiglio regionale vota lunedì il bilancio, tra tagli ai bandi culturali e pressione sui Pronto soccorso.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Cuba, il Pentagono si prepara a un possibile blitz Usa: nave da guerra a 12 km dalla costa",
+          "summary": "Secondo ANSA Trump non ha ancora deciso se intervenire, ma il Pentagono si prepara ad agire se l'ordine arrivasse nei prossimi giorni. Una nave anfibia americana con soldati ed elicotteri è stata avvistata a 12 km dalla costa cubana, i voli di sorveglianza sono aumentati e le aerocisterne si concentrano in Florida. Il presidente Díaz-Canel promette che \"non ci sarà né resa né sorpresa\", mentre Pechino chiede a Washington di cessare le minacce.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_8b683dc7-4d5e-41be-93e0-963471ac8491.html"
+            },
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/26/gli-stati-uniti-intensificano-la-pressione-su-cuba-con-nave-da-guerra-a-ridosso-della-cost"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Cuba",
+            "Usa"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Un possibile intervento militare americano nei Caraibi mette alla prova la tenuta del diritto internazionale e il ruolo dell'Europa, finora spettatrice. Una domanda per un contenuto social: quanto pesa l'Ue quando a muoversi sono gli alleati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Israele, scontri a Tel Aviv alla manifestazione di Netanyahu contro il governo Eisenkot",
+          "summary": "Migliaia di persone si sono radunate a Tel Aviv su appello dell'ex premier Netanyahu contro il governo di Gadi Eisenkot, che ha ottenuto la fiducia con il sostegno dei deputati arabo-israeliani. Tra petardi e idranti ANSA riporta 123 feriti, di cui 37 agenti, e 29 arresti; la polizia parla di 31 agenti feriti. Intanto Israele ha fissato al 15 aprile l'ultimatum per smantellare Hamas e annuncia l'uccisione del capo di Stato maggiore di Hezbollah.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html"
+            },
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_b2845252-53a6-4ef8-a243-5df075073ae1.html"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Israele",
+            "Medio Oriente"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Il confronto tra diritto di manifestare e incitamento alla piazza è un banco di prova per ogni democrazia. Quanto può incidere la tensione interna israeliana sul cessate il fuoco a Gaza e sul ruolo europeo nei negoziati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Polonia, Tusk: drone probabilmente russo viola lo spazio aereo vicino a Hrubieszów",
+          "summary": "Il premier polacco Donald Tusk ha annunciato su X che un drone, probabilmente russo, ha violato lo spazio aereo del Paese nei pressi di Hrubieszów, al confine con l'Ucraina. Ha detto di essere in contatto con i ministri della Difesa e dell'Interno e che sul posto operano le autorità e le Forze territoriali di difesa.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_80b99bd7-1807-4bb7-90f6-8e0be0294845.html",
+          "published": "2026-12-26",
+          "tags": [
+            "Polonia",
+            "Sicurezza"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Dopo il sospetto sorvolo in Finlandia di ieri, un nuovo episodio sul fianco orientale. La difesa europea comune è ancora un tema da convegno o una necessità quotidiana?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Turchia verso la cessione degli S-400 russi, con l'obiettivo di rientrare nel programma F-35",
+          "summary": "Secondo Reuters, citato da Euronews, Ankara si preparava a spedire i sistemi antiaerei russi S-400, con componenti già imballate; l'Indonesia indicata come destinataria ha smentito qualsiasi accordo. Il governo turco ha comunque confermato di aver avviato le procedure per liberarsene: Washington li considera incompatibili con i caccia F-35.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/26/ankara-vuole-liberarsi-degli-s-400-obiettivo-rientrare-nel-programma-f-35",
+          "published": "2026-12-26",
+          "tags": [
+            "Turchia",
+            "Nato"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Il caso turco mostra quanto le scelte sugli armamenti siano scelte politiche di campo. Cosa può imparare l'Europa sulla necessità di una politica industriale della difesa condivisa?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Giappone, più soldi per le truppe Usa: 10,8 miliardi in cinque anni",
+          "summary": "Il governo giapponese ha annunciato un aumento del contributo ai costi delle forze americane: la media annua sale da 211 a 332 miliardi di yen. La richiesta iniziale di Washington, secondo Kyodo, era di oltre 3.000 miliardi di yen per il quinquennio. Nel Paese sono dispiegati circa 55.000 militari Usa; l'accordo sarà firmato nelle prossime settimane e poi sottoposto al Parlamento.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/26/il-giappone-paga-un-conto-piu-salato-per-la-presenza-delle-truppe-usa-108-miliardi-in-cinq",
+          "published": "2026-12-26",
+          "tags": [
+            "Giappone",
+            "Difesa"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Anche gli alleati asiatici pagano di più per la protezione americana. Per l'Europa e l'Italia, chi paga la propria sicurezza e a quali condizioni?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Decreto aiuti all'Ucraina: martedì il Cdm, la Lega frena sulle armi",
+          "summary": "Martedì l'ultimo Consiglio dei ministri dell'anno dovrà rinnovare il decreto che regola gli aiuti, anche militari, a Kiev. Meloni confida in una sintesi di maggioranza e ribadisce che \"la pace si difende anche con la forza\"; Salvini si dice disposto a votare ma chiede di non inviare nuove armi fino a fine legislatura.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html",
+          "published": "2026-12-26",
+          "tags": [
+            "Ucraina",
+            "Governo"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Sostenere Kiev a intermittenza, in base al calendario elettorale, non è una politica estera credibile. Dentro Azione si ricorda che l'Ucraina è una questione di principio e di diritto internazionale, non territoriale.",
+            "refs": [
+              {
+                "label": "Richetti (Azione) a Il Foglio – Il Foglio, 22 dicembre 2026",
+                "url": "https://www.ilfoglio.it/politica/2026/12/22/news/richetti-piu-europa-venga-con-noi-il-campo-largo-sullucraina-balbetta--417496"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Campo largo alla prova delle primarie: il nodo di filtri e regole",
+          "summary": "Le primarie del centrosinistra partiranno dopo le feste. Nel Pd si discute un filtro \"serietà\" (ad esempio 20mila firme, un gruppo parlamentare e l'impegno a presentare una lista) che escluderebbe i candidati minori e lascerebbe la sfida a Schlein e Conte; il M5s vuole anche il voto online. Nulla è ancora deciso e Progetto civico di Onorato e Più Uno di Ruffini si sono già fatti avanti.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/campo-largo-alla-prova-delle-primarie-il-nodo-di-filtri-e-regole_ec7c7d3f-b155-4cdb-abee-6fbb16597380.html",
+          "published": "2026-12-26",
+          "tags": [
+            "Primarie",
+            "Opposizione"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Chi decide le regole decide anche il perimetro della coalizione. Calenda ha giudicato il programma comune del centrosinistra una resa a Conte: l'alternativa per i riformisti è un polo di centro chiaramente europeista.",
+            "refs": [
+              {
+                "label": "Calenda a Montecitorio sull'accordo del campo largo – Quotidiano Nazionale (Agenzia Vista), 22 dicembre 2026",
+                "url": "https://www.quotidiano.net/video/in-vista/calenda-sullaccordo-del-campo-largo-cosa-auguro-loro-di-perdere-e-una-capitolazione-a-conte-jjq1oqkw"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Disagio giovanile, la Commissione di Valditara divide: \"occasione\" o \"operazione di facciata\"",
+          "summary": "Il ministro dell'Istruzione ha istituito per decreto una Commissione nazionale di 18 esperti, tra psicologi, magistrati, filosofi e figure della scuola. Lo scrittore e insegnante Christian Raimo la boccia come operazione di facciata, lamentando l'assenza di pedagogisti indipendenti e di operatori dei servizi pubblici come consultori e neuropsichiatria infantile.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/occasione-o-bluff-divide-la-neonata-commissione-sul-disagio-giovanile_aabce59e-bbe9-4335-9a94-c1a19f3b366d.html",
+          "published": "2026-12-26",
+          "tags": [
+            "Giovani",
+            "Scuola"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Il disagio dei ragazzi si affronta con servizi sul territorio, non solo con commissioni. Quali strumenti concreti (psicologo a scuola, neuropsichiatria infantile) servono agli under 30 di oggi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ottant'anni del Msi, la destra celebra le sue radici: La Russa parla di \"storia meravigliosa\"",
+          "summary": "Per gli 80 anni dalla nascita del Movimento sociale italiano (26 dicembre 1946) esponenti di governo e di Fratelli d'Italia, da La Russa a Foti, Lollobrigida, Rauti e Donzelli, hanno ricordato la storia del partito di Almirante. Il Pd replica che finché la destra non andrà oltre quella matrice resterà un futuro \"dal retrogusto nostalgico\".",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html",
+          "published": "2026-12-26",
+          "tags": [
+            "Destra",
+            "Memoria"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il rapporto della destra di governo con le proprie radici torna nel dibattito. Una domanda per i giovani liberali: come si costruisce una destra pienamente democratica ed europea?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Dal 1° gennaio le banche extra Ue dovranno aprire una succursale in Italia",
+          "summary": "Con l'entrata in vigore della direttiva europea Crd VI e delle norme di Bankitalia, le banche di Paesi non Ue che offrono conti, depositi e prestiti in Italia non potranno più operare solo da remoto. Servirà una succursale e una nuova autorizzazione della Banca d'Italia, che valuterà organizzazione, governance, patrimonio e liquidità; previste alcune eccezioni.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html",
+          "published": "2026-12-26",
+          "tags": [
+            "Banche",
+            "Ue"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una regola europea comune che rafforza la vigilanza è un esempio concreto di cosa fa l'Ue per i risparmiatori. Quante altre tutele sono comuni a livello europeo e poco conosciute?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Cultura, il bando regionale lascia fuori l'86% dei progetti idonei: a rischio anche festival storici",
+          "summary": "Con il decreto del 4 dicembre la Regione ha approvato le graduatorie del bando per premi, rassegne e festival: su 113 domande, 99 sono ammissibili ma i fondi bastano solo per 14 progetti. Gli altri 85 restano senza contributo, a eventi in gran parte già svolti; tra gli esclusi anche NotteNera, Montelago Celtic Festival e Macerata Racconta. Il Pd attacca la Giunta.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/cultura_stangata_fine_anno_marche_eventi_senza_contributi_rischio_festival_storici-9971977.html",
+          "published": "2026-12-27",
+          "tags": [
+            "Cultura",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Fondi che arrivano a dicembre per eventi già conclusi sono un problema di programmazione, prima che di risorse. Come si finanzia la cultura nelle Marche in modo stabile e prevedibile per i giovani organizzatori?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Regione, nel bilancio 2027-2029 nessun contributo all'Università per la Pace: presidio lunedì",
+          "summary": "L'Università per la Pace contesta l'assenza di risorse a suo favore nel bilancio di previsione della Regione Marche 2027-2029. Lunedì 28 dicembre dalle 14.30 è previsto un presidio davanti a Palazzo Leopardi ad Ancona, in concomitanza con la seduta del Consiglio regionale che deve approvare il documento. L'associazione richiama la legge regionale 9 del 2002 che l'ha istituita.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_niente_contributi_universita_pace_manifestazione_protesta_davanti_consiglio-9971498.html",
+          "published": "2026-12-26",
+          "tags": [
+            "Bilancio",
+            "Consiglio regionale"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Lunedì il Consiglio regionale vota il bilancio triennale: è il momento in cui si vedono le vere priorità. Quali scelte di spesa sono rivolte ai giovani marchigiani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ricostruzione, Castelli confermato: Morgoni (Pd) attacca i sindaci, Cardilli (FdI) difende il commissario",
+          "summary": "L'ex parlamentare dem Mario Morgoni definisce \"stucchevole\" il plauso dei sindaci e sostiene che Castelli abbia distribuito risorse stanziate dai governi precedenti, chiedendo più controlli dopo l'inchiesta sui cantieri. Il consigliere regionale di FdI Andrea Cardilli replica parlando di conferma \"scontata\" e di numeri che \"parlano chiaro\", contro le polemiche del Campo largo.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/25/morgoni-posizione-sindaci-stucchevole-castelli-non-ha-accelerato-nulla_f789d536-7deb-4e8d-a865-46be01a9d5bb.html",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/25/cardilli-con-castelli-e-usr-i-sindaci-hanno-toccato-con-mano-un-cambio_7aa0dc25-c491-49d3-9b36-7a6c5429e036.html"
+            }
+          ],
+          "published": "2026-12-25",
+          "tags": [
+            "Ricostruzione",
+            "Sisma"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Dopo la conferma del commissario, il confronto politico si sposta sui risultati misurabili. Quanto tempo ci vuole per una casa ricostruita e quali dati pubblici servono per giudicare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pronto soccorso sotto pressione: la Regione punta sugli ambulatori delle Case della comunità",
+          "summary": "Con l'aumento degli accessi legato all'influenza, la Regione prova per la prima volta nelle feste gli ambulatori per le cure non rinviabili nelle Case della comunità, aperti anche la domenica e con radiografie e sala gessi senza triage. Da gennaio a ottobre i Pronto soccorso marchigiani hanno registrato 377.236 accessi, 55.852 a Torrette; in quelli dell'Ast di Ancona il 59,7% dei casi è codice verde.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/sanita_pronto_soccorso_tilt_pronti_ambulatori_ecco_funzionano_dove_si_trovano_marche-9971984.html",
+          "published": "2026-12-27",
+          "tags": [
+            "Sanità",
+            "Pronto soccorso"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Spostare dal Pronto soccorso al territorio i casi meno gravi è una riforma di buon senso, se funziona davvero. Quanto sono conosciuti e raggiungibili questi ambulatori dai giovani e dalle famiglie?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Marche, occupati in crescita ma 7mila autonomi in meno; disoccupazione al 6,4%",
+          "summary": "Secondo i dati Istat del terzo trimestre, gli occupati nelle Marche sono 662mila (+1,6%), ma gli autonomi calano del 5,4% scendendo sotto quota 129mila. Cresce molto anche chi cerca lavoro: da 30mila a 45mila persone, con il tasso di disoccupazione dal 4,4 al 6,4%. Cna e Confartigianato chiedono meno burocrazia, accesso al credito e ricambio generazionale.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_crescono_occupati_calano_autonomi_aiutate_fa_impresa-9971886.html",
+          "published": "2026-12-27",
+          "tags": [
+            "Lavoro",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Meno autonomi significa meno giovani che aprono un'impresa. Cosa serve (credito, burocrazia, fisco) perché un under 30 marchigiano scelga di fare impresa qui?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rest Edile di Tolentino: memoria di 500 pagine contro l'interdittiva antimafia",
+          "summary": "L'azienda, guidata dal nuovo amministratore dopo l'arresto di Crucianelli il 22 ottobre nell'inchiesta della Dda sulla ricostruzione, ha depositato in prefettura una memoria di circa 500 pagine contro il preavviso di interdittiva, chiedendo l'audizione e in subordine la prevenzione collaborativa. Secondo l'inchiesta, parte dei cantieri sarebbe stata subappaltata a ditte collegate a 'Ndrangheta e Camorra; sono accuse e il procedimento è in corso.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/26/rest-edile-depositata-la-memoria-chiesta-unalternativa-al-commissariamento-la-prevenzione-collaborativa/2141708/",
+          "published": "2026-12-26",
+          "tags": [
+            "Legalità",
+            "Ricostruzione"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "La ricostruzione post sisma ha bisogno di fiducia e di controlli tempestivi sugli appalti. Come si tutelano insieme legalità e continuità dei cantieri?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Civitanova, area ex Cecchetti: la minoranza rivendica il lavoro dell'ex assessora Belletti",
+          "summary": "Dopo l'accordo tra Comune e lottizzanti per convertire in opere compensative le urbanizzazioni mai realizzate, il gruppo Vince Civitanova sostiene che la soluzione sia frutto del percorso avviato dall'ex assessora all'urbanistica Roberta Belletti, dopo l'impossibilità di realizzare il sottopasso ferroviario previsto dalla convenzione originaria. Il gruppo contesta una narrazione che farebbe passare come nuove scelte già formalizzate.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/26/area-cecchetti-un-lavoro-articolato-portato-avanti-da-belletti-le-opere-non-nascono-annunciandole/2141687/",
+          "published": "2026-12-26",
+          "tags": [
+            "Civitanova",
+            "Urbanistica"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "La riqualificazione delle aree dismesse è una priorità per le città marchigiane. Chi decide cosa farne e come sono coinvolti cittadini e giovani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Treni in ritardo anche a Santo Stefano: il Pd attacca Salvini, interrogazione sul disservizio",
+          "summary": "Il deputato Pd Andrea Casu, vicepresidente della Commissione Trasporti, ricorda tre giorni di inconvenienti sull'Alta Velocità Roma-Napoli e ulteriori disagi sulla rete, dalla Bologna-Ancona all'Intercity Notte Milano-Catania. Annuncia un'interrogazione parlamentare sulle cause e sulle responsabilità, rispondendo agli auguri del ministro Salvini che parlavano del tempo come \"vero lusso\".",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/politica/treni-disagi-matteo-salvini.html",
+          "published": "2026-12-26",
+          "tags": [
+            "Trasporti",
+            "Infrastrutture"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "I ritardi sulla linea adriatica pesano su pendolari e studenti marchigiani. Quali investimenti sulla ferrovia Bologna-Ancona servono davvero per rendere affidabile il trasporto regionale?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
