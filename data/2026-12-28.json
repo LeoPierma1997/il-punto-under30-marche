@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-28",
+  "label": "Lunedì 28 dicembre 2026",
+  "intro": "Si allarga il fronte su Cuba, con il Congresso Usa che frena Trump, mentre Israele colpisce Hezbollah e Tel Aviv è scossa dagli scontri; in Serbia vince il candidato degli studenti. In Italia la manovra va al voto finale in Senato entro martedì; nelle Marche arriva ad Ancona lo yacht congelato dell'oligarca Melnichenko e restano aperti il nodo antimafia della ricostruzione e le partite delle comunali 2027.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Cuba, il Congresso Usa frena Trump: «Non è una minaccia imminente»",
+          "summary": "Mentre l'amministrazione valuta una possibile azione militare contro l'isola, dal Congresso arriva un coro bipartisan secondo cui Cuba non rappresenta una minaccia imminente. Il presidente cubano Díaz-Canel risponde che il Paese è pronto e che non ci sarà «né resa né sorpresa». Trump, in un'intervista a Fox, dice di non essere contento perché Cuba starebbe costruendo droni e missili e parla di un'occasione per «liberare» l'isola.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/il-congresso-mette-in-guardia-trump-cuba-non-e-una-minaccia-imminente_86946c23-2558-4265-93bf-5d09b39f887d.html",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Usa",
+            "Cuba"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Un'azione militare decisa senza un'autorizzazione parlamentare e senza un quadro di diritto internazionale è un precedente pericoloso per tutti. Che ruolo può avere un'Europa che vuole contare, oltre a restare spettatrice?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Israele, ucciso in Libano il capo militare di Hezbollah; a Tel Aviv scontri alla piazza di Netanyahu",
+          "summary": "Un raid israeliano alle porte di Beirut ha ucciso il comandante militare di Hezbollah Mohammad Ali Sharaf, detto Abu Issa; il movimento promette vendetta e parla di una «nuova fase». In patria il premier Eisenkot affronta le proteste convocate dal predecessore Netanyahu, degenerate a Tel Aviv: bloccata per sette ore l'autostrada Ayalon, con quasi 2mila agenti schierati e idranti e granate stordenti usati per disperdere i manifestanti violenti.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/27/israele-proteste-contro-il-governo-eisenkot-convocate-da-netanyahu-decine-di-agenti-feriti"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Medio Oriente",
+            "Israele"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Escalation militare esterna e tensione istituzionale interna si alimentano a vicenda. Dove passa il confine tra protesta legittima e delegittimazione delle istituzioni democratiche, e cosa dice questo alle democrazie europee?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Chip, Trump non firma la stretta sull'export ma lascia passare la legge: tensione con il Congresso su Cina e Taiwan",
+          "summary": "Trump annuncia che non firmerà l'Export Controls Modernization Act del 2026, giudicata dannosa per i rapporti con la Cina, ma consente che la norma proceda. Secondo Axios la Casa Bianca avrebbe avvertito i repubblicani che i limiti all'export di chip rendono «inevitabile» un attacco cinese a Taiwan e il presidente avrebbe chiesto una riunione d'emergenza con deputati e senatori.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_97f7b8ba-ca84-44cc-95dd-058fb2339cad.html"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Usa",
+            "Cina"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Le catene dei semiconduttori sono ormai una questione di sicurezza e di autonomia strategica. Come si protegge l'industria europea quando Washington cambia linea a seconda dei giorni?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ucraina, Zelensky: dopo la tregua di Natale ripresi gli attacchi russi, timori per Capodanno",
+          "summary": "Zelensky denuncia che la Russia ha usato 11 missili balistici e decine di droni contro impianti energetici, acqua e logistica alla vigilia della tregua natalizia di 48 ore e ha ripreso gli attacchi meno di un'ora dopo la sua fine; la seconda tregua è prevista dal 31 dicembre al 2 gennaio. Il ministro Sybiha sostiene che Mosca non vuole la pace, mentre Putin si dice pronto a ripristinare relazioni complete con l'Europa quando i Paesi lo vorranno.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/27/zelensky-avverte-di-massiccio-attacco-russo-entrp-capodanno-morti-in-raid-in-ucraina-colpi",
+          "published": "2026-12-27",
+          "tags": [
+            "Ucraina",
+            "Russia"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Le tregue mediate dagli Usa non fermano i bombardamenti sulle infrastrutture civili. Quale deve essere la risposta europea, oltre agli aiuti: garanzie di sicurezza credibili e una difesa comune?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Serbia, Saičić eletto presidente con l'83,7% (proiezioni): affluenza bassa e voto boicottato da Vučić",
+          "summary": "Secondo le proiezioni della missione indipendente Crta, Radomir Saičić, candidato della Lista Studentesca, è il nuovo presidente della Serbia con l'83,7%, davanti a Ivica Dačić (9,2%) e Bogoljub Karić (4,1%). L'affluenza alle 19 era ferma al 31,8%, contro il 68,9% totale registrato due mesi fa; Aleksandar Vučić non ha presentato candidati e ha boicottato il voto. I dati non sono ancora ufficiali.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_714fcd0e-ea76-450c-9b86-c0420e45e30c.html",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Balcani",
+            "Serbia"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Un movimento nato dagli studenti arriva alla presidenza di un Paese candidato all'Ue. Cosa significa per il percorso europeo della Serbia e per i giovani che chiedono regole e istituzioni credibili?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra al Senato: voto finale entro martedì, opposizioni presentano 1.200 emendamenti",
+          "summary": "La legge di bilancio è approdata in commissione al Senato e punta all'approvazione in aula il 29 dicembre, senza modifiche, per evitare l'esercizio provvisorio. Il centrosinistra ha depositato 1.200 emendamenti, che con ogni probabilità non saranno discussi; il Pd, con Boccia, chiede di votare almeno 18 emendamenti unitari e definisce il testo «la legge della resa». In maggioranza resta aperto il nodo dell'idroelettrico, che dovrebbe passare per ordini del giorno.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+          "published": "2026-12-27",
+          "tags": [
+            "Manovra",
+            "Senato"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una manovra blindata e votata di corsa riduce il Parlamento a notaio. Azione ha criticato l'impianto del testo ma ha rivendicato la battaglia sull'idroelettrico: come si distingue una critica costruttiva dall'opposizione di bandiera?",
+            "refs": [
+              {
+                "label": "Calenda in intervista sulla manovra – Agenzia Vista/Affaritaliani, 3 novembre 2026",
+                "url": "https://www.affaritaliani.it/coffee/video/vista/calenda-sulla-manovra-interventi-a-pioggia-per-accontentare-tutti-senza-risolvere-niente.html"
+              },
+              {
+                "label": "Calenda sull'idroelettrico – Agenzia Nova, 21 dicembre 2026",
+                "url": "https://www.agenzianova.com/news/calenda-giusta-la-battaglia-sullidroelettrico-meloni-ha-avuto-coraggio/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Cosa c'è in manovra: bollo auto, nuovi nati, sgravi per giovani e ceto medio, risorse per la sanità",
+          "summary": "Il testo include l'esenzione dal bollo per veicoli fino a 80 kW, un fondo previdenziale da 100 euro l'anno per i nuovi nati, più mesi di congedo parentale all'80% e voucher babysitter fino a 500 euro al mese. Ci sono benefici in busta paga per i giovani e il ceto medio, nuovi criteri per l'uscita anticipata dal lavoro e più risorse per la sanità, spesso però solo per il 2027. Il Post ha raccolto le 235 misure in 18 temi.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+          "also": [
+            {
+              "source": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/27/grafico-legge-bilancio-2027/"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Giovani",
+            "Manovra"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Sgravi limitati a un anno e interventi diffusi rischiano di non cambiare la vita di chi inizia a lavorare adesso. Calenda ha definito la manovra fatta di piccoli interventi che danno «qualche decina di euro» a una platea larga: cosa servirebbe davvero agli under 30?",
+            "refs": [
+              {
+                "label": "Calenda in intervista sulla manovra – Agenzia Vista/Affaritaliani, 3 novembre 2026",
+                "url": "https://www.affaritaliani.it/coffee/video/vista/calenda-sulla-manovra-interventi-a-pioggia-per-accontentare-tutti-senza-risolvere-niente.html"
+              }
+            ]
+          }
+        },
+        {
+          "title": "La Russa lancia Meloni al Quirinale (in futuro), il campo largo insorge",
+          "summary": "In un'intervista al Corriere della Sera il presidente del Senato dice di vedere «benissimo» Giorgia Meloni presidente della Repubblica, non alla prossima scadenza ma in futuro. Il centrosinistra, già alle prese con le primarie per il candidato premier, reagisce: Italia Viva invita a restare compatti, mentre il Pd con Lorenzin parla di un tentativo di rimescolare le carte per evitare il bilancio della legislatura.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/27/la-russa-per-litalia-vedrei-bene-in-futuro-meloni-presidente-della-repubblica_79d31b65-79b0-4874-a3f6-83a039152a4e.html",
+          "published": "2026-12-27",
+          "tags": [
+            "Quirinale",
+            "Campo largo"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Discutere del Colle nel 2026 serve a spostare l'attenzione dai problemi concreti. Calenda ha definito l'intesa programmatica del centrosinistra una «capitolazione a Conte» e rivendica per Azione una collocazione autonoma al centro: come si costruisce un'offerta riformista che non sia ostaggio dei due blocchi?",
+            "refs": [
+              {
+                "label": "Calenda a Montecitorio sull'intesa del centrosinistra – Agenzia Vista/Quotidiano.net, 22 dicembre 2026",
+                "url": "https://www.quotidiano.net/video/in-vista/calenda-sullaccordo-del-campo-largo-cosa-auguro-loro-di-perdere-e-una-capitolazione-a-conte-jjq1oqkw"
+              },
+              {
+                "label": "Calenda risponde a Renzi – Open, 23 dicembre 2026",
+                "url": "https://open.online/2026/12/23/calenda-renzi-scontro-azione-centrodestra-tajani-bignami-bonelli"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Voto fuorisede, la maggioranza prepara una correzione: finestra per revocare l'iscrizione",
+          "summary": "A pochi giorni dalla scadenza del 31 dicembre per iscriversi alle liste dei fuorisede, Fratelli d'Italia presenta un ordine del giorno alla manovra per introdurre una finestra di 7 giorni dall'indizione dei comizi in cui revocare l'iscrizione. Resta incerta la data delle politiche 2027, tra ipotesi di election day con le amministrative o voto a ottobre; l'election day renderebbe difficile votare fuori sede.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html",
+          "published": "2026-12-27",
+          "tags": [
+            "Fuorisede",
+            "Elezioni"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Per studenti e lavoratori under 30 lontani da casa, votare dove si vive non può dipendere da cavilli e scadenze incerte. Come si garantisce un diritto di voto effettivo e stabile, senza correzioni dell'ultimo minuto?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Milleproroghe 2027: scudo penale per i medici, multe congelate, contratti a termine oltre i 12 mesi",
+          "summary": "Il decreto approvato dal Consiglio dei ministri del 22 dicembre prolunga fino al 31 dicembre 2027 lo scudo penale per i sanitari in caso di grave carenza di personale e sospende per la quinta volta l'adeguamento delle multe all'inflazione. Per tutto il 2027 i contratti collettivi aziendali potranno prevedere contratti a termine oltre i 12 mesi; slitta anche l'adeguamento degli stipendi dei magistrati (727 milioni nel 2027).",
+          "source": "Sky TG24",
+          "url": "https://tg24.sky.it/politica/2026/12/22/decreto-milleproroghe-2027-misure-cdm-novita",
+          "published": "2026-12-23",
+          "tags": [
+            "Governo",
+            "Milleproroghe"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Le proroghe annuali diventano stabili per inerzia. Quante di queste norme «temporanee» sono rinvii di riforme mai fatte, e cosa significa per precari e giovani medici?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Ancona, arriva il superyacht «A» dell'oligarca Melnichenko, congelato dal 2022",
+          "summary": "Il veliero di 143 metri riconducibile a Andrey Melnichenko, sotto congelamento amministrativo dal 12 marzo 2022 per le sanzioni Ue, è atteso lunedì mattina nel porto di Ancona scortato dalla Guardia di finanza dopo oltre quattro anni nel golfo di Trieste. Resterà circa sei mesi al Molo San Francesco per una manutenzione straordinaria; secondo alcuni calcoli il mantenimento costerebbe allo Stato circa 30mila dollari al giorno e dal 2022 circa 50 milioni di dollari.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/yacht-ancona-russo-a-arriva-quando.html",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/27/dopo-quattro-anni-e-mezzo-lo-yacht-a-lascia-il-golfo-di-trieste_2159fd46-7b69-4821-93fd-b723453fe8d6.html"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Sanzioni",
+            "Ancona"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Un bene sequestrato che costa milioni ai contribuenti pone una domanda di trasparenza: chi paga la custodia e a quali condizioni la città ne trae un ritorno concreto, per esempio in lavoro per i cantieri locali?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rest Edile, la difesa chiede la sospensione del procedimento antimafia: nuovo amministratore e quote al centro",
+          "summary": "La società di Tolentino, destinataria di un preavviso di interdittiva dalla Struttura di missione antimafia, ha presentato oltre alla memoria un'istanza di sospensione che richiama l'articolo 86 del Codice antimafia: l'amministratore non è più Enrico Crucianelli, in carcere dal 22 ottobre nell'inchiesta della Dda sulla ricostruzione, ma Luca Mira. La Struttura contesta che Crucianelli detenga l'82% delle quote; la società chiede audizione, archiviazione o in alternativa la prevenzione collaborativa. Le accuse non sono accertate.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/27/crucianelli-nellistanza-di-sospensiva-la-chiave-dellarticolo-86/2141965/",
+          "published": "2026-12-27",
+          "tags": [
+            "Ricostruzione",
+            "Legalità"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "La ricostruzione post-sisma è la più grande opportunità economica dell'entroterra: come si bilanciano controlli antimafia severi e continuità di cantieri e lavoro, senza penalizzare le imprese sane?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Manovra, cosa cambia per le Marche: Irpef, giovani e sgravi con la Zes unica",
+          "summary": "L'aliquota Irpef del 33% sale fino a 55mila euro (risparmio massimo 500 euro, solo per il 2027) e potrebbero beneficiare del 5% sugli aumenti contrattuali quasi 180mila lavoratori marchigiani, secondo la stima del giornale. Gli under 30 con primo contratto stabile nel 2026-27 pagano l'Irpef sul 70% del reddito fino a 40mila euro; con la Zes unica lo sgravio per assumere un under 35 arriva a 650 euro al mese (500 il valore ordinario), 800 per le donne disoccupate.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/manovra_buste_paga_famiglie_cosa_cambia_marche_bonus_sgrazi-9973549.html",
+          "published": "2026-12-28",
+          "tags": [
+            "Lavoro",
+            "Giovani"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Gli incentivi alle assunzioni under 35 in Zes unica sono una leva per le imprese marchigiane. Bastano a trattenere i giovani che oggi emigrano, o servono salari e servizi migliori?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Provincia di Pesaro Urbino, bilancio 2027-2029 tra tagli e 34 milioni di progetti per le scuole del sisma",
+          "summary": "Il consiglio provinciale ha adottato a maggioranza gli schemi di bilancio: sette progetti su scuole di Pesaro, Urbino e Fano per circa 34 milioni saranno presentati alla struttura commissariale sisma 2022. Pesano però i tagli statali, con un impatto negativo di 2,65 milioni nel 2027, e i rinnovi contrattuali per circa 500mila euro l'anno non coperti dallo Stato, tanto che il pieno turnover del personale sarà difficile.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-bilancio-previsione-2027-2029-provincia-pesaro-sette-interventi-scuole-risorse-sisma/",
+          "published": "2026-12-27",
+          "tags": [
+            "Province",
+            "Scuole"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Le Province gestiscono scuole superiori e strade ma senza risorse certe. Chi garantisce la sicurezza degli edifici scolastici se i trasferimenti non arrivano e la programmazione dipende dai fondi straordinari?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Civitanova, il dopo Ciarapica: centrodestra senza candidato, salta Borroni, Vince Civitanova verso il «terzo polo»",
+          "summary": "In vista delle prossime comunali, Andrea Foglia (Progetto Civitanova) ha già raccolto consensi nel centrosinistra e non solo, mentre il centrodestra non ha un nome: l'ipotesi di Pierpaolo Borroni (FdI) è tramontata e il partito cerca un outsider. Vince Civitanova lavora a una lista civica alternativa con Roberta Belletti, e resta incerta la scelta di Futuro Nazionale, il partito di Vannacci.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/27/rebus-anti-foglia-nel-centrodestra-salta-borroni-e-spunta-lipotesi-outsider/2140798/",
+          "published": "2026-12-27",
+          "tags": [
+            "Comunali",
+            "Civitanova"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Dopo dieci anni di governo la città cerca un progetto, non solo un nome. Su quali priorità (giovani, lavoro, servizi) si costruirà una proposta credibile e civica?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Jesi verso le comunali 2027: Bocchini apre alla candidatura, il centrosinistra conferma Fiordelmondo",
+          "summary": "L'imprenditore Pierluigi Bocchini, presidente di Clabo ed ex presidente di Confindustria Ancona, ha detto con un post di non tirarsi indietro se le sue idee saranno condivise: nei primi due anni decoro, sicurezza e mobilità, poi turismo e logistica. Per Pd, Con Senso Civico e Jesi in Comune resta il sostegno al sindaco uscente Lorenzo Fiordelmondo.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/jesi/attualita-jesi-politica-elezioni-2027-bocchini-candidatura-centrosinistra-fiordelmondo/",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/politica/elezioni-comunali-2027-jesi-pierluigi-bocchini.html"
+            }
+          ],
+          "published": "2026-12-27",
+          "tags": [
+            "Comunali",
+            "Jesi"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "La presenza di candidati dal mondo dell'impresa riapre il tema della competenza amministrativa. Cosa chiedono i giovani jesini alla prossima amministrazione, oltre a decoro e sicurezza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Turismo, nei primi nove mesi del 2026 oltre 11 milioni di presenze: cresce l'entroterra",
+          "summary": "Secondo i dati provvisori dell'Osservatorio regionale, tra gennaio e settembre arrivi a 2,74 milioni (+5,41%) e presenze a 11 milioni (+3,92%). Gli stranieri fanno il salto maggiore (+10,49% di notti, Germania in testa), e nei comuni montani le presenze crescono del 13,71%. Maggio è il mese che vola (+20%), agosto cala dell'1%.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_turismo_presenze_aumentano_stranieri_senigallia_regina_estate-9969418.html",
+          "published": "2026-12-24",
+          "tags": [
+            "Turismo",
+            "Entroterra"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Il turismo dell'entroterra cresce da una base piccola. Come si trasformano questi numeri in lavoro stabile e servizi per i giovani che vivono nei borghi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "San Benedetto, il comitato Rigenera Sbt contro la demolizione del parcheggio dell'ospedale sull'Albula",
+          "summary": "Il comitato contesta la decisione del Genio Civile regionale di demolire il parcheggio riservato ai dipendenti dell'ospedale Madonna del Soccorso, lungo il torrente Albula soggetto a piene. Propone di intervenire a monte con opere strutturali, gestire in sicurezza l'area di sosta e valorizzare i terreni dietro l'ospedale: la sicurezza idraulica, dice, non deve ricadere su pazienti e operatori.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ascoli/san-benedetto-comitato-rigenera-sbt-contro-demolizione-parcheggio-riservato-dipendenti-ast/",
+          "published": "2026-12-26",
+          "tags": [
+            "Sanità",
+            "Territorio"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Messa in sicurezza dai rischi idraulici e accessibilità dei servizi sanitari devono procedere insieme. Qual è il piano della Regione per l'Albula, e chi decide con quali tempi?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
