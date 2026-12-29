@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-29",
+  "label": "Martedì 29 dicembre 2026",
+  "intro": "Dopo il raid Usa su Cuba, oggi riunione d'emergenza dell'Onu e un'Europa cauta; Kiev e Mosca concordano uno scambio di 700 prigionieri. In Italia il Senato vota la fiducia e il sì definitivo alla manovra, mentre dal Pnrr arriva l'ultima rata da 28,4 miliardi; nelle Marche il Consiglio regionale approva il Defr e i Revisori segnalano il calo delle risorse autonome.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Cuba, raid Usa su L'Avana: Trump parla di droni distrutti e minaccia un attacco più ampio",
+          "summary": "Gli Stati Uniti hanno bombardato un sito militare-imprenditoriale a Casablanca, nel municipio di Regla, a L'Avana: per il governo cubano un ferito e danni, in un'area «densamente popolata». Trump sostiene di aver distrutto armamenti offensivi, tra cui droni, e minaccia un'azione più ampia in caso di reazione; il segretario alla Difesa Hegseth promette una risposta militare decisa. Secondo Eunews le bombe di precisione sganciate sarebbero 32, come detto da Trump a Fox.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/28/attacco-a-cuba-cosa-sappiamo-finora-sul-bombardamento-usa-e-sui-suoi-motivi",
+          "also": [
+            {
+              "source": "Eunews",
+              "url": "https://www.eunews.it/2026/12/28/costa-e-von-der-leyen-intervengono-in-ritardo-su-cuba-ma-senza-condannare-lattacco-degli-usa/"
+            }
+          ],
+          "published": "2026-12-28",
+          "tags": [
+            "Usa",
+            "Cuba"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Un'azione militare contro uno Stato sovrano, motivata da minacce che nessuno ha verificato, indebolisce il diritto internazionale su cui si regge anche la sicurezza dell'Europa. Può un'Europa che si dice potenza geopolitica limitarsi a chiedere «moderazione»?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, riunione d'emergenza all'Onu su richiesta di Russia e Cina; condanne da Pechino e Lula",
+          "summary": "Il Consiglio di Sicurezza si riunisce oggi alle 16 (ora italiana) su richiesta di Mosca e Pechino per «l'uso illegale della forza» Usa. Il ministro degli Esteri cinese Wang Yi parla di uso «arbitrario» della forza e dice che la Cina sostiene Cuba nella difesa della sovranità; il presidente brasiliano Lula, in una lettera ai membri del Consiglio, definisce «inaccettabili» le azioni di Washington e chiede una riunione urgente.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/pechino-contro-uso-arbitrario-forza-da-parte-usa-sosteniamo-difesa-sovranita_95f6f8b7-489f-4d8f-b1ce-3d0e1672bc0e.html"
+            },
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html"
+            }
+          ],
+          "published": "2026-12-28",
+          "tags": [
+            "Onu",
+            "Cuba"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Sul tavolo dell'Onu la crisi diventa anche uno scontro di blocchi, con Russia e Cina che si presentano come garanti del diritto internazionale. Quale credibilità resta all'Occidente se è il primo a violare le regole che pretende dagli altri?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, l'Ue dopo ore di silenzio: von der Leyen chiede de-escalation, Costa richiama il diritto internazionale",
+          "summary": "Dopo oltre sette ore, la presidente della Commissione von der Leyen ha chiesto «massima moderazione, rapida de-escalation» e rispetto della Carta Onu, ricordando anche la repressione del governo cubano. Il presidente del Consiglio europeo Costa ha osservato che ogni violazione del diritto internazionale rende il mondo «più pericoloso». Nessuna condanna esplicita dell'attacco: Eunews sottolinea toni privi di accenti giudicanti verso Trump.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/28/costa-e-von-der-leyen-intervengono-in-ritardo-su-cuba-ma-senza-condannare-lattacco-degli-usa/",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/28/cuba-lue-chiede-a-trump-massima-moderazione-e-rispetto-del-diritto-internazionale-dopo-il-"
+            }
+          ],
+          "published": "2026-12-28",
+          "tags": [
+            "Ue",
+            "Politica estera"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "La risposta lenta e cauta di Bruxelles mostra il limite di una politica estera europea senza voce comune né strumenti. Senza difesa e diplomazia unitarie, l'Ue può solo commentare: da dove si comincia a costruirle?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ucraina e Russia concordano le liste per uno scambio di 700 prigionieri",
+          "summary": "Il negoziatore ucraino Arakhamia annuncia l'intesa sugli elenchi per uno scambio il 30 dicembre; il deputato russo Saraliev conferma un accordo «700 contro 700», con tempi tra mercoledì e giovedì. I messaggi su Telegram non precisano modalità e identità dei prigionieri.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_b92d5776-a2ee-4b31-aa8f-fb66aab65d6c.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Ucraina",
+            "Russia"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Gli scambi di prigionieri sono l'unico canale che continua a funzionare mentre la guerra prosegue. Cosa servirebbe perché dal dialogo umanitario si passi a un negoziato vero che non sacrifichi la sovranità ucraina?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fico a Mosca da Putin: «Stop alle sanzioni», la Slovacchia contesta in tribunale il divieto Ue al gas russo",
+          "summary": "Il premier slovacco, dopo l'uscita di scena di Orbán in aprile il leader Ue più vicino al Cremlino, dice a Putin di voler costruire relazioni «normali» e respinge una nuova «cortina di ferro» tra Russia e Occidente. La Slovacchia, dipendente dall'energia russa, impugna davanti alla giustizia Ue lo stop alle importazioni di gas russo entro fine 2027.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/28/mosca-il-premier-slovacco-fico-incontra-putin-e-invoca-lo-stop-alle-sanzioni-lue-ha-bisogn",
+          "published": "2026-12-28",
+          "tags": [
+            "Ue",
+            "Slovacchia"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Un Paese membro che chiede la fine delle sanzioni proprio mentre il Cremlino bombarda l'Ucraina mette alla prova l'unità europea. Quanto costa, in sicurezza e credibilità, la dipendenza energetica dalla Russia?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, il governo pone la fiducia al Senato: oggi dichiarazioni di voto e ok definitivo",
+          "summary": "Il governo ha posto la questione di fiducia sulla legge di bilancio, già approvata dalla Camera il 22 dicembre. Oggi dalle 11 dichiarazioni di voto in diretta tv, dalle 12.30 circa la chiama dei senatori e a seguire il voto finale. Le opposizioni attaccano il testo in quella che ANSA definisce l'ultima battaglia in Aula.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_22e404c6-861f-4a1d-8b16-9a5409e5d103.html",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html"
+            }
+          ],
+          "published": "2026-12-28",
+          "tags": [
+            "Manovra",
+            "Senato"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Anche quest'anno una manovra blindata dalla fiducia, senza reale confronto sul merito. Azione ha portato emendamenti su idroelettrico e conto monointestato, in parte accolti: serve però anche una discussione sulle priorità, a partire dai giovani.",
+            "refs": [
+              {
+                "label": "Elena Bonetti (presidente di Azione) sul conto monointestato – Open, 23 dicembre 2026",
+                "url": "https://open.online/2026/12/23/calenda-renzi-scontro-azione-centrodestra-tajani-bignami-bonelli"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Cuba, Palazzo Chigi chiede di evitare l'escalation; il campo largo vuole una condanna, ma pesa il nodo Ucraina",
+          "summary": "Palazzo Chigi auspica che le preoccupazioni Usa siano affrontate nel rispetto del diritto internazionale ed evitando ulteriori azioni militari, ricordando i circa seicento italiani sull'isola. Schlein, Conte, Bonelli e Fratoianni chiedono al governo una condanna netta dell'attacco; dai Cinque Stelle arriva il parallelo con l'Ucraina, che resta un punto di frizione nel centrosinistra.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/il-campo-largo-chiede-una-condanna-chiara-su-cuba-ma-resta-il-nodo-di-kiev_b6a822a9-c296-44e1-a302-5b6f51b63a40.html"
+            },
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/schlein-il-governo-condanni-lattacco-usa-a-cuba-si-attivi-per-fermare-trump_fb9f5734-1829-40e0-b9d1-16f956ba09f1.html"
+            }
+          ],
+          "published": "2026-12-28",
+          "tags": [
+            "Esteri",
+            "Governo"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Chi invoca il diritto internazionale per Cuba ma lo relativizza per Kiev usa due pesi e due misure. Una politica estera credibile difende le regole sempre, e ogni volta.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pnrr, dalla Commissione l'ultima rata da 28,4 miliardi: all'Italia 194,4 miliardi in totale",
+          "summary": "Bruxelles ha versato la decima e ultima rata del Piano, portando a 194,4 miliardi i fondi Recovery erogati all'Italia; l'Ue chiude tutti i pagamenti programmati, 567,6 miliardi e oltre il 99% delle risorse. Il vicepresidente Fitto e il ministro Foti parlano di risultato storico; Lollobrigida ricorda che nella revisione le risorse per l'agricoltura sono passate da 3,6 a 8,9 miliardi.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html",
+          "published": "2026-12-28",
+          "tags": [
+            "Pnrr",
+            "Ue"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Finiscono i soldi europei: ora conta che cosa resta in scuole, ricerca e infrastrutture, non il numero dei traguardi raggiunti. Come si evita che il dopo-Pnrr diventi un vuoto per i giovani e per il Sud?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Gas oltre i 66 euro al megawattora: il Mef avverte che il caro energia può frenare i consumi",
+          "summary": "Il Ttf di Amsterdam sale del 4,3% e resta sopra i 66 euro/MWh. Nel programma di emissione dei titoli per il primo trimestre 2027, il Tesoro indica l'inflazione come principale rischio per le prospettive di breve termine e segnala che i prezzi dell'energia possono frenare potere d'acquisto e consumi. Auspicata una crescita all'1%, con una crescita acquisita allo 0,9%.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/mef-inflazione-principale-fattore-di-rischio-caro-energia-puo-frenare-consumi_d2622d33-5b1d-404b-b59b-2759485da002.html",
+          "also": [
+            {
+              "source": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html"
+            }
+          ],
+          "published": "2026-12-28",
+          "tags": [
+            "Energia",
+            "Economia"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "L'energia cara è una tassa occulta su famiglie e imprese. Che cosa fa la manovra per l'autonomia energetica, tra rinnovabili, nucleare e reti?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Terzo Valico, i cantieri ripartono il 4 gennaio: primo treno tra fine 2028 e inizio 2029",
+          "summary": "Il presidente della Liguria Bucci illustra il nuovo cronoprogramma: fine dei lavori edili nel 2027, attrezzaggio nel 2028 e primo treno tra fine 2028 e inizio 2029, «non arriveremo al 2030». Dopo mesi di cantiere fermo, la manovra assicura 2,4 miliardi di copertura disponibili da gennaio.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/bucci-primo-treno-sul-terzo-valico-tra-fine-2028-e-inizio_1243f213-a32d-44c6-ad52-871d7c0a8cb4.html",
+          "published": "2026-12-28",
+          "tags": [
+            "Infrastrutture",
+            "Ferrovie"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Un'opera strategica per i porti e i collegamenti con il Nord Europa ha rischiato lo stop per mancanza di fondi. Come si garantiscono tempi e coperture certe alle grandi opere, comprese quelle che servono all'Adriatico?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Regione Marche, il Consiglio approva il Defr 2027-2029: 19 sì e 9 no, bocciati 21 emendamenti",
+          "summary": "L'Assemblea legislativa ha approvato a maggioranza il Documento di economia e finanza regionale, respingendo 21 emendamenti e cinque ordini del giorno della minoranza. Oggi si passa a legge di stabilità e bilancio di previsione 2027-2029. FdI parla di nessun aumento delle tasse e indebitamento ridotto; il Pd definisce il documento elusivo e privo di strategia.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/28/il-consiglio-regionale-approva-il-documento-di-economia-e-finanza-20272029_1e7b8881-05e0-489f-b2d3-e85e7453c8b0.html",
+          "also": [
+            {
+              "source": "ANSA Marche",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/28/canafoglia-fdi-nessun-aumento-delle-tasse-e-indebitamento-ridotto_923420d1-dfdf-477c-9102-e39e277d1a76.html"
+            }
+          ],
+          "published": "2026-12-28",
+          "tags": [
+            "Bilancio",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Un documento di programmazione senza una visione chiara su giovani, lavoro qualificato e crescita rischia di non incidere. Quali priorità avrebbe dovuto indicare la Regione per fermare l'emigrazione dei giovani marchigiani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Bilancio regionale, i Revisori danno parere favorevole ma con riserve: risorse autonome in calo del 19,5%",
+          "summary": "Secondo il parere del 26 dicembre, il pareggio c'è ma le risorse autonome scendono da 158,2 milioni nel 2027 a 127,4 nel 2029. Il risultato di amministrazione presunto 2026 è di 960,1 milioni, con una parte disponibile negativa per 273,8 milioni legata a mutui autorizzati e non ancora contratti. Tra le priorità i Revisori indicano controllo di liquidità e debito e tenuta dei conti della sanità; rilievi anche sul volo Ancona-Roma.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/28/bilancio-regione-marche-ok-dei-revisori-ma-attenzione-a-calo-risorse-autonome_43495787-40a4-47ae-857b-7fa0aa45fb64.html",
+          "published": "2026-12-28",
+          "tags": [
+            "Conti",
+            "Revisori"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Se le entrate proprie calano e il debito autorizzato cresce, la sostenibilità dei conti va spiegata ai cittadini. Quali spese sono investimenti e quali no?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ricostruzione, la maggioranza boccia l'ordine del giorno per destinare l'avanzo del Consiglio ai terremotati",
+          "summary": "Durante il bilancio dell'Assemblea è stato respinto l'atto sottoscritto da tutta la minoranza, che proponeva di usare l'avanzo di amministrazione per i terremotati colpiti dalle conseguenze dello «scandalo sisma». Caporossi e Seri accusano la maggioranza di dire «no» ai cittadini in difficoltà. Intanto Avs contesta la riconferma di Castelli a commissario alla ricostruzione.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/28/caporossi-seri-bocciata-proposta-di-dare-avanzo-del-consiglio-a-terremotati_540a3a0e-6f2f-4a25-aa9a-a088094aeedf.html",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/attualita/castelli-riconfermato-commissario-ricostruzione-avs-marche-attacca.html"
+            }
+          ],
+          "published": "2026-12-28",
+          "tags": [
+            "Ricostruzione",
+            "Sisma"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Sulla ricostruzione servono controlli rigorosi e trasparenza, perché gli errori li pagano le comunità del cratere. Come si garantiscono tempi certi senza ridare spazio al malaffare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Piano casa, la Consulta dichiara illegittime le proroghe 2022-2023: a Civitanova stop all'ex hotel Aquamarina",
+          "summary": "La Corte costituzionale, su questioni sollevate dal Tar delle Marche nei ricorsi contro la demolizione e ricostruzione dell'ex hotel di viale Matteotti, ha giudicato illegittime le ultime due proroghe del Piano casa regionale. Le domande non ancora evase non potranno essere accolte. Solo a Civitanova risultavano almeno 500 nuove abitazioni e 160 permessi alla fine del 2023.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/28/piano-casa-incostituzionale-ce-lo-stop-le-domande-non-ancora-evase-non-potranno-essere-accolte/2142196/",
+          "published": "2026-12-28",
+          "tags": [
+            "Urbanistica",
+            "Consulta"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "Una norma nata come temporanea e prorogata per anni ha finito per aggirare la pianificazione. Quale politica della casa serve davvero ai giovani, senza deroghe permanenti?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità, Mancinelli (Pd): nel bilancio ennesimi rinvii sugli ospedali di Pesaro, San Benedetto, Macerata e Camerano",
+          "summary": "La capogruppo del Pd accusa la maggioranza di promesse mai mantenute sull'edilizia ospedaliera, ricordando che i lavori dell'Inrca di Camerano erano dati per conclusi a fine 2026 e che l'avvio dell'ospedale di Pesaro slitta ancora. Critica anche i circa 7 milioni l'anno per i voli di continuità, chiedendo risorse per il trasporto gratuito degli studenti. Sono dichiarazioni di opposizione, non verificate.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/28/mancinelli-pd-sulledilizia-sanitaria-solo-promesse-di-propaganda_af57aac8-e09f-4c3d-97cc-e61f9f3fe33e.html",
+          "published": "2026-12-28",
+          "tags": [
+            "Sanità",
+            "Ospedali"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "I cittadini misurano la sanità in tempi di attesa e servizi, non in annunci di nuovi ospedali. Quali tempi e responsabilità sono stati dichiarati e quali rispettati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sicurezza sul lavoro, Mastrovincenzo (Pd): nel Defr citata una sola volta, morti da 14 a 16",
+          "summary": "Secondo il consigliere dem, nel documento di 156 pagine il tema compare una sola volta, mentre nelle Marche gli infortuni denunciati crescono dell'1,23%, i decessi sul lavoro passano da 14 a 16 e le malattie professionali salgono del 20,5%. Chiede più controlli, formazione e campagne di sensibilizzazione. Cifre e accuse sono attribuite al consigliere.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/28/mastrovincenzo-pd-la-regione-dimentica-infortuni-e-morti-sul-lavoro_6091ad9d-c2e0-4e1f-95c0-94141352f781.html",
+          "published": "2026-12-28",
+          "tags": [
+            "Lavoro",
+            "Sicurezza"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Ogni morte sul lavoro è un fallimento della prevenzione. Ispezioni, formazione e controlli devono essere una priorità trasversale, non una battaglia di parte.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Alluvione 2024, al via la seconda fase dei ristori: scadenze il 16 e il 22 febbraio",
+          "summary": "Il Comune di Osimo comunica l'avvio della seconda fase di contributi per i danni dell'alluvione del settembre 2024, che amplia le voci ammesse: seconde case e arredi per i privati, macchinari, impianti e scorte per le imprese. Possono accedere i soggetti che avevano presentato i modelli B1 e C1, anche se esclusi dai primi ristori. Termini: 16 febbraio per i privati, 22 per le attività economiche. Tra gli alluvionati resta amarezza.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ancona/attualita-alluvione-settembre-2024-ristori-famiglie-imprese/",
+          "published": "2026-12-28",
+          "tags": [
+            "Alluvione",
+            "Ristori"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "A più di due anni dall'alluvione, famiglie e imprese chiedono tempi certi e procedure semplici. Come si evita di fare ripartire chi è colpito da calamità a ogni nuova fase?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Zes unica, il Consiglio regionale allarga la platea dei beneficiari: Pd, servono più fondi",
+          "summary": "La capogruppo Pd Valeria Mancinelli osserva che, se le risorse restano invariate e i beneficiari aumentano, la dotazione per ciascuno cala; allargare ha senso solo con più fondi. Senza un'idea su quali processi industriali incentivare, avverte, si rischia l'erogazione «a pioggia» che non affronta i nodi strutturali dell'economia marchigiana.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/28/mancinelli-pd-ok-ad-allargamento-beneficiari-zes-ma-servono-piu-fondi_0451cef2-e683-464b-b2c1-6738a7919856.html",
+          "published": "2026-12-28",
+          "tags": [
+            "Zes",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Gli incentivi funzionano se legati a obiettivi chiari: innovazione, produttività, lavoro qualificato. Quali settori delle Marche vanno sostenuti per trattenere i giovani?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
