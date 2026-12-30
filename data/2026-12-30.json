@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-30",
+  "label": "Mercoledì 30 dicembre 2026",
+  "intro": "Dopo il raid Usa su Cuba, Trump parla di colloqui ma tiene aperta l'opzione di un nuovo attacco e l'Ue resta cauta; Kiev colpita poche ore prima della tregua di Capodanno. In Italia la manovra è legge e il governo vara il decreto Ucraina con il compromesso Meloni-Salvini; nelle Marche il Consiglio regionale approva il bilancio 2027-2029 tra le polemiche su voli e sanità.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Cuba, Trump: «I colloqui di Rubio vanno bene», ma Washington è pronta a un altro attacco",
+          "summary": "Dal vertice «Shield of the Americas» in Florida, Trump dice che il segretario di Stato Rubio parla ogni giorno con L'Avana per presentare le condizioni americane e che gli Usa «si riservano ogni opzione». I colloqui «stanno andando bene», ma un nuovo attacco partirà «se necessario». Rubio non ha voluto precisare con chi e su cosa si tratti.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Usa",
+            "Cuba"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Si negozia con la minaccia di un secondo raid sul tavolo: è diplomazia o ultimatum? Un'Europa che si dice attore geopolitico quale ruolo gioca in questa trattativa, oltre a chiedere moderazione?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Kiev colpita nella notte da missili e droni: un morto e quattro feriti, stasera scatta la tregua di Capodanno",
+          "summary": "I raid russi su Kiev e dintorni hanno causato un morto e quattro feriti, a poche ore dall'inizio del cessate il fuoco di Capodanno. Zelensky aveva avvertito che Mosca preparava circa 70 missili, sulla base di informazioni dell'intelligence: è il terzo allarme in una settimana. La tregua dovrebbe iniziare alle 22:01 ora italiana di oggi e durare fino alla stessa ora di venerdì.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/29/zelensky-la-russia-prepara-un-massiccio-attacco-missilistico-prima-della-tregua"
+            }
+          ],
+          "published": "2026-12-30",
+          "tags": [
+            "Ucraina",
+            "Tregua"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Una tregua di due giorni annunciata e preceduta da un attacco: quanto vale come segnale negoziale? Cosa serve perché le pause diventino un cessate il fuoco duraturo, con garanzie di sicurezza per Kiev?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, Guterres: «Gli Stati Uniti hanno violato il diritto internazionale»; riunione straordinaria dell'Onu",
+          "summary": "Il segretario generale dell'Onu ha detto che l'attacco Usa viola il diritto internazionale e ha chiesto di tenere al centro il popolo cubano, già in forte difficoltà economica e umanitaria. La riunione straordinaria del Consiglio di sicurezza è stata chiesta da Cuba con il sostegno di Cina e Russia. Washington sostiene di aver colpito un programma «segreto» di droni e missili; ci sono state proteste a Parigi, Berlino e Madrid.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/29/cuba-guterres-gli-stati-uniti-hanno-violato-il-diritto-internazionale",
+          "published": "2026-12-29",
+          "tags": [
+            "Onu",
+            "Diritto internazionale"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Se il Consiglio di sicurezza è paralizzato dai veti incrociati di Usa, Russia e Cina, chi difende le regole comuni? È l'argomento più forte per un'Europa capace di parlare con una voce sola.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, l'Ue non condanna gli Usa: Kallas chiede «massima moderazione», dichiarazione sostenuta da tutti tranne la Slovacchia",
+          "summary": "Dopo oltre dodici ore di silenzio, l'Alta rappresentante Kaja Kallas ha espresso «preoccupazione» per l'azione militare e ha esortato tutte le parti a evitare ulteriori operazioni, ricordando che la Carta dell'Onu va rispettata. Come von der Leyen e Costa, non ha condannato esplicitamente Washington. La dichiarazione è sostenuta da tutti gli Stati membri tranne la Slovacchia.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/29/kallas-non-condanna-lattacco-usa-su-cuba-le-parti-esercitino-la-massima-moderazione-ed-evitino-azioni-militari/",
+          "published": "2026-12-29",
+          "tags": [
+            "Ue",
+            "Politica estera"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Prudenza diplomatica o incapacità di dire le cose per nome? Il caso Cuba mostra il costo di una politica estera europea che si regge su una dichiarazione che un solo Stato può fare a pezzi.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Il Brasile avvia le contromisure commerciali contro l'Ue su pollame, miele e antimicrobici",
+          "summary": "Il governo brasiliano ha avviato il 28 dicembre, in base alla legge sulla reciprocità economica, la procedura per possibili contromisure contro l'Ue. Contesta le restrizioni all'export di carne di pollame e miele, mantenute nonostante l'esito positivo di un audit della Commissione, e il regolamento Ue 2019/6 sugli antimicrobici, giudicato poco trasparente e discriminatorio. Le conseguenze toccano anche la carne bovina.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/in-brasile-governo-avvia-procedura-per-contromisure-commerciali-contro-lue_5c19f2b1-5c47-431d-b020-e26cbbe16e63.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Commercio",
+            "Ue-Brasile"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Standard sanitari europei e accordi commerciali: come si tengono insieme tutela dei consumatori e apertura dei mercati senza che le norme diventino un pretesto, o sembrino tali?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Manovra, il Senato dà il via libera definitivo: fiducia con 112 sì, legge con 107 a 60",
+          "summary": "La legge di bilancio, la quinta del governo Meloni, ottiene la fiducia con 112 voti favorevoli ed è poi approvata con 107 sì e 60 no. Vale oltre 26 miliardi e tiene insieme taglio Irpef per il ceto medio, Quota 64, incentivi alle imprese e un nuovo condono. Meloni la definisce «seria e responsabile»; le opposizioni dicono «per fortuna è l'ultima» della legislatura. Un decreto bollette è atteso a gennaio.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Manovra",
+            "Conti pubblici"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "26 miliardi, un condono e Quota 64: dove sono le riforme strutturali e cosa resta ai giovani, che quelle pensioni le pagheranno? Un test utile per misurare le priorità del governo sul debito.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ucraina, via libera del Cdm al decreto aiuti: compromesso Meloni-Salvini sul calendario delle armi",
+          "summary": "Il Consiglio dei ministri approva il decreto che fa da cornice per il 2027 agli aiuti anche militari a Kiev. Salvini rivendica l'impegno a non inviare armi fino a fine legislatura; Fazzolari replica che il testo è identico a quello dell'anno scorso e che il prossimo pacchetto arriverebbe comunque non prima di fine 2027. La linea del governo, dice, «non è cambiata».",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Ucraina",
+            "Governo"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Due letture opposte dello stesso accordo, una per ciascun elettorato. Un sostegno a Kiev che si regge su ambiguità calcolate è credibile verso alleati e avversari?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, Tajani riferisce alle Camere: «Comprendiamo gli Usa, ma l'opzione militare non è la soluzione»; l'opposizione attacca",
+          "summary": "Il ministro degli Esteri dice che i timori americani devono trovare risposta nel diritto internazionale e che la sicurezza dei circa 1.500 italiani a Cuba non presenta criticità. Il governo evita una condanna esplicita dell'attacco per non incrinare il rapporto con Trump; le opposizioni parlano di subalternità («vassalli»).",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Cuba",
+            "Governo"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "L'Italia può essere alleata degli Usa e dire con chiarezza che il diritto internazionale vale anche per gli amici? La linea «comprensione ma no all'opzione militare» è prudenza o equidistanza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Valditara: «Gli studenti segnalino i prof che fanno propaganda»; Pd e M5s: clima di sospetto nelle scuole",
+          "summary": "Intervistato da Libero, il ministro dell'Istruzione dice che gli studenti hanno diritto a una formazione «non ideologica» e che le segnalazioni, anche via cellulare, sono benvenute; cita casi a San Severo, Andria e Pistoia per i quali sono stati avviati accertamenti. Per il Pd (Ascani) si erode la libertà d'insegnamento; anche il M5s protesta.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/valditara-gli-studenti-segnalino-i-prof-che-fanno-propaganda_53f2cb4f-9a72-456c-8f37-7a74c85047f3.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Scuola",
+            "Libertà"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Come si difende una scuola pluralista senza trasformare gli studenti in controllori? Distinguere tra indottrinamento e libertà di insegnamento è una questione di regole chiare, non di delazione.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Voto fuori sede, la maggioranza prepara la correzione: si potrà revocare l'iscrizione fino a 7 giorni dopo la convocazione dei comizi",
+          "summary": "Un ordine del giorno di Fratelli d'Italia, sostenuto dalla maggioranza, impegna il governo a introdurre la revoca della richiesta di voto fuori sede fino a 7 giorni dopo la convocazione delle elezioni. La norma, nella stessa legge della riforma elettorale, prevede domanda entro il 31 dicembre per chi è già fuori sede per studio o lavoro; il testo era ambiguo sulla revoca. L'ordine del giorno è un impegno politico, non vincolante.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/29/voto-fuori-sede-correzione-revoca/",
+          "published": "2026-12-29",
+          "tags": [
+            "Elezioni",
+            "Fuorisede"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Per milioni di giovani studenti e lavoratori fuori sede il voto è ancora un percorso a ostacoli. Perché una correzione a una legge appena scritta passa per un ordine del giorno non vincolante e non per una norma?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Regione Marche, il Consiglio approva bilancio e legge di stabilità 2027-2029: 19 sì, 9 no",
+          "summary": "Approvata la manovra da oltre 5 miliardi l'anno: 4,43 miliardi di spesa corrente e 391 milioni in conto capitale, con la sola sanità a 3,8 miliardi. La legge autorizza nuovi mutui per investimenti per 331,3 milioni in tre anni e rinnova per 273,8 milioni autorizzazioni mai contratte; la giunta potrà indebitarsi fino a 605,1 milioni. Acquaroli rivendica di non aver aumentato le tasse; il Pd (Mangialardi) denuncia «disprezzo» per il Consiglio dopo la bocciatura degli emendamenti, Avs parla di tagli alla cultura.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/29/il-consiglio-regionale-marche-approva-il-bilancio-di-previsione-20272029_306fde1f-c8db-4b29-971c-97b1569dd6d4.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Bilancio",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Con oltre 600 milioni di possibile indebitamento e la sanità che assorbe quasi 4 miliardi, quanto resta per giovani, lavoro e entroterra? Un bilancio si giudica dalle priorità, non dal «non abbiamo alzato le tasse».",
+            "refs": []
+          }
+        },
+        {
+          "title": "Voli di continuità, scontro in Aula: Acquaroli difende la tratta su Roma, Pd e M5s la contestano",
+          "summary": "Presentando il bilancio, il presidente Acquaroli ha detto che il volo su Milano è quasi sempre pieno e che quello su Roma garantisce i collegamenti intercontinentali: smantellarlo sarebbe come dire che le Marche non sono interessate a quella rotta. Per la capogruppo Pd Mancinelli il volo Ancona-Roma costa 300 euro a passeggero e quelle risorse andrebbero destinate al trasporto pubblico gratuito per 50mila universitari; il M5s cita le critiche dei revisori.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/29/acquaroli-volo-continuita-su-roma-ci-permette-collegamenti-con-il-mondo_ee06b8d9-cb8b-4dbc-90b7-4676376fa3ba.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Trasporti",
+            "Bilancio"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Aeroporto o trasporto pubblico per gli studenti: la scelta è davvero questa? Servono dati su riempimento, costo per passeggero e ricadute economiche per decidere con trasparenza.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ricostruzione, Cesetti (Pd): «La nomina di Trovarelli a capo dell'Usr è illegittima, la Regione intervenga»",
+          "summary": "Il consigliere Pd ha presentato un emendamento al bilancio per richiamare nella legge regionale 18/2021 i principi dell'articolo 97 della Costituzione e applicare il d.lgs. 165/2001. Secondo Cesetti la nomina di Marco Trovarelli a direttore dell'Ufficio speciale ricostruzione è stata dichiarata illegittima dal tribunale e dalla Corte d'appello di Ancona; richiama anche le carte dell'inchiesta «Ricostruzione». Si tratta di posizioni di parte e di un'inchiesta in corso.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/29/cesetti-sullusr-marche-la-nomina-di-trovarelli-e-illegittima-la-regione-intervenga/2142578/",
+          "published": "2026-12-29",
+          "tags": [
+            "Ricostruzione",
+            "Legalità"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "La ricostruzione post-sisma vive di fiducia: la trasparenza e il rispetto delle sentenze nelle nomine sono una condizione, non un dettaglio. Come si garantisce l'imparzialità di chi gestisce miliardi?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Rest Edile, le quote di Crucianelli passano a un blind trust: la difesa chiede l'archiviazione del preavviso di interdittiva antimafia",
+          "summary": "Secondo la memoria dei legali, il costruttore di Tolentino, in carcere dal 22 ottobre nell'inchiesta della Dda, possedeva il 60% (non l'82% emerso dal preavviso) della società e ha affidato le quote a un trustee nominato con norme di Jersey, con l'autorizzazione della procura. Serve a escludere che possa orientare l'azienda o ricevere utili. Il procedimento è in corso e non c'è accertamento definitivo.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/29/rest-edile-le-quote-di-crucianelli-sono-passate-ad-un-blind-trust/2142580/",
+          "published": "2026-12-29",
+          "tags": [
+            "Antimafia",
+            "Ricostruzione"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Un blind trust estero basta a garantire la separazione tra imprenditore e impresa? Il tema è come proteggere gli appalti della ricostruzione dalle infiltrazioni senza bloccare imprese sane e lavoratori.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fascicolo sanitario elettronico, Marche in ritardo: i genitori non possono ancora accedere ai dati dei figli minorenni",
+          "summary": "Nella regione i genitori non possono consultare referti, prescrizioni e prenotazioni dei figli minori tramite il Fascicolo sanitario elettronico, nonostante il decreto ministeriale del 7 settembre 2023 lo preveda. Il servizio è già attivo in Emilia-Romagna, Umbria, Toscana, Lombardia, Veneto, Lazio, Liguria e Sicilia.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/29/fascicolo-sanitario-elettronico-marche-in-ritardo-i-genitori-non-possono-ancora-accedere-ai-dati-sanitari-dei-figli-minorenni/240445/",
+          "published": "2026-12-29",
+          "tags": [
+            "Sanità",
+            "Digitale"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Un ritardo su un servizio già attivo nelle regioni confinanti: chi risponde dei tempi e quando sarà operativo? La digitalizzazione della sanità è anche un tema di equità per le famiglie.",
+            "refs": []
+          }
+        },
+        {
+          "title": "San Benedetto, nuovo sovraffollamento al reparto psichiatrico: 17 pazienti su 16 posti, NurSind chiede Oss h24",
+          "summary": "Dopo un ritorno ai 16 posti letto, nella notte tra 28 e 29 dicembre l'Spdc dell'ospedale «Madonna del Soccorso» è tornato a 17 degenti, con un altro paziente trattenuto in Pronto soccorso. Il segretario NurSind Pelosi parla di rischi per sicurezza, riservatezza e carichi di lavoro del personale e chiede operatori socio-sanitari h24.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/29/nuovo-sovraffollamento-servizio-psichiatrico-di-san-benedetto-nursind-serve-oss-h24_f7bc82f0-f8f6-4c4e-ae78-99ba4ab8b006.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Sanità",
+            "Salute mentale"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "La salute mentale è spesso la voce che salta per prima. Quanto personale e quanti posti servono davvero sul territorio, e quali risorse del bilancio appena approvato vi sono destinate?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Acqua, la Giunta adotta la proposta preliminare di aggiornamento del Piano degli acquedotti: quello vigente risale al 1968",
+          "summary": "L'aggiornamento del Piano regolatore generale degli acquedotti punta ad adeguare l'approvvigionamento idropotabile ai cambiamenti climatici, alla minore disponibilità idrica e agli effetti del sisma del 2016 sulle sorgenti, oltre alla frammentazione delle reti. Si apre il confronto con gli Egato, i gestori e il Consorzio di bonifica; l'assessore Consoli parla di risorsa strategica.",
+          "source": "Vivere Marche",
+          "url": "https://www.viveremarche.it/2026/12/29/aggiornamento-piano-acquedotti-la-regione-avvia-confronto-con-territori-e-gestori/240780/",
+          "published": "2026-12-29",
+          "tags": [
+            "Acqua",
+            "Infrastrutture"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Un piano di quasi sessant'anni fa per una crisi climatica che è ormai strutturale: quali investimenti e quali tempi, e con quale attenzione alle aree interne più colpite dal sisma?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Residenze socio-sanitarie, scontro Fratelli d'Italia-Pd sulla proroga delle autorizzazioni al 31 dicembre 2027",
+          "summary": "I consiglieri di FdI e di altri gruppi di maggioranza accusano il Pd di «ipocrisia»: si sarebbe astenuto sul voto per prorogare al 31 dicembre 2027 le istanze di autorizzazione delle strutture, mettendo a rischio la residenzialità socio-sanitaria per molte famiglie. È la versione della maggioranza; la replica del Pd non è riportata nel testo letto.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/29/baiocchi-canafoglia-fdi-dal-pd-ipocrisia-su-residenze-socio-sanitarie_4ca8e1f3-1eac-4812-9400-64a73ca4d538.html",
+          "published": "2026-12-29",
+          "tags": [
+            "Sanità",
+            "Welfare"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Le proroghe continue sono il segno di un sistema di autorizzazioni che non funziona. Quando si passa dalle scadenze rinviate a regole stabili per le strutture e per le famiglie?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
