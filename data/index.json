@@ -1,6 +1,10 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "label": "Giovedì 31 dicembre 2026"
+    },
+    {
       "date": "2026-12-30",
       "label": "Mercoledì 30 dicembre 2026"
     },

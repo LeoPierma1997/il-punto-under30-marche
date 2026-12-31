@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-31",
+  "label": "Giovedì 31 dicembre 2026",
+  "intro": "Dopo il raid Usa su Cuba, il Messico segnala un fronte di dissenso all'Onu mentre Trump tiene aperta l'opzione di nuovi attacchi; dal 1° gennaio l'Ue ferma il GNL russo anche nei contratti a lungo termine. In Italia si attende la Consulta sulla legge elettorale a febbraio, con l'ipotesi del voto a maggio; nelle Marche arrivano 112 militari in più con Strade sicure e l'ultimo stralcio della Pedemontana avanza.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Cuba, Sheinbaum: «Pochissimi Paesi hanno sostenuto l'attacco»; all'Onu dissenso di quattro membri permanenti",
+          "summary": "La presidente messicana Claudia Sheinbaum dice che dietro il bombardamento Usa del 28 dicembre su siti militari cubani «non c'era un rischio» per Washington e che al Consiglio di sicurezza, riunito senza voto, pochi Paesi hanno appoggiato l'operazione: Russia, Cina, Regno Unito e Francia hanno espresso dissenso. Sheinbaum esclude l'adesione allo «Scudo delle Americhe» promosso da Trump e chiede la fine dell'embargo. Intanto Trump parla di colloqui «estremamente positivi» con L'Avana ma non esclude nuovi attacchi.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/raid-usa-a-cuba-per-sheinbaum-pochissimi-paesi-hanno-sostenuto-lattacco_cb15272b-c417-404a-888e-0edc44545221.html",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/30/trump-parla-di-colloqui-estremamente-positivi-con-cuba-ma-non-esclude-nuovi-attacchi"
+            }
+          ],
+          "published": "2026-12-31",
+          "tags": [
+            "Usa",
+            "Cuba"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Quattro membri permanenti su cinque, tra cui due Paesi europei, prendono le distanze da Washington: l'Ue riuscirà a parlare con una voce sola o resterà ferma a invocare «moderazione»? Cosa dice questo isolamento sul rapporto tra principi e alleanze?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Kursk, attacco di droni ucraini a Lgov: per le autorità russe 18 morti e 40 feriti",
+          "summary": "Secondo il governatore regionale Alexander Khinshtein, un attacco di droni ucraini sulla città russa di Lgov, vicino al confine, ha colpito un supermercato affollato, una stazione degli autobus e sedi della polizia: il bilancio sale ad almeno 18 morti e 40 feriti, tra cui una bambina di quattro anni e la madre. Il dato proviene da fonte russa e non è stato verificato in modo indipendente. L'episodio arriva a poche ore dalla tregua di Capodanno.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_e7b8e870-9691-46bb-b14e-9fa5467f5744.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Ucraina",
+            "Guerra"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Dati diffusi da una parte in guerra e non verificati: come si tiene insieme la solidarietà all'Ucraina con il rigore sui fatti? E quanto regge una tregua di 24 ore a ridosso di episodi così?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Dal 1° gennaio stop al GNL russo nell'Ue: scatta il divieto anche per i contratti a lungo termine",
+          "summary": "Dal 1° gennaio 2027 il divieto di importare gas naturale liquefatto russo si estende ai contratti a lungo termine conclusi prima del 17 giugno 2025, in base al regolamento Ue 2026/261 che attua il piano REPowerEU. Il divieto era già in vigore dal 25 aprile 2026 per i contratti a breve termine. Per il gas via gasdotto la scadenza è fissata al 30 settembre 2027, con possibile rinvio al 1° novembre in casi particolari.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2026/12/30/dal-primo-gennaio-stop-al-gnl-russo-in-ue-chiude-lultimo-contratto-con-mosca/",
+          "published": "2026-12-30",
+          "tags": [
+            "Energia",
+            "Ue"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Chiudere con il gas di Mosca è una scelta di sicurezza prima che di prezzo: chi pagherà il conto, famiglie e imprese italiane o l'Europa nel suo insieme? Con quali alternative, dal GNL americano al nucleare e alle rinnovabili?",
+            "refs": []
+          }
+        },
+        {
+          "title": "La Turchia lascia gli S-400 russi: si riapre la partita degli F-35 bloccati dagli Usa",
+          "summary": "Il ministero della Difesa turco conferma che i sistemi di difesa aerea russi S-400 hanno lasciato il Paese e che il ministro Güler ne ha informato per lettera il segretario alla Difesa Usa Hegseth. Il passo è visto come importante per chiudere la disputa, aperta da circa sette anni, sulle sanzioni americane e sulla fornitura dei caccia F-35. Il ministero non ha precisato quale Paese abbia ricevuto i sistemi né i tempi del trasferimento; i dettagli sono attesi giovedì.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2026/12/30/la-turchia-si-libera-degli-s-400-russi-si-riapre-la-partita-degli-f-35-bloccati-dagli-usa",
+          "published": "2026-12-30",
+          "tags": [
+            "Turchia",
+            "Nato"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Un alleato Nato che torna a ricomporsi con Washington sposta gli equilibri nel Mediterraneo orientale. Che cosa significa per la difesa europea e per la credibilità della Nato di fronte a Mosca?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Libano, sostenitori di Hezbollah bloccano le strade di Beirut contro il disarmo",
+          "summary": "A Beirut sostenitori di Hezbollah hanno bloccato le strade con pneumatici in fiamme, mentre i soldati libanesi con scudi antisommossa prendevano posizione vicino ai manifestanti. Le proteste, iniziate a inizio dicembre, sono innescate dai tentativi del governo di disarmare il gruppo e di perseguire chi è accusato di aver introdotto esplosivi nel Paese. I manifestanti chiedono le dimissioni del governo; Hezbollah respinge il controllo statale sulle sue armi.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/video/2026/12/31/sostenitori-di-hezbollah-bloccano-le-strade-a-beirut-con-pneumatici-in-fiamme",
+          "published": "2026-12-31",
+          "tags": [
+            "Libano",
+            "Medio Oriente"
+          ],
+          "icon": "megaphone",
+          "spunto": {
+            "text": "Uno Stato che prova a riprendersi il monopolio della forza contro una milizia armata dall'esterno: può l'Europa sostenere il governo libanese in modo concreto, oltre alle dichiarazioni?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Legge elettorale, la Consulta decide a febbraio: nel centrodestra cresce l'ipotesi del voto a maggio",
+          "summary": "Il presidente della Corte costituzionale Francesco Viganò assicura una pronuncia «nel più breve tempo possibile» sulla legge elettorale. Se la sentenza arrivasse a metà febbraio, osservano fonti di maggioranza, ci sarebbero i tempi tecnici per votare a maggio, mentre Salvini e Tajani continuano a indicare l'autunno. I partiti si attrezzano comunque: raduno della Lega a Fiuggi dal 22 al 24 gennaio, manifestazione di Forza Italia a Roma il 28 febbraio.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/sentenza-a-febbraio-sulla-legge-elettorale-incognita-voto-anticipato_0ef9200e-9955-4fc7-9bf7-2d644f3471cf.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Legge elettorale",
+            "Voto"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Si va verso il voto senza sapere con quali regole: è sostenibile che i cittadini conoscano il sistema elettorale solo a ridosso delle urne? Quali garanzie servono perché il giudizio della Consulta arrivi prima della data del voto?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Primarie del centrosinistra, accordo vicino sul voto ai sedicenni; al centro si affollano i candidati",
+          "summary": "Dopo l'appello della campagna Voto16 promossa da Più Europa, le giovanili di Pd, M5s, Avs, Socialisti e Italia Viva si dicono favorevoli a far votare i sedicenni alle primarie; le regole si discuteranno dopo l'Epifania. Intanto cresce il numero dei possibili candidati: il tentativo di Più Uno di presentare un nome unico per le liste centriste ha provocato una serie di risposte negative, e Renzi dice che Iv avrà un proprio rappresentante.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Primarie",
+            "Giovani"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "I sedicenni votano alle primarie ma non alle politiche: coerenza o scorciatoia? E per chi si colloca al centro, la moltiplicazione dei candidati è pluralismo o il modo più rapido per non contare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Voto fuori sede, la maggioranza si impegna a correggere la norma sulla revoca della domanda",
+          "summary": "Un ordine del giorno di Fratelli d'Italia, sostenuto da tutta la maggioranza, impegna il governo a consentire la rimozione dalle liste dei fuori sede fino a 7 giorni dopo la convocazione dei comizi elettorali. La norma, inserita nella legge che contiene la riforma elettorale, era ambigua sui termini per revocare la domanda, e i comuni la interpretavano in modo diverso. L'ordine del giorno è un impegno politico non vincolante.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/29/voto-fuori-sede-correzione-revoca/",
+          "published": "2026-12-29",
+          "tags": [
+            "Voto fuori sede",
+            "Giovani"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Studenti e lavoratori fuori sede sono in larga parte giovani: un impegno non vincolante basta a garantire il diritto di voto, o serve una norma chiara prima del 31 dicembre, termine per presentare la domanda?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Attacchi cyber, Palazzo Chigi: 1.422 incidenti con impatto confermato da ottobre, 101 nella settimana di Natale",
+          "summary": "Una riunione presieduta dal sottosegretario Mantovano con Acn, Dis e intelligence rileva un «marcato aggravamento» del quadro: tra il 1° ottobre e il 28 dicembre 2026 sono stati rilevati in Italia 1.422 incidenti con impatto confermato, contro 137 nello stesso periodo del 2025. Dal 23 al 28 dicembre gli attacchi con impatto confermato sono stati 101, contro sei dell'anno scorso.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_60f0ccc7-4e41-49c2-bb2e-8b0b8ded65b4.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Cybersicurezza",
+            "Sicurezza"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Un aumento di dieci volte in un anno su ospedali, enti e servizi essenziali: l'Italia investe abbastanza in competenze e difese digitali? E quale ruolo può avere un coordinamento europeo?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pnrr, erogata l'ultima rata all'Italia: l'impatto c'è stato, ma minore delle attese",
+          "summary": "Il Post riferisce che è stata erogata l'ultima rata del Pnrr all'Italia, primo beneficiario del Next Generation EU con 194 miliardi su circa 800: circa 122 in prestiti da restituire e circa 72 in sovvenzioni. Secondo l'articolo l'impatto economico è stato consistente ma meno ampio del previsto e in alcuni ambiti i fondi sono stati sprecati o usati diversamente da quanto programmato.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/29/ultima-rata-pnrr-italia-unione-europea/",
+          "published": "2026-12-29",
+          "tags": [
+            "Pnrr",
+            "Economia"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Finiti i fondi europei, resta il debito dei prestiti e restano le riforme promesse: che cosa lascia il Pnrr ai giovani, in competenze, servizi e infrastrutture, e che cosa è andato perso?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Strade sicure, nel 2027 nelle Marche 112 militari in più: presìdi ad Ascoli, Fermo, Macerata e Pesaro Urbino",
+          "summary": "Nell'ambito del piano nazionale da 10mila militari, nelle Marche arriveranno 112 unità in più, per un totale di 130. Presìdi da 25 militari in quattro province finora scoperte (Ascoli Piceno, Fermo, Macerata, Pesaro e Urbino), mentre Ancona passa da 18 a 30. Lega e Fratelli d'Italia rivendicano il risultato; il sindaco di Pesaro Biancani lo accoglie e chiede di impiegare il personale nelle zone critiche.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/30/operazione-strade-sicure-nel-2027-nelle-marche-112-militari-in-piu_c4e39d25-7d58-4808-b335-4e60a7e60ce0.html",
+          "also": [
+            {
+              "source": "ANSA Marche (Biancani)",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/30/biancani-bene-strade-sicure-personale-sia-impiegato-in-zone-critiche_ae2a8b27-dbed-4a74-bfbf-2a6de81a5186.html"
+            },
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/attualita/operazione-strade-sicure-marche-esercito-militari-2027.html"
+            }
+          ],
+          "published": "2026-12-30",
+          "tags": [
+            "Sicurezza",
+            "Governo"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Più militari in strada rispondono a un bisogno di presenza o a un'esigenza di comunicazione? Servirebbero anche più agenti e più prevenzione nei quartieri critici: su cosa conviene investire?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pedemontana delle Marche, sopralluogo di Acquaroli sull'ultimo stralcio Camerino-Muccia",
+          "summary": "Il presidente della Regione Acquaroli ha visitato il cantiere dell'ultimo stralcio della Pedemontana tra Camerino e Muccia. A regime la direttrice Fabriano-Muccia offrirà circa 30 chilometri di nuova strada, per un investimento di 467 milioni di euro, collegando la SS76 Perugia-Ancona con la SS77 Foligno-Civitanova e alleggerendo il traffico costiero. Per Acquaroli l'opera cambierà il volto delle aree interne.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/30/pedemontana-delle-marche-acquaroli-opera-cambiera-le-aree-interne_89be96c7-be2a-4064-906a-40321fe16c65.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Infrastrutture",
+            "Aree interne"
+          ],
+          "icon": "mountain",
+          "spunto": {
+            "text": "Una strada da sola non ferma lo spopolamento dell'entroterra: servono anche scuole, sanità e lavoro. Come si accompagna l'infrastruttura con politiche che rendano conveniente restare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Mangialardi (Pd): «Italia e Marche crescono meno dell'Ue, la filiera non funziona»",
+          "summary": "Il consigliere regionale Pd Maurizio Mangialardi ricorda che nel 2027 il Pil medio Ue crescerà del +1,2%, l'Italia del +0,6% e le Marche del +0,5%, e accusa la «filiera» Meloni-Acquaroli di scaricare sempre la colpa su altri. Le cifre sono citate nella sua nota e non verificate in questa rassegna; l'intervento arriva dopo il dibattito sul bilancio regionale.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/30/mangialardi-pd-italia-e-marche-crescono-meno-dellue-filiera-non-funziona_9f0bbdd0-99f1-4107-ba74-af92d87a9b30.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Economia",
+            "Regione"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Crescita sotto la media europea sia a livello nazionale sia regionale: quali scelte concrete su imprese, lavoro e giovani possono invertire la tendenza, a prescindere dal colore politico?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Popsophia fuori dai contributi culturali della Regione: Mattioli parla di scelta «sconcertante»",
+          "summary": "Per la prima volta, nell'anno dei quindici anni, il festival Popsophia di Pesaro resta fuori dalla graduatoria dei contributi culturali della Regione Marche. La presidente della commissione cultura del Comune Anna Maria Mattioli ricorda il tutto esaurito delle due edizioni 2026, con l'80% del pubblico da fuori città e il 40% da fuori regione, e chiede alla Regione di chiarire le ragioni del taglio e di rivederlo.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-tagli-regione-popsophia-mattioli-pesaro-lasciata-sola/",
+          "published": "2026-12-30",
+          "tags": [
+            "Cultura",
+            "Regione"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Con quali criteri si assegnano i contributi culturali? Un festival che porta turismo e pubblico da fuori regione va sostenuto: servono bandi trasparenti, con indicatori misurabili, per evitare che a decidere siano le simpatie.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Hospice di San Severino, l'Ast di Macerata proroga di un mese l'incarico al medico in attesa di soluzioni stabili",
+          "summary": "L'Ast di Macerata replica all'allarme dell'associazione «L'Anello della vita» e annuncia la proroga di un mese dell'incarico al medico dell'hospice, Sergio Giorgetti, per garantire la continuità assistenziale. Si tratta di una soluzione transitoria, in attesa di soluzioni più stabili, tra cui la norma del Milleproroghe che consente di trattenere o riammettere in servizio i dirigenti medici in quiescenza fino ai 72 anni.",
+          "source": "Cronache Maceratesi",
+          "url": "https://www.cronachemaceratesi.it/2026/12/30/hospice-san-severino-last-proroga-di-un-mese-a-giorgetti-in-attesa-di-soluzioni-piu-stabili/2142923/",
+          "published": "2026-12-30",
+          "tags": [
+            "Sanità",
+            "Macerata"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Ogni anno si arriva al 29-30 dicembre senza certezze per un servizio di cure palliative: come si programma il personale sanitario nelle aree interne senza affidarsi a proroghe di mese in mese?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ancona, venti over 60 in progetti di pubblica utilità: 231mila euro dal bando regionale",
+          "summary": "Due progetti del Comune di Ancona sono stati ammessi al bando regionale per gli over 60, con un contributo complessivo di 231.235,20 euro. Coinvolgeranno venti cittadini tra 60 e 67 anni iscritti al Centro per l'impiego, per dodici mesi, 30 ore settimanali su cinque giorni, in attività temporanee di utilità pubblica. Il Comune precisa che non si tratta di assunzioni ordinarie né di sostituzioni del personale.",
+          "source": "AnconaToday",
+          "url": "https://www.anconatoday.it/attualita/ancona-bando-over-60-progetti-comune-finanziamento-regione-marche.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Lavoro",
+            "Ancona"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Misure per il reinserimento degli over 60 sono utili, ma temporanee: quali politiche attive portano davvero a un lavoro stabile, per loro e per i giovani che cercano il primo impiego?",
+            "refs": []
+          }
+        },
+        {
+          "title": "CES di Las Vegas: sei startup marchigiane nel Padiglione Italia, Bugaro punta sulla Zes unica",
+          "summary": "Dal 6 al 9 gennaio 2027 sei startup marchigiane saranno all'Eureka Park del CES di Las Vegas, nel Padiglione Italia con 70 imprese di 12 regioni, nella missione organizzata da ICE e Area Science Park. L'assessore regionale allo Sviluppo economico Giacomo Bugaro presenta la Regione come dinamica e punta sull'ingresso delle Marche nella Zes unica, con procedure semplificate e credito d'imposta per gli investimenti.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/ancona/economia-ces-las-vegas-startup-marchigiane-padiglione-italia/",
+          "published": "2026-12-30",
+          "tags": [
+            "Imprese",
+            "Innovazione"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Sei startup a Las Vegas sono un bel segnale: ma come si trattengono nelle Marche i giovani talenti, tra accesso al credito, ricerca e semplificazione burocratica, quando poi le imprese crescono?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro Urbino, via libera al bilancio provinciale 2027-2029: 53 milioni di entrate correnti",
+          "summary": "Il consiglio provinciale approva il bilancio di previsione 2027-2029 (voto contrario di Provincia democratica e progressista): circa 53 milioni di entrate correnti nel 2027, con 7,74 milioni di investimenti sulla viabilità e 560mila euro per le scuole. L'ente prevede di razionalizzare le partecipate, vendere le quote dell'aeroporto di Fano e liquidare Valore Immobiliare, e punta a fondi sisma 2022 per 34 milioni di lavori su istituti scolastici.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-consiglio-provinciale-pesaro-urbino-approva-bilancio-previsione-2027-2029/",
+          "published": "2026-12-30",
+          "tags": [
+            "Province",
+            "Bilancio"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Le Province hanno funzioni importanti, dalle strade alle scuole superiori, ma risorse incerte: serve completare la riforma degli enti intermedi o razionalizzare ulteriormente partecipate come quella dell'aeroporto di Fano?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
