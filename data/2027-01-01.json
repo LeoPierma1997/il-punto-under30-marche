@@ -339,5 +339,7 @@
         }
       ]
     }
-  ]
+  ],
+  "audio": "audio/2027-01-01.mp3",
+  "audio_engine": "microsoft"
 }
