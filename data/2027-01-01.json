@@ -1,0 +1,343 @@
+{
+  "date": "2027-01-01",
+  "label": "Venerdì 1 gennaio 2027",
+  "intro": "Dopo il raid su Cuba Trump parla dell'addio dei Castro e tiene aperto il dossier Iran, mentre le mine a Hormuz spingono petrolio e gas e arrivano dazi al 35% sull'auto canadese. In Italia il messaggio di Mattarella sull'ordine mondiale «in frantumi» e il bilancio a scadenza; nelle Marche, l'agenda 2027 di Acquaroli tra sanità, fuga dei pazienti e termovalorizzatore.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Cuba, Trump: «Immagino che i Castro se ne andranno»; «tutte le opzioni sono sul tavolo»",
+          "summary": "Parlando a Mar-a-Lago, Trump dice di aspettarsi che la famiglia Castro lasci Cuba e, interrogato sull'ipotesi di «liberare» l'isola senza truppe a terra, non risponde ma ribadisce che «tutte le opzioni sono sul tavolo». Washington lavora all'evacuazione degli americani rimasti sull'isola, che secondo gli esperti potrebbero essere tra i 5mila e i 12mila. Teheran smentisce di aver fornito droni a Cuba.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+          "published": "2027-01-01",
+          "tags": [
+            "Usa",
+            "Cuba"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Dopo il raid del 28 dicembre si parla apertamente di cambio di regime: quali regole ci sono, oggi, per giustificare un intervento in un altro Paese? Un liberale può invocare la libertà dei cubani senza accettare che la decida la forza di una sola potenza?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Iran, Trump: «Nulla di imminente, ma si stanno comportando male»; a Mar-a-Lago vertice sulla sicurezza",
+          "summary": "Dopo le voci su presunte esplosioni nel sud dell'Iran, Trump esclude un'azione militare imminente. Il New York Times aveva riferito di una riunione a Mar-a-Lago con il team per la sicurezza nazionale, preceduta da un incontro in Ohio tra funzionari Usa guidati da Vance e una delegazione israeliana. Teheran nega di aver armato Cuba.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_e1a4a00b-ccb8-4397-8272-77b5dd141ddf.html",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2026/12/31/media-usa-trump-valuta-nuovi-attacchi-alliran-dopo-il-bombardamento-a-cuba"
+            }
+          ],
+          "published": "2027-01-01",
+          "tags": [
+            "Iran",
+            "Usa"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Tra Cuba e Iran la politica estera americana procede per fasi di pressione e smentite: che ruolo può avere un'Europa che non è al tavolo? Serve una linea comune Ue su Medio Oriente prima che le crisi la trovino impreparata?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Hormuz, 13 navi contro una barriera di mine secondo l'Iran: greggio e gas in rialzo",
+          "summary": "Secondo quanto riferisce Teheran, negli ultimi due giorni 13 navi hanno urtato una barriera di mine vicino allo stretto di Hormuz. Il Brent sale del 5,7% a circa 89 dollari al barile, il Wti del 5,8% a 80,8; il gas sul mercato Ttf di Amsterdam segna +4,2% a 66,6 euro al MWh.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html",
+          "published": "2026-12-31",
+          "tags": [
+            "Energia",
+            "Hormuz"
+          ],
+          "icon": "bolt",
+          "spunto": {
+            "text": "Ogni tensione nel Golfo si traduce in bollette e carburanti per famiglie e imprese: quanto pesa ancora la dipendenza energetica europea? Quali scelte su rinnovabili, reti e diversificazione non si possono più rinviare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Dazi Usa al 35% su auto e componenti dal Canada; Carney: «Ingiustificati, violano l'accordo Cusma»",
+          "summary": "Con un proclama firmato il 31 dicembre, Trump porta dal 25% al 35% i dazi su veicoli e componenti principali canadesi, estesi anche alla quota di componenti non statunitensi. Il premier canadese Mark Carney parla di misure «del tutto ingiustificate» che violano l'accordo Cusma e ricorda che il settore dà lavoro a 125mila persone in Canada, 800mila in Messico e un milione negli Usa.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+          "also": [
+            {
+              "source": "ANSA Mondo",
+              "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_1a832072-c8d2-4ca2-a724-3f67de13de0e.html"
+            }
+          ],
+          "published": "2027-01-01",
+          "tags": [
+            "Dazi",
+            "Canada"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Se i dazi colpiscono anche un alleato con cui esiste un trattato di libero scambio, quanto valgono gli accordi commerciali firmati con Washington? Cosa può fare l'Ue per difendere la propria industria dell'auto e della componentistica?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ucraina, Kiev denuncia 3.940 violazioni russe della tregua di 48 ore: tre civili uccisi e 11 feriti",
+          "summary": "Lo Stato maggiore ucraino dice che, pur senza missili, bombe aeree o attacchi massicci di droni, alle 20 di ieri erano state registrate 3.940 violazioni russe (3.142 attacchi con droni, 750 di artiglieria, 48 azioni offensive), con tre civili morti e 11 feriti. Il dato è di parte ucraina.",
+          "source": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+          "published": "2026-12-31",
+          "tags": [
+            "Ucraina",
+            "Tregua"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Una tregua che si regge su migliaia di violazioni può essere il primo passo verso un negoziato vero? Quali garanzie di sicurezza servono all'Ucraina, e quale parte deve avere l'Europa?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Mattarella: «Ordine internazionale in frantumi, tornano le cannoniere»; ai giovani: «Abbiamo bisogno di voi»",
+          "summary": "Nel dodicesimo messaggio di fine anno il presidente della Repubblica avverte che l'ordine internazionale rischia di andare in frantumi, con grandi Paesi che «si mangiano i piccoli», e parla di intelligenza artificiale, odio online e solitudine. Meloni lo chiama per condividere l'obiettivo di un ordine fondato su pace, diritto e sicurezza; plauso bipartisan, con il confronto elettorale del 2027 già sullo sfondo.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
+          "also": [
+            {
+              "source": "ANSA Politica",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html"
+            }
+          ],
+          "published": "2026-12-31",
+          "tags": [
+            "Quirinale",
+            "Giovani"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il richiamo di Mattarella ai giovani è un buon punto di partenza: cosa vuol dire, concretamente, dare ai ventenni un Paese in cui restare e contare? Come si tiene insieme la difesa del diritto internazionale con le alleanze, quando a violarlo è un alleato?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Legge di bilancio 2027, Il Post: il 41% delle misure è provvisorio; il taglio Irpef è finanziato solo per un anno",
+          "summary": "Secondo l'analisi, un quinto delle misure vale solo per il 2027 o è una tantum e nel complesso il 41% è provvisorio; altre 49 misure (l'11%) sono potenzialmente strutturali ma finanziate solo per alcuni anni. Tra quelle a scadenza la riduzione dell'Irpef dal 43 al 33% per i redditi tra 50 e 55mila euro, finanziata solo per il 2027: il problema di rifinanziarla passa al prossimo governo.",
+          "source": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/30/legge-di-bilancio-2027-bonus-misure-in-scadenza/",
+          "published": "2026-12-30",
+          "tags": [
+            "Manovra",
+            "Fisco"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una manovra pensata per l'anno elettorale lascia il conto a chi verrà dopo: come si spiega ai giovani, che quel conto lo pagheranno? Meglio poche misure strutturali e coperte o molti bonus a termine?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Mattarella emana il decreto che proroga al 2027 le cessioni di mezzi all'Ucraina; promulgato anche il Milleproroghe",
+          "summary": "Il capo dello Stato ha emanato il decreto-legge che estende fino al 31 dicembre 2027 i termini per la cessione di mezzi, materiali ed equipaggiamenti a Kiev e prevede misure di assistenza sanitaria per gli sfollati; il disegno di legge di conversione andrà alle Camere. Il decreto, approvato dal Cdm il 29 dicembre, attende la pubblicazione in Gazzetta. Promulgata anche la legge sui termini normativi.",
+          "source": "ANSA Politica",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-emana-il-decreto-sulla-proroga-degli-aiuti-allucraina-e-il-decreto-milleproroghe_def2b7c7-2e32-4af9-9888-1701db55f6de.html",
+          "published": "2026-12-31",
+          "tags": [
+            "Ucraina",
+            "Decreto"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Il sostegno militare a Kiev è prorogato per tutto l'anno elettorale: reggerà alla campagna? Come si spiega ai cittadini che aiutare l'Ucraina è anche difendere la sicurezza dell'Europa?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Caregiver familiari, dal 4 gennaio le domande di riconoscimento all'Inps: «Non è un click day»",
+          "summary": "Da lunedì 4 gennaio la persona assistita può presentare online la domanda di riconoscimento formale, indicando fino a tre caregiver, che hanno 10 giorni per accettare. Condizioni per la persona assistita: disabilità grave, indennità di accompagnamento o non autosufficienza certificata. Chi non convive deve risiedere nello stesso Comune, in uno limitrofo o entro 40 km.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_e99d2767-fc82-49a6-b03c-911e501ed515.html",
+          "published": "2026-12-31",
+          "tags": [
+            "Welfare",
+            "Caregiver"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Il riconoscimento formale è un primo passo: a quali tutele concrete porta, e con quali risorse? Quanti giovani lasciano studio o lavoro per assistere un familiare?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Logitech, licenziati via email 40 lavoratori dei piazzali Stellantis di Melfi: 74 esuberi in totale",
+          "summary": "Uilm e Fismic Basilicata denunciano «un atto di inaudita gravità»: con una email alla vigilia dell'anno nuovo l'azienda ha comunicato 40 licenziamenti, che portano a 74 gli esuberi tra Melfi, Pomigliano e Piedimonte San Germano. Secondo i sindacati la vertenza, aperta al ministero del Lavoro a dicembre 2024, si chiude con impegni rimasti disattesi; i 74 erano in cassa integrazione dal 1° maggio 2026. Posizione sindacale, non riportata la versione dell'azienda.",
+          "source": "ANSA Economia",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html",
+          "published": "2026-12-31",
+          "tags": [
+            "Lavoro",
+            "Stellantis"
+          ],
+          "icon": "helmet",
+          "spunto": {
+            "text": "Due anni di tavoli e proroghe e un licenziamento via email: gli appalti dell'indotto auto sono il punto debole delle transizioni industriali? Quali strumenti di ricollocazione funzionano davvero?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Acquaroli: «Il 2027 sarà nevralgico per i prossimi vent'anni delle Marche»; sull'inchiesta sisma: «Uno choc, dal Pd narrazione strumentale»",
+          "summary": "Nel messaggio di Capodanno il presidente della Regione indica nella nuova programmazione europea, nella transizione digitale e nella demografia le sfide del 2027. Nell'intervista al Corriere Adriatico promette «scelte decisive su sanità e termovalorizzatore», dice di restare concentrato sulle Marche e definisce l'inchiesta sul sisma «uno choc», accusando il Pd di una narrazione strumentale; le indagini sono in corso.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/31/acquaroli-il-2027-sara-nevralgico-per-i-prossimi-20-anni-delle-marche_b0517ec7-a6de-4912-8db1-1fcaa44f09be.html",
+          "also": [
+            {
+              "source": "Corriere Adriatico",
+              "url": "https://www.corriereadriatico.it/marche/marche_intervista_governatore_francesco_acquaroli_scelte_decisive_sanita_termovalorizzatore_cosa_ha_detto-9978943.html"
+            }
+          ],
+          "published": "2026-12-31",
+          "tags": [
+            "Regione",
+            "Acquaroli"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Programmare i fondi europei al 2035 significa decidere che Marche lasciare ai trentenni di oggi: quali priorità su giovani, lavoro qualificato e calo demografico? E come si misura la trasparenza su ricostruzione e sisma?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Sanità, 90 milioni in più alle sette aziende sanitarie nel 2027 (+2,5%); più risorse per Torrette e Salesi",
+          "summary": "La giunta regionale approva la delibera che assegna alle aziende sanitarie circa 90 milioni in più rispetto al 2026, con un +2,5% per tutte. L'Azienda ospedaliero universitaria avrà 9 milioni per investimenti contro i 7 del 2026, più 6 milioni gestiti direttamente dalla Regione per interventi strategici. L'assessore Calcinaro parla di «aumento importante».",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2026/12/31/alle-sette-aziende-sanitarie-delle-marche-90-milioni-in-piu-rispetto-al-2026_18753db9-07be-4ebd-a769-5ea052fe2177.html",
+          "also": [
+            {
+              "source": "AnconaToday",
+              "url": "https://www.anconatoday.it/salute/regione-marche-90-milioni-in-piu-aziende-sanitarie-2027.html"
+            }
+          ],
+          "published": "2026-12-31",
+          "tags": [
+            "Sanità",
+            "Bilancio"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Un +2,5% basta a coprire l'aumento dei costi e a ridurre le liste d'attesa? Quali indicatori, oltre agli stanziamenti, dovrebbero misurare la sanità marchigiana?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fuga dei pazienti: 96 milioni in un anno alle altre Regioni; accordi con Emilia Romagna, Lombardia e Toscana",
+          "summary": "Nel 2025 i ricoveri marchigiani fuori regione sono stati 23.222 (41,3% in strutture pubbliche, 58,6% in private accreditate), per 96 milioni di euro: quasi 59 all'Emilia Romagna e 12 alla Lombardia. La giunta ha approvato accordi 2026-2028 con Emilia Romagna e Lombardia (prima volta) e Toscana, con limiti annuali di spesa per le prestazioni. Calcinaro: spesa da controllare, soprattutto sul privato accreditato.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/sanita_salasso_fuga_pazienti_mobilita_passiva_patto_emilia_lombardia-9976871.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Sanità",
+            "Mobilità"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Se 96 milioni escono dalla regione, quali specialità mancano e perché? Tetti di spesa e accordi bastano, o serve rafforzare l'offerta pubblica dove i marchigiani scelgono di andare altrove?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fondo sanitario, Acquaroli chiedeva 25 milioni di premialità e ne ottiene 19; pesa il buco del bollo auto da 64 milioni",
+          "summary": "Nella Conferenza delle Regioni del 17 dicembre l'accordo sulla quota premiale 2026 del Fondo sanitario (0,25% del totale, 357 milioni) è arrivato dopo una trattativa tesa. Le Marche avrebbero chiesto 25 milioni e ne portano a casa 19. Sullo sfondo il bilancio regionale 2027-2029, approvato a maggioranza, e la cancellazione nazionale del bollo auto, che per le Marche vale 64 milioni di mancate entrate. Articolo per abbonati: letta la parte visibile.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/fondo_sanitario_ressa_regioni_marche_19_milioni_premialita-9977094.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Sanità",
+            "Fondi"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Le Regioni litigano per quote premiali mentre lo Stato toglie entrate proprie: che autonomia fiscale resta ai territori? Chi dovrebbe compensare i 64 milioni del bollo auto?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Case di comunità, oltre 800 accessi in quattro giorni nei 12 ambulatori per bisogni indifferibili",
+          "summary": "Dal 24 al 27 dicembre i 12 ambulatori per i bisogni indifferibili hanno registrato più di 800 accessi: 389 ad Ancona, 231 a Macerata, 118 a Pesaro Urbino, 69 ad Ascoli, 62 a Fermo. Aperti dalle 8 alle 20 con medico di base e infermiere, servono a sgravare i Pronto soccorso dai codici minori. A regime le Case di comunità nelle Marche saranno 47. Calcinaro parla di un «punto di riferimento effettivo».",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_sanita_case_comunita_800_accessi_quattro_giorni_cosa_e_successo-9976870.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Sanità",
+            "Territorio"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "L'avvio ha numeri buoni ma in un periodo particolare: quali tempi e personale servono per portare a 47 le Case di comunità? Funzionano anche nell'entroterra, dove i Pronto soccorso sono lontani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Termovalorizzatore, l'assessore Consoli: «Entro agosto il sito»; cresce il timore Nimby",
+          "summary": "L'assessore ai Rifiuti Tiziano Consoli indica in 6-8 mesi il tempo per individuare il sito del termovalorizzatore, affidato a un gruppo tecnico che riferirà a un tavolo con Province e Anci. Entro 24 mesi il progetto dovrebbe arrivare alla Vas. La Regione ribadisce che l'impianto si farà; il quotidiano prevede la sindrome Nimby al momento della scelta. Articolo per abbonati: letta la parte visibile.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_inceneritore_dove_entro_agosto_sito_decide_gruppo_tecnico-9976867.html",
+          "published": "2026-12-30",
+          "tags": [
+            "Rifiuti",
+            "Ambiente"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Un impianto serve, ma dove e con quali garanzie? Si può evitare la sindrome Nimby con criteri pubblici, dati aperti e compensazioni trasparenti?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Colonnara (ex MarcheDoc) all'asta entro metà febbraio: in vendita il polo spumantistico di Cupramontana e le cantine pesaresi",
+          "summary": "Nella liquidazione coatta amministrativa del consorzio, il commissario Giampaolo Cocconi metterà all'asta due lotti: Cupramontana, unico polo regionale di spumantizzazione, e le ex cantine La Morciola e San Lorenzo in Campo. La perizia di giugno li stima complessivamente 3,283 milioni, a cui si aggiungono marchi e avviamento. Preoccupa la filiera dei piccoli viticoltori. Articolo per abbonati: letta la parte visibile.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/valanga_moncaro_adesso_asta_colonnara_vendita_asset_cupramontana_cantine_pesaresi-9978764.html",
+          "published": "2026-12-31",
+          "tags": [
+            "Imprese",
+            "Vino"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Dopo Moncaro anche Colonnara: cosa è mancato nella governance delle cooperative vitivinicole? Come si tutela la filiera senza perdere l'unico polo regionale dello spumante?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Pesaro, il Comune ingaggia ChatGpt per quattro anni a 139mila euro; M5S: «Il Consiglio non sapeva»",
+          "summary": "Il consigliere M5S Lorenzo Lugli denuncia che con determinazione del 29 dicembre è stata avviata la trattativa per un accordo quadro quadriennale fino a 139mila euro più Iva, con 45 postazioni Standard e una Premium per i dipendenti comunali. Lugli, che non si dice contrario all'innovazione, lamenta che la sua proposta su criteri di utilizzo sia stata dichiarata inammissibile il 22 dicembre e ha presentato un'interpellanza. Versione del Comune non riportata.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/attualita-comune-pesaro-ingaggia-chatgpt-lugli-consiglio-non-sapeva/",
+          "published": "2026-12-31",
+          "tags": [
+            "Comuni",
+            "IA"
+          ],
+          "icon": "scale",
+          "spunto": {
+            "text": "L'intelligenza artificiale nella PA può far risparmiare tempo: ma con quali regole su dati, trasparenza e formazione? Chi controlla prima di spendere fondi pubblici per quattro anni?",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
