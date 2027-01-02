@@ -1,0 +1,346 @@
+{
+  "date": "2027-01-02",
+  "label": "Sabato 2 gennaio 2027",
+  "intro": "Nella notte Usa e Israele hanno attaccato l'Iran, con la sorte della guida suprema ancora non confermata, mentre a Gaza il Capodanno è stato il giorno più sanguinoso del nuovo governo israeliano. In Italia si delinea il confronto sulle primarie e sulla legge elettorale; nelle Marche pesano i ritardi dei cantieri sanitari.",
+  "sections": [
+    {
+      "id": "internazionale",
+      "title": "Internazionale",
+      "items": [
+        {
+          "title": "Usa e Israele attaccano l'Iran: colpita la leadership di Teheran, Trump parla di operazione «lunga»",
+          "summary": "Secondo Axios, che cita funzionari dei due Paesi, forze americane e israeliane hanno lanciato nella notte attacchi su più obiettivi in Iran, riprendendo le operazioni su larga scala dopo mesi di pressioni e trattative senza esito. Israele ritiene uccisa la guida suprema Mojtaba Khamenei, ma non l'ha confermato; Trump parla di probabilità «50-50 o forse 70-30». Media iraniani danno per morto Saeed Jalili. Trump dice che l'operazione «continuerà ancora a lungo», mentre Teheran promette di difendersi.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-usa-e-israele-hanno-lanciato-attacco-a-iran_2dbd8566-aee2-4a41-a9ec-c9981410c105.html",
+          "also": [
+            {
+              "source": "ANSA (Trump a Fox)",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/trump-e-piu-facile-sconfiggere-liran-che-fare-un-accordo_e7cd0515-1f30-4a37-932a-eb828de6693a.html"
+            },
+            {
+              "source": "ANSA (Khamenei)",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_84921189-4ec6-49a9-ab89-9389d0e1cb68.html"
+            }
+          ],
+          "published": "2027-01-02",
+          "tags": [
+            "Iran",
+            "Medio Oriente"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Quale ruolo può avere l'Europa quando le decisioni militari vengono prese a Washington e Gerusalemme? Spunto per un contenuto: senza una difesa e una politica estera comuni, l'Ue rischia di subire le crisi invece di influenzarle.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Gaza, Capodanno di sangue: almeno 18 morti nei raid israeliani",
+          "summary": "I bombardamenti israeliani sulla Striscia hanno ucciso almeno 18 persone, sette delle quali della stessa famiglia, tra cui due minori. È il bilancio giornaliero più grave da quando Gadi Eisenkot guida il governo israeliano. L'esercito parla di obiettivi terroristici di Hamas, che denuncia una «pericolosa escalation».",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-salgono-a-17-i-morti-nei-raid-israeliani-a-gaza_425b4970-450d-4d8d-9a56-2fc716c52ed6.html",
+          "also": [
+            {
+              "source": "Euronews",
+              "url": "https://it.euronews.com/2027/01/01/attacchi-israeliani-su-gaza-uccidono-almeno-18-palestinesi-sette-della-stessa-famiglia"
+            }
+          ],
+          "published": "2027-01-01",
+          "tags": [
+            "Gaza",
+            "Israele"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Le tregue reggono solo se qualcuno le garantisce: quale contributo concreto può dare l'Europa, oltre alle dichiarazioni?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ucraina, scambio di 700 prigionieri nel cessate il fuoco di Capodanno di 48 ore",
+          "summary": "Russia e Ucraina hanno scambiato 700 prigionieri di guerra, il giorno dopo un'operazione analoga, in coincidenza con l'avvio di una tregua di 48 ore. Secondo il quartier generale ucraino competente sono 11.698 le persone rientrate con gli scambi dall'inizio dell'invasione su larga scala.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/video/2027/01/01/russia-e-ucraina-si-scambiano-700-prigionieri-di-guerra-nel-cessate-il-fuoco-di-capodanno",
+          "published": "2027-01-01",
+          "tags": [
+            "Ucraina",
+            "Russia"
+          ],
+          "icon": "talks",
+          "spunto": {
+            "text": "Uno scambio di prigionieri non è la pace: si può costruire contenuto sul tema di una pace giusta che non lasci l'Ucraina sola, e su cosa l'Europa è disposta a garantire.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Cuba, Raúl Castro: «Un 2027 migliore è possibile»; Trump dice che i Castro «se ne andranno»",
+          "summary": "Nel primo messaggio dopo il raid aereo statunitense su un cantiere navale de L'Avana, il 95enne Raúl Castro si dice fiducioso di superare «tutti gli ostacoli». Trump ha affermato che la famiglia Castro se ne andrà; Washington sostiene che il sito ospitasse armi, tesi respinta da Cuba e messa in dubbio da analisti.",
+          "source": "Euronews",
+          "url": "https://it.euronews.com/2027/01/01/primo-messaggio-di-raul-castro-dopo-gli-attacchi-usa-cuba-puo-superare-gli-ostacoli",
+          "published": "2027-01-01",
+          "tags": [
+            "Cuba",
+            "Stati Uniti"
+          ],
+          "icon": "globe",
+          "spunto": {
+            "text": "Regime autoritario e intervento armato esterno: si può criticare il primo senza accettare il metodo del secondo? Un tema per spiegare perché il diritto internazionale conta anche per i liberali.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Parte la presidenza lituana del Consiglio Ue: bilancio 2028-2034 e difesa in cima all'agenda",
+          "summary": "Dal 1° gennaio al 30 giugno 2027 la Lituania guida il Consiglio Ue con il motto «Unione nell'Azione, Azione nell'Unione». Il dossier più difficile è il quadro finanziario pluriennale 2028-2034, che rischia di accentuare le divisioni tra i Ventisette; sul tavolo anche allargamento, difesa comune, competitività e sicurezza interna.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/2027/01/01/presidenza-lituana-consiglio-ue/",
+          "published": "2027-01-01",
+          "tags": [
+            "Ue",
+            "Bilancio Ue"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il prossimo bilancio Ue decide quanto investire in difesa, ricerca e competitività: per i giovani è la partita sul futuro. Domanda per il pubblico: vogliamo un bilancio comune più grande e più mirato, o 27 bilanci che si muovono da soli?",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "nazionale",
+      "title": "Nazionale",
+      "items": [
+        {
+          "title": "Primarie del campo largo: Pd e M5S vanno avanti anche se la Consulta cambia la legge elettorale",
+          "summary": "Il presidente della Consulta ha prospettato una decisione sulla legge elettorale a metà febbraio, ma Pd e M5S intendono tenere comunque le primarie per scegliere chi sfiderà Meloni. Le date ipotizzate per il primo turno sono il 28 febbraio o il 7 marzo, con eventuale ballottaggio due settimane dopo; Avs e Più Europa sono contrari. Si moltiplicano i possibili candidati, tra cui uno proposto da Primavera di Spadafora e la disponibilità di Renzi.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/verso-le-primarie-pd-e-5s-avanti-al-di-la-della-consulta_0ee8943f-d48d-40f2-bd53-aa76e29f2670.html",
+          "published": "2027-01-01",
+          "tags": [
+            "Primarie",
+            "Legge elettorale"
+          ],
+          "icon": "ballot",
+          "spunto": {
+            "text": "Mentre il campo largo si conta sulle primarie, Azione punta a una lista «Il Centro» aperta a liberali, popolari e riformatori, con l'obiettivo dell'8% per essere decisiva in caso di pareggio. Lo spazio tra i due poli può parlare agli elettori che non si riconoscono in nessuna delle due coalizioni.",
+            "refs": [
+              {
+                "label": "Calenda, intervista – L'Espresso, 16 novembre 2026",
+                "url": "https://lespresso.it/c/politica/2026/11/16/carlo-calenda-elezioni-centro-polo-pareggio-sondaggi/65853"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Dopo il messaggio di Mattarella, Meloni lo chiama: «Un ordine mondiale fondato su pace e diritto»",
+          "summary": "Il discorso di fine anno del capo dello Stato, che ha denunciato il ritorno della «politica delle cannoniere», ha raccolto un plauso bipartisan. Meloni ha telefonato a Mattarella per esprimere apprezzamento, insistendo su un ordine basato su pace, diritto e sicurezza dei popoli insieme ai partner europei; Tajani ne ricava le coordinate della politica estera. Il messaggio è stato seguito da quasi 11 milioni di telespettatori, il 72,1% di share.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html",
+          "also": [
+            {
+              "source": "ANSA (ascolti)",
+              "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_74d301b8-afa0-4cc1-96db-0af9ef5fb32c.html"
+            }
+          ],
+          "published": "2027-01-01",
+          "tags": [
+            "Politica estera",
+            "Mattarella"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Le parole sul diritto internazionale valgono solo se coerenti nei fatti: ci si può dire d'accordo con Mattarella e restare in silenzio davanti a un attacco unilaterale? Spunto per chiedere coerenza alla maggioranza.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Casa, le novità della manovra 2027: cedolare all'1% per gli affitti agli under 36 e condono per le pratiche pendenti",
+          "summary": "Secondo Confedilizia, dal 2027 la cedolare secca sui contratti a canone concordato scende dal 10 al 5%, e all'1% se l'inquilino ha meno di 36 anni, fino al 2031. Torna la cedolare per i negozi fino a 200 metri quadrati e parte una procedura straordinaria per chiudere le domande pendenti dei condoni del 1985, 1994 e 2003, attivabile entro il 31 dicembre 2027.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html",
+          "published": "2027-01-01",
+          "tags": [
+            "Casa",
+            "Giovani"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "Lo sconto sugli affitti agli under 36 è un aiuto reale, ma basta a risolvere la questione abitativa dei giovani senza più alloggi sul mercato? Domanda per il pubblico: incentivi fiscali o più offerta di case a prezzi accessibili?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Accise sul tabacco: doppio rialzo nel 2027, +20,3% sulla componente fissa",
+          "summary": "La manovra anticipa al 2027 parte dell'inasprimento previsto per il 2028. La componente fissa dell'accisa sulle sigarette sale da 32 a 35,50 euro ogni mille sigarette dal 1° gennaio e a 38,50 dal 1° luglio; aumenti anche per tabacco riscaldato, liquidi delle e-cig e trinciato. Per un pacchetto sono circa 13 centesimi di sola accisa fissa in più nell'anno.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_b3ec901d-01f0-4c5c-b05e-a2d078f10718.html",
+          "also": [
+            {
+              "source": "ANSA (pedaggi +2,1%)",
+              "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_9cbe91ec-c8dc-499f-98b5-f5a1a53e3003.html"
+            }
+          ],
+          "published": "2027-01-01",
+          "tags": [
+            "Fisco",
+            "Accise"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Quando mancano le coperture, si finanziano le misure con tasse di scopo: è una scelta strutturale o un rattoppo annuale? Spunto sul tema della stabilità dei conti pubblici.",
+            "refs": []
+          }
+        },
+        {
+          "title": "Venticinque anni con l'euro: moneta unica «fonte di forza e stabilità», ma restano le divisioni",
+          "summary": "L'euro compie 25 anni. Il commissario all'Economia Dombrovskis lo definisce una «fonte di forza e stabilità» e un simbolo che unisce centinaia di milioni di europei. L'articolo nota però che restano differenze sostanziali tra i governi su come preservare l'unione monetaria, ad esempio sui dossier ambientali.",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+          "published": "2027-01-01",
+          "tags": [
+            "Euro",
+            "Europa"
+          ],
+          "icon": "euro",
+          "spunto": {
+            "text": "Una generazione è cresciuta senza cambio, roaming e frontiere monetarie: un anniversario utile per un contenuto sui vantaggi concreti dell'Europa, e su cosa manca ancora, a partire da mercato dei capitali e difesa comuni.",
+            "refs": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "items": [
+        {
+          "title": "Ospedali delle Marche, slittano i cantieri: il nuovo Salesi al 2029, l'Inrca di Camerano al 2028",
+          "summary": "Il Defr 2027-2029, approvato dal Consiglio regionale il 28 dicembre, sposta in avanti la fine lavori di quasi tutte le opere sanitarie. Il Salesi costa 84 milioni contro i 56,9 iniziali e slitta dal 2027 al 2029, con la procedura di concordato dell'appaltatore Rizzani De Eccher come incognita; il cantiere è stato aggiudicato a Iti Impresa Generale. L'Inrca di Camerano sale da 79,5 a 188,4 milioni e passa al 2028. Il bilancio mette 23 milioni nel 2027 per i rincari.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/ospedali_marche_slittano_cantieri_si_allontana_fine_lavori_salesi_inrca-9981293.html",
+          "published": "2027-01-02",
+          "tags": [
+            "Sanità",
+            "Cantieri"
+          ],
+          "icon": "health",
+          "spunto": {
+            "text": "Opere sanitarie in ritardo e con costi più che raddoppiati: chi risponde dei ritardi? Domanda per i cittadini marchigiani: quanto costa, in tempo e denaro, non completare un ospedale?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Ai Academy a Ancona: via libera al progetto dell'Univpm al Palazzo di Vetro, primi 500mila euro dalla Regione",
+          "summary": "La Regione ha approvato con decreto del 31 dicembre il progetto di una scuola di intelligenza artificiale dell'Università Politecnica delle Marche e ha concesso i primi 500mila euro, su 1,5 milioni richiesti in tre anni. L'Academy sarà aperta a studenti, manager, imprese e dipendenti pubblici; l'ateneo la indica come strumento per trattenere giovani e professionalità nelle Marche.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/via_libera_ai_academy_tratteniamo_talenti_intelligenza_artificiale_ancona_politecnica_marche-9981295.html",
+          "published": "2027-01-02",
+          "tags": [
+            "Giovani",
+            "Università"
+          ],
+          "icon": "youth",
+          "spunto": {
+            "text": "La formazione sull'IA può aiutare a trattenere i giovani talenti, ma serviranno lavori qualificati ad attenderli. Domanda per il pubblico: cosa serve alle Marche oltre ai corsi per non perdere i laureati?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Strade Sicure, dal 2027 nelle Marche 130 militari: 25 a Pesaro Urbino, Macerata, Fermo e Ascoli",
+          "summary": "Secondo il consigliere regionale della Lega Nicolò Pierini, le Marche passeranno da 18 a 130 militari dell'operazione Strade Sicure, con presidio in tutte e cinque le province: 30 ad Ancona e 25 in ciascuna delle altre. Le liste civiche di maggioranza a Pesaro accolgono la notizia; alcuni gruppi chiedono di sapere come i militari saranno impiegati. Dati e rivendicazioni sono quelli di Pierini.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/impiego-militari-pesaro-urbino-saranno-25-pierini-liste-civiche/",
+          "published": "2027-01-01",
+          "tags": [
+            "Sicurezza",
+            "Strade Sicure"
+          ],
+          "icon": "shield",
+          "spunto": {
+            "text": "Più militari nelle strade danno visibilità, ma la sicurezza dipende soprattutto da forze dell'ordine in organico e prevenzione sociale. Quale mix serve ai centri urbani marchigiani?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fondazione Marche Cultura, scontro nel Cda: il presidente contesta la nomina dell'assessora di Ancona",
+          "summary": "Dai verbali emerge che il presidente della Fondazione, Andrea Agostini, ha chiesto un parere sulla legittimità della nomina nel Cda dell'assessora alla Cultura del Comune di Ancona, Marta Paraventi. Il comitato di controllo regionale ha risposto di non dover esprimersi perché la questione riguarda un rappresentante del Comune. Si tratta di contrasti interni e dubbi formali, non di irregolarità accertate.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_fondazione_cultura_cda_agostini_contro_paraventi_nomina_regione-9978766.html",
+          "published": "2026-12-31",
+          "tags": [
+            "Istituzioni",
+            "Cultura"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Governance chiara e incompatibilità definite nelle fondazioni pubbliche sono una questione di trasparenza: i cittadini sanno chi decide e con quali regole?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Acqua a Pesaro, tariffe agevolate per alberghi e ristoranti dal 2028: Sinistra Italiana critica l'Ato",
+          "summary": "Le delibere dell'Assemblea d'ambito Marche Nord del 18 dicembre riducono le fasce di consumo per le seconde case e ampliano quelle agevolate per attività commerciali e alberghi, fino a 1.000 metri cubi annui; le tariffe partiranno dal 1° gennaio 2028. Sinistra Italiana Pesaro ritiene giusto colpire le seconde case sfitte, ma chiede di destinare i benefici alle famiglie, ricordando la crisi idrica.",
+          "source": "CentroPagina",
+          "url": "https://www.centropagina.it/pesaro/acqua-tariffe-agevolate-alberghi-ristoranti-sinistra-italiana-pesaro/",
+          "published": "2027-01-01",
+          "tags": [
+            "Acqua",
+            "Tariffe"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Chi deve beneficiare di un eventuale alleggerimento delle tariffe: famiglie o imprese turistiche? Con la crisi idrica, come si bilanciano equità e incentivi al risparmio?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Credito nelle Marche: le Bcc Iccrea erogano 4,4 miliardi, ma le piccole imprese restano in calo",
+          "summary": "Le 13 Bcc del gruppo Iccrea hanno finanziamenti per 2,3 miliardi alle imprese e 2,1 alle famiglie a fine settembre 2026; in 27 comuni marchigiani sono l'unica banca. Secondo Banca d'Italia il credito alle imprese è tornato a crescere dopo tre anni (+0,5% a giugno) ma solo per le grandi (+2,2%), mentre le piccole calano del 6,6%.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/bcc_4_4_miliardi_imprese_famiglie_agricoltura_iccrea-9981294.html",
+          "published": "2027-01-02",
+          "tags": [
+            "Credito",
+            "Imprese"
+          ],
+          "icon": "factory",
+          "spunto": {
+            "text": "Con gli sportelli che chiudono e il credito che scarseggia per le piccole imprese, come si sostengono i giovani imprenditori nelle Marche?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Fabriano, Capodanno annullato per il maltempo: polemica con l'opposizione in un anno elettorale",
+          "summary": "Il Comune ha annullato la festa in piazza del 31 dicembre, e gli eventi all'aperto fino al 2 gennaio, per l'allerta meteo per vento forte; la decisione è arrivata intorno alle 19. L'opposizione protesta e lamenta la mancanza di una struttura coperta adeguata come alternativa. Per ANSA è la prima polemica di un anno elettorale per la città.",
+          "source": "ANSA Marche",
+          "url": "https://www.ansa.it/marche/notizie/2027/01/01/polemiche-a-fabriano-per-il-capodanno-annullato-a-causa-del-maltempo_4fa3560a-ee70-4111-af4c-ac36d7c9b7dd.html",
+          "published": "2027-01-01",
+          "tags": [
+            "Fabriano",
+            "Comuni"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "Il tema di fondo è la mancanza di spazi pubblici coperti: come si progettano le città marchigiane per eventi sicuri in ogni stagione?",
+            "refs": []
+          }
+        },
+        {
+          "title": "Redditi dei parlamentari marchigiani: Losacco primo per il quinto anno con 196mila euro",
+          "summary": "Per il 2025 il senatore Pd Alberto Losacco ha dichiarato 196.063 euro, davanti al senatore M5S Roberto Cataldi (184.107) e a Antonio De Poli (Udc, 179.999). La parlamentare con il reddito più basso è Lucia Albano (FdI) con 94.927 euro; Mirco Carloni, ora presidente dell'Autorità portuale, ne ha dichiarati 175.870. Dati pubblicati il 31 dicembre.",
+          "source": "Corriere Adriatico",
+          "url": "https://www.corriereadriatico.it/marche/marche_redditi_parlamentari_losacco_ricco_quinto_anno_consecutivo_ecco_classifica-9978942.html",
+          "published": "2026-12-31",
+          "tags": [
+            "Parlamentari",
+            "Trasparenza"
+          ],
+          "icon": "columns",
+          "spunto": {
+            "text": "La trasparenza sui redditi è un dovere, ma conta anche quanto gli eletti conoscono il territorio: un tema per parlare di rappresentanza dei marchigiani in Parlamento.",
+            "refs": []
+          }
+        }
+      ]
+    }
+  ]
+}
